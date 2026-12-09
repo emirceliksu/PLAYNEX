@@ -55,7 +55,7 @@ export function Sidebar({ label, items, brand, footer, linkComponent, className 
                     layoutId="pn-sidebar-pill"
                     transition={{ type: 'spring', stiffness: 440, damping: 34 }}
                     aria-hidden
-                    className="absolute inset-0 rounded-xl bg-surface-raised ring-1 ring-border-strong/60 shadow-[inset_0_1px_0_0_oklch(1_0_0/7%)]"
+                    className="absolute inset-0 rounded-xl bg-surface-raised shadow-[inset_0_1px_0_0_oklch(1_0_0/7%)] ring-1 ring-border-strong/60"
                   />
                 ) : (
                   <span

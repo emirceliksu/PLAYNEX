@@ -72,7 +72,7 @@ export function SelectItem({
   return (
     <RadixSelect.Item
       className={cn(
-        'relative flex cursor-pointer items-center gap-2.5 rounded-lg py-2 pr-8 pl-2.5 font-display text-label-md text-fg-secondary select-none outline-none',
+        'relative flex cursor-pointer items-center gap-2.5 rounded-lg py-2 pr-8 pl-2.5 font-display text-label-md text-fg-secondary outline-none select-none',
         'transition-colors duration-(--pn-duration-fast)',
         'data-[highlighted]:bg-surface-raised data-[highlighted]:text-fg-primary',
         'data-[state=checked]:bg-brand-soft/80 data-[state=checked]:text-brand-soft-text',

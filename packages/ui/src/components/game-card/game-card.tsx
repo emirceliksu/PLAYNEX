@@ -104,7 +104,7 @@ export function GameCard({
     <div
       className={cn(
         'relative overflow-hidden rounded-lg border border-border-subtle',
-        'after:pointer-events-none after:absolute after:inset-0 after:rounded-lg after:ring-1 after:ring-white/8 after:ring-inset',
+        'after:ring-white/8 after:pointer-events-none after:absolute after:inset-0 after:rounded-lg after:ring-1 after:ring-inset',
         'transition-[border-color,transform] duration-(--pn-duration-base) ease-out',
         accentHoverBorders[accent],
         accentSurfaces[accent],
@@ -226,7 +226,9 @@ export function GameCard({
       <div className="relative flex flex-1 flex-col justify-between gap-3 px-1 pb-1">
         <div className="min-w-0">
           <h3 className="truncate text-title-sm">{titleLink}</h3>
-          {tagline ? <p className="mt-0.5 truncate text-body-sm text-fg-secondary">{tagline}</p> : null}
+          {tagline ? (
+            <p className="mt-0.5 truncate text-body-sm text-fg-secondary">{tagline}</p>
+          ) : null}
         </div>
         {badges || meta || playButton ? (
           <div className="flex items-center justify-between gap-2 pt-0.5">

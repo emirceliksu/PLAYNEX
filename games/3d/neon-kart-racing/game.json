@@ -15,32 +15,19 @@
   },
   "version": "0.1.0",
   "releasedAt": "2026-10-21T09:00:00+03:00",
-  "controls": [
-    "keyboard",
-    "gamepad",
-    "touch"
-  ],
+  "controls": ["keyboard", "gamepad", "touch"],
   "ageRating": "7+",
   "orientation": "landscape",
   "scoring": "fastest-time",
   "estimatedMinutes": 4,
   "setup": {
-    "modes": [
-      "solo",
-      "online"
-    ],
+    "modes": ["solo", "online"],
     "options": [
       {
         "key": "difficulty",
-        "values": [
-          "easy",
-          "normal",
-          "hard"
-        ],
+        "values": ["easy", "normal", "hard"],
         "defaultValue": "normal",
-        "modes": [
-          "solo"
-        ]
+        "modes": ["solo"]
       }
     ]
   }

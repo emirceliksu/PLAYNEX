@@ -1,6 +1,13 @@
 'use client';
 
-import { Avatar, IconButton, Popover, PopoverClose, PopoverContent, PopoverTrigger } from '@playnex/ui';
+import {
+  Avatar,
+  IconButton,
+  Popover,
+  PopoverClose,
+  PopoverContent,
+  PopoverTrigger,
+} from '@playnex/ui';
 import { Bell, X } from 'lucide-react';
 
 interface NotificationItem {

@@ -4,7 +4,7 @@ import type { ComponentPropsWithRef } from 'react';
 import { cn } from '../../lib/cn';
 
 export const badgeVariants = cva(
-  'inline-flex shrink-0 items-center gap-1 rounded-md border border-transparent font-display text-label-sm whitespace-nowrap uppercase tracking-wider [&>svg]:size-3',
+  'inline-flex shrink-0 items-center gap-1 rounded-md border border-transparent font-display text-label-sm tracking-wider whitespace-nowrap uppercase [&>svg]:size-3',
   {
     variants: {
       tone: {

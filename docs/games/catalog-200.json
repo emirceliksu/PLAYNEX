@@ -18,16 +18,9 @@
       "category": "card",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Pişti ve eşli pişti; vale ile toplama, pişti bonusu.",
-      "highlights": [
-        "Kart savurma animasyonu",
-        "sayaçlı hızlı mod",
-        "bot hafızası zorluğa göre"
-      ]
+      "highlights": ["Kart savurma animasyonu", "sayaçlı hızlı mod", "bot hafızası zorluğa göre"]
     },
     {
       "no": 2,
@@ -44,17 +37,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Türk daması ve uluslararası dama; zorunlu alma, dama çıkma.",
-      "highlights": [
-        "Alma zinciri önizleme",
-        "sunucuda kural motoru",
-        "minimax bot",
-        "saatli mod"
-      ]
+      "highlights": ["Alma zinciri önizleme", "sunucuda kural motoru", "minimax bot", "saatli mod"]
     },
     {
       "no": 3,
@@ -71,16 +56,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Reversi; 8x8 ve 10x10 tahta.",
-      "highlights": [
-        "Taş çevirme dalga animasyonu",
-        "geçerli hamle ipucu",
-        "alfa-beta bot"
-      ]
+      "highlights": ["Taş çevirme dalga animasyonu", "geçerli hamle ipucu", "alfa-beta bot"]
     },
     {
       "no": 4,
@@ -97,10 +75,7 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Gemi yerleştir, atış yap, filoyu batır; klasik ve özel silah modu.",
       "highlights": [
         "Radar taraması ve torpido gibi yetenekler",
@@ -123,17 +98,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Dört renk, altıyla çıkış, rakibi eve gönder.",
-      "highlights": [
-        "3D zar",
-        "piyon zıplama animasyonu",
-        "hızlı mod (2 piyon)",
-        "botla doldurma"
-      ]
+      "highlights": ["3D zar", "piyon zıplama animasyonu", "hızlı mod (2 piyon)", "botla doldurma"]
     },
     {
       "no": 6,
@@ -150,15 +117,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Tek dokunuşla uçuş; yerçekimi tersleyen ve hızlanan bölgeler.",
-      "highlights": [
-        "Günlük tohumlu parkur",
-        "kozmetik kuşlar",
-        "hayalet"
-      ]
+      "highlights": ["Günlük tohumlu parkur", "kozmetik kuşlar", "hayalet"]
     },
     {
       "no": 7,
@@ -175,14 +136,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kayan blokları üst üste tam yerine bırak.",
-      "highlights": [
-        "Kusursuz yerleşim kombosu",
-        "dinamik renk ve müzik"
-      ]
+      "highlights": ["Kusursuz yerleşim kombosu", "dinamik renk ve müzik"]
     },
     {
       "no": 8,
@@ -199,14 +155,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Daralan mağarada basılı tut ve uç.",
-      "highlights": [
-        "Prosedürel mağara",
-        "yakıt kapsülleri"
-      ]
+      "highlights": ["Prosedürel mağara", "yakıt kapsülleri"]
     },
     {
       "no": 9,
@@ -223,15 +174,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Renkli baloncukları eşleştir; 3+ aynı renk patlar.",
-      "highlights": [
-        "Sekme nişanı",
-        "80 bölüm",
-        "sonsuz mod"
-      ]
+      "highlights": ["Sekme nişanı", "80 bölüm", "sonsuz mod"]
     },
     {
       "no": 10,
@@ -248,14 +193,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "60 saniyede raflardan üçlük at.",
-      "highlights": [
-        "Zamanlama çubuğu",
-        "para topu"
-      ]
+      "highlights": ["Zamanlama çubuğu", "para topu"]
     },
     {
       "no": 11,
@@ -272,14 +212,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sudoku; 4 zorluk, not alma, günlük bulmaca.",
-      "highlights": [
-        "Benzersiz çözümlü üreteç",
-        "akıllı ipucu (teknik adı ile)"
-      ]
+      "highlights": ["Benzersiz çözümlü üreteç", "akıllı ipucu (teknik adı ile)"]
     },
     {
       "no": 12,
@@ -296,15 +231,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Mayın tarlası; tahminsiz (çözülebilir) tahta seçeneği.",
-      "highlights": [
-        "Çözülebilirlik üreteci",
-        "chord tıklama",
-        "mobil uzun bas"
-      ]
+      "highlights": ["Çözülebilirlik üreteci", "chord tıklama", "mobil uzun bas"]
     },
     {
       "no": 13,
@@ -321,15 +250,9 @@
       "category": "card",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Klondike, Örümcek, FreeCell ve 5 sabır oyunu daha.",
-      "highlights": [
-        "Çözülebilir dağıtım",
-        "otomatik tamamlama",
-        "geri al"
-      ]
+      "highlights": ["Çözülebilir dağıtım", "otomatik tamamlama", "geri al"]
     },
     {
       "no": 14,
@@ -346,14 +269,9 @@
       "category": "word",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Beş harfli Türkçe kelimeyi altı denemede bul; günlük kelime.",
-      "highlights": [
-        "Paylaşılabilir sonuç ızgarası",
-        "sınırsız mod"
-      ]
+      "highlights": ["Paylaşılabilir sonuç ızgarası", "sınırsız mod"]
     },
     {
       "no": 15,
@@ -370,15 +288,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sandıkları hedeflere it; 100 bölüm.",
-      "highlights": [
-        "Sınırsız geri al",
-        "çözüm tekrarı",
-        "bölüm paketi JSON"
-      ]
+      "highlights": ["Sınırsız geri al", "çözüm tekrarı", "bölüm paketi JSON"]
     },
     {
       "no": 16,
@@ -395,13 +307,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Araçları kaydırıp kırmızı arabayı çıkar.",
-      "highlights": [
-        "Çözücü ile minimum hamle yıldızı"
-      ]
+      "highlights": ["Çözücü ile minimum hamle yıldızı"]
     },
     {
       "no": 17,
@@ -418,14 +326,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Aynı renkli noktaları kesişmeden birleştir.",
-      "highlights": [
-        "Üreteç",
-        "altıgen ve köprülü tahtalar"
-      ]
+      "highlights": ["Üreteç", "altıgen ve köprülü tahtalar"]
     },
     {
       "no": 18,
@@ -442,14 +345,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sıvıları döküp her şişede tek renk bırak.",
-      "highlights": [
-        "Dökme animasyonu",
-        "çözücü"
-      ]
+      "highlights": ["Dökme animasyonu", "çözücü"]
     },
     {
       "no": 19,
@@ -466,14 +364,9 @@
       "category": "word",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Harf tablosunda gizli kelimeleri bul.",
-      "highlights": [
-        "Tema listeleri",
-        "zaman yarışı"
-      ]
+      "highlights": ["Tema listeleri", "zaman yarışı"]
     },
     {
       "no": 20,
@@ -490,15 +383,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Klasik yılanlı merdiven, özel kare olaylarıyla.",
-      "highlights": [
-        "Olay kartları",
-        "hızlı mod"
-      ]
+      "highlights": ["Olay kartları", "hızlı mod"]
     },
     {
       "no": 21,
@@ -515,10 +402,7 @@
       "category": "card",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Klasik okey ve 101; istaka, gösterge, okey taşı, çifte gitme.",
       "highlights": [
         "Sürükle-bırak istaka",
@@ -543,10 +427,7 @@
       "category": "board",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Tavla; mars, katlama zarı, 3/5/7 puanlık maç.",
       "highlights": [
         "Fizikli zar atışı",
@@ -571,10 +452,7 @@
       "category": "card",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "İhaleli ve eşli batak, koz seçimi.",
       "highlights": [
         "İhale animasyonu",
@@ -599,9 +477,7 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Tuğla kırıcı; 60 bölüm, boss duvarları, güçlendirmeler.",
       "highlights": [
         "Çoklu top",
@@ -625,10 +501,7 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Sunucu torbadan çeker, kartlar otomatik işaretlenir; çinko ve tombala.",
       "highlights": [
         "Sesli sayı anonsu (eSpeak NG",
@@ -652,10 +525,7 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Geleneksel Türk zeka oyunu; 6 kuyu, hazine.",
       "highlights": [
         "Taş dağıtma animasyonu",
@@ -678,16 +548,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Gomoku; 15x15'te beşi hizala, renju kuralı seçeneği.",
-      "highlights": [
-        "Tehdit vurgusu",
-        "açılış kuralları",
-        "bot"
-      ]
+      "highlights": ["Tehdit vurgusu", "açılış kuralları", "bot"]
     },
     {
       "no": 28,
@@ -704,16 +567,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Beş zar, üç atış, 13 kategori; özgün kurallı zar kombinasyon oyunu.",
-      "highlights": [
-        "Zar tutma animasyonu",
-        "puan önerisi",
-        "solo günlük meydan okuma"
-      ]
+      "highlights": ["Zar tutma animasyonu", "puan önerisi", "solo günlük meydan okuma"]
     },
     {
       "no": 29,
@@ -730,15 +586,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Renk kodunu tahmin et; iki oyuncu aynı anda birbirinin kodunu çözer.",
-      "highlights": [
-        "Bilgi teorisi botu",
-        "solo günlük kod"
-      ]
+      "highlights": ["Bilgi teorisi botu", "solo günlük kod"]
     },
     {
       "no": 30,
@@ -755,16 +605,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Blok ve çekme dominosu; eşli oyun.",
-      "highlights": [
-        "Taş dizilim kamerası",
-        "puan sayımı animasyonu",
-        "bot"
-      ]
+      "highlights": ["Taş dizilim kamerası", "puan sayımı animasyonu", "bot"]
     },
     {
       "no": 31,
@@ -781,16 +624,9 @@
       "category": "sports",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Eşzamanlı seçimle şut çek ve kaleci ol.",
-      "highlights": [
-        "Fiziği gösterilen şut",
-        "psikolojik istatistik",
-        "bot"
-      ]
+      "highlights": ["Fiziği gösterilen şut", "psikolojik istatistik", "bot"]
     },
     {
       "no": 32,
@@ -807,16 +643,9 @@
       "category": "sports",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "501, kriket ve saat oyunları.",
-      "highlights": [
-        "Nefes salınımı nişan",
-        "kontrol hatası modeli",
-        "bot"
-      ]
+      "highlights": ["Nefes salınımı nişan", "kontrol hatası modeli", "bot"]
     },
     {
       "no": 33,
@@ -833,16 +662,9 @@
       "category": "action",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Rüzgârlı sıra tabanlı okçu düellosu.",
-      "highlights": [
-        "Kafa vuruşu",
-        "ok tipleri",
-        "deterministik balistik"
-      ]
+      "highlights": ["Kafa vuruşu", "ok tipleri", "deterministik balistik"]
     },
     {
       "no": 34,
@@ -859,16 +681,9 @@
       "category": "word",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Son harfle başlayan kelimeyi süre bitmeden yaz.",
-      "highlights": [
-        "Sözlük doğrulama",
-        "kullanılmış kelime takibi",
-        "eleme"
-      ]
+      "highlights": ["Sözlük doğrulama", "kullanılmış kelime takibi", "eleme"]
     },
     {
       "no": 35,
@@ -885,10 +700,7 @@
       "category": "word",
       "netcode": "sim",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Türkçe metinleri en hızlı ve hatasız yaz.",
       "highlights": [
         "WPM/doğruluk",
@@ -912,15 +724,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sonsuz yukarı zıplama; kırılan ve hareketli platformlar.",
-      "highlights": [
-        "Jetpack",
-        "yay",
-        "tohumlu günlük kule"
-      ]
+      "highlights": ["Jetpack", "yay", "tohumlu günlük kule"]
     },
     {
       "no": 37,
@@ -937,15 +743,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Fırlayan meyveleri kes, bombalardan kaç.",
-      "highlights": [
-        "Kesim izi",
-        "kombo",
-        "yarım meyve fiziği"
-      ]
+      "highlights": ["Kesim izi", "kombo", "yarım meyve fiziği"]
     },
     {
       "no": 38,
@@ -962,14 +762,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Voksel şehirde yolları, nehirleri ve rayları geç.",
-      "highlights": [
-        "Prosedürel şerit üretimi",
-        "toplanabilir karakterler"
-      ]
+      "highlights": ["Prosedürel şerit üretimi", "toplanabilir karakterler"]
     },
     {
       "no": 39,
@@ -986,14 +781,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Şehirleri gelen füzelere karşı koru.",
-      "highlights": [
-        "Patlama zinciri",
-        "dalga zorluğu"
-      ]
+      "highlights": ["Patlama zinciri", "dalga zorluğu"]
     },
     {
       "no": 40,
@@ -1010,14 +800,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Taş eşleştirme sabır oyunu; çok katlı düzenler.",
-      "highlights": [
-        "Çözülebilir dizilim",
-        "3D katman gölgeleri"
-      ]
+      "highlights": ["Çözülebilir dizilim", "3D katman gölgeleri"]
     },
     {
       "no": 41,
@@ -1034,14 +819,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sayı ipuçlarıyla gizli piksel resmi ortaya çıkar.",
-      "highlights": [
-        "Benzersiz çözüm denetimi",
-        "renkli mod"
-      ]
+      "highlights": ["Benzersiz çözüm denetimi", "renkli mod"]
     },
     {
       "no": 42,
@@ -1058,14 +838,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Boruları döndürüp suyu kaynağa ulaştır.",
-      "highlights": [
-        "Akış animasyonu",
-        "zamanlı mod"
-      ]
+      "highlights": ["Akış animasyonu", "zamanlı mod"]
     },
     {
       "no": 43,
@@ -1082,14 +857,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Ayna ve prizmalarla lazeri hedeflere yönlendir.",
-      "highlights": [
-        "Renk karışımı",
-        "ışın izleme"
-      ]
+      "highlights": ["Renk karışımı", "ışın izleme"]
     },
     {
       "no": 44,
@@ -1106,14 +876,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Tangram; silüeti yedi parçayla doldur.",
-      "highlights": [
-        "Esnek yerleşim toleransı",
-        "200 silüet"
-      ]
+      "highlights": ["Esnek yerleşim toleransı", "200 silüet"]
     },
     {
       "no": 45,
@@ -1130,14 +895,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Günlük satranç bulmacaları; 1-4 hamlede mat.",
-      "highlights": [
-        "Chess Arena motoru ile doğrulama",
-        "zorluk puanı"
-      ]
+      "highlights": ["Chess Arena motoru ile doğrulama", "zorluk puanı"]
     },
     {
       "no": 46,
@@ -1154,14 +914,9 @@
       "category": "word",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Karışık harflerden olabildiğince çok kelime türet.",
-      "highlights": [
-        "Sözlük",
-        "bonus kelimeler"
-      ]
+      "highlights": ["Sözlük", "bonus kelimeler"]
     },
     {
       "no": 47,
@@ -1178,13 +933,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Altı sayı ve dört işlemle hedefe ulaş.",
-      "highlights": [
-        "Çözücü ile en yakın çözüm gösterimi"
-      ]
+      "highlights": ["Çözücü ile en yakın çözüm gösterimi"]
     },
     {
       "no": 48,
@@ -1201,14 +952,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Duvardan duvara sekerek tırman.",
-      "highlights": [
-        "Hassas zıplama",
-        "tuzaklar"
-      ]
+      "highlights": ["Hassas zıplama", "tuzaklar"]
     },
     {
       "no": 49,
@@ -1225,16 +971,9 @@
       "category": "card",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Özgün kartlarla el bitirme oyunu; atla, yön değiştir, +2, joker.",
-      "highlights": [
-        "Ev kuralları seçenekleri (üst üste koyma)",
-        "son kart çağrısı",
-        "botlar"
-      ]
+      "highlights": ["Ev kuralları seçenekleri (üst üste koyma)", "son kart çağrısı", "botlar"]
     },
     {
       "no": 50,
@@ -1251,10 +990,7 @@
       "category": "arcade",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Snake Rush'ın çok oyunculu arenası; diğer yılanları kes, kalıntılarını ye.",
       "highlights": [
         "Sunucu otoriteli 20 Hz",
@@ -1278,10 +1014,7 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Labirentte seken mermilerle tank savaşı; takımlı ve herkes tek.",
       "highlights": [
         "Sekme fiziği",
@@ -1305,10 +1038,7 @@
       "category": "sports",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "8 top ve 3 bant; gerçekçi fizik, fırça ve falso.",
       "highlights": [
         "Sunucu deterministik fizik simülasyonu",
@@ -1332,9 +1062,7 @@
       "category": "shooter",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Dikey uzay nişancı; mermi desenleri ve boss'lar.",
       "highlights": [
         "Desen editörü verisi",
@@ -1358,15 +1086,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Üçlü eşleştirme; 150 bölüm, engeller, güçlendiriciler.",
-      "highlights": [
-        "Bölüm haritası",
-        "özel taş kombinasyonları",
-        "kaskad animasyonu"
-      ]
+      "highlights": ["Bölüm haritası", "özel taş kombinasyonları", "kaskad animasyonu"]
     },
     {
       "no": 55,
@@ -1383,16 +1105,9 @@
       "category": "card",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kupaları ve maça kızını almamaya çalış; ayı vurma.",
-      "highlights": [
-        "Kart geçirme turu",
-        "el sonu ceza animasyonu",
-        "bot"
-      ]
+      "highlights": ["Kart geçirme turu", "el sonu ceza animasyonu", "bot"]
     },
     {
       "no": 56,
@@ -1409,16 +1124,9 @@
       "category": "party",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Bardak altında zarlar; teklif yükselt ya da yalancı de.",
-      "highlights": [
-        "Bardak kaldırma gerilimi",
-        "blöf istatistiği",
-        "olasılık botu"
-      ]
+      "highlights": ["Bardak kaldırma gerilimi", "blöf istatistiği", "olasılık botu"]
     },
     {
       "no": 57,
@@ -1435,16 +1143,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Polimino parçaları yalnızca köşeden değdirerek yerleştir.",
-      "highlights": [
-        "Parça döndürme/çevirme",
-        "alan sayımı",
-        "bot"
-      ]
+      "highlights": ["Parça döndürme/çevirme", "alan sayımı", "bot"]
     },
     {
       "no": 58,
@@ -1461,16 +1162,9 @@
       "category": "party",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Takım arkadaşına yasaklı kelimeleri kullanmadan kartı anlat.",
-      "highlights": [
-        "Yasaklı kelime denetimi sunucuda",
-        "takım skorları",
-        "kart destesi TR/EN"
-      ]
+      "highlights": ["Yasaklı kelime denetimi sunucuda", "takım skorları", "kart destesi TR/EN"]
     },
     {
       "no": 59,
@@ -1487,16 +1181,9 @@
       "category": "sports",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Bowling; falso, ağırlık seçimi.",
-      "highlights": [
-        "Labut fiziği",
-        "strike animasyonu",
-        "puan kartı"
-      ]
+      "highlights": ["Labut fiziği", "strike animasyonu", "puan kartı"]
     },
     {
       "no": 60,
@@ -1513,15 +1200,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Labirentte altınları topla; dört farklı kişilikli bekçi.",
-      "highlights": [
-        "Bekçi kişilikleri",
-        "güç iksiri",
-        "labirent üreteci"
-      ]
+      "highlights": ["Bekçi kişilikleri", "güç iksiri", "labirent üreteci"]
     },
     {
       "no": 61,
@@ -1538,14 +1219,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Dönen kule platformlarından topu düşür.",
-      "highlights": [
-        "Kırma kombosu",
-        "renk bölgeleri"
-      ]
+      "highlights": ["Kırma kombosu", "renk bölgeleri"]
     },
     {
       "no": 62,
@@ -1562,14 +1238,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Küçükleri ye, büyü, büyüklerden kaç.",
-      "highlights": [
-        "Sürü davranışı",
-        "besin zinciri"
-      ]
+      "highlights": ["Sürü davranışı", "besin zinciri"]
     },
     {
       "no": 63,
@@ -1586,14 +1257,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yola akan bilye zincirine atış yap, üçlüleri patlat.",
-      "highlights": [
-        "Eğri yollar",
-        "geri çekilme kombosu"
-      ]
+      "highlights": ["Eğri yollar", "geri çekilme kombosu"]
     },
     {
       "no": 64,
@@ -1610,14 +1276,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Rüzgâr ve mesafeyle okçuluk turnuvası.",
-      "highlights": [
-        "Nefes tutma",
-        "balistik"
-      ]
+      "highlights": ["Nefes tutma", "balistik"]
     },
     {
       "no": 65,
@@ -1634,14 +1295,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Prosedürel görüntülerden yapboz; 24-500 parça.",
-      "highlights": [
-        "Parça şekil üreteci",
-        "kenar sıralama"
-      ]
+      "highlights": ["Parça şekil üreteci", "kenar sıralama"]
     },
     {
       "no": 66,
@@ -1658,14 +1314,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Altıgen ızgarada aynı sayıları birleştir.",
-      "highlights": [
-        "Zincir birleşme",
-        "geri al jetonu"
-      ]
+      "highlights": ["Zincir birleşme", "geri al jetonu"]
     },
     {
       "no": 67,
@@ -1682,13 +1333,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Vidaları doğru sırayla sök, plakaları düşür.",
-      "highlights": [
-        "Katman fiziği"
-      ]
+      "highlights": ["Katman fiziği"]
     },
     {
       "no": 68,
@@ -1705,14 +1352,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Bulutlar arası zıplamalı rahat platform.",
-      "highlights": [
-        "Kozmetikler",
-        "günlük tohum"
-      ]
+      "highlights": ["Kozmetikler", "günlük tohum"]
     },
     {
       "no": 69,
@@ -1729,14 +1371,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Trenler çarpışmadan istasyonlara varsın diye ray döşe.",
-      "highlights": [
-        "Zamanlı sim",
-        "makas mantığı"
-      ]
+      "highlights": ["Zamanlı sim", "makas mantığı"]
     },
     {
       "no": 70,
@@ -1753,15 +1390,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Olay kartlarını zaman çizelgesinde doğru yere koy.",
-      "highlights": [
-        "Kart havuzu TR/EN",
-        "can sistemi",
-        "günlük deste"
-      ]
+      "highlights": ["Kart havuzu TR/EN", "can sistemi", "günlük deste"]
     },
     {
       "no": 71,
@@ -1778,14 +1409,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Dört temel elementten 300 kavrama ulaş.",
-      "highlights": [
-        "Tarif grafiği",
-        "ipucu"
-      ]
+      "highlights": ["Tarif grafiği", "ipucu"]
     },
     {
       "no": 72,
@@ -1802,10 +1428,7 @@
       "category": "card",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "20 el, ceza ve koz oyunları; Türk masa klasiği.",
       "highlights": [
         "Oyun seçme ekranı",
@@ -1829,10 +1452,7 @@
       "category": "word",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Harf taşlarıyla tahtaya Türkçe kelime diz; kelime ve harf katları.",
       "highlights": [
         "açık lisanslı Türkçe kelime listesi (lisansı doğrulanmalı)",
@@ -1855,10 +1475,7 @@
       "category": "party",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Gece/gündüz döngülü sosyal çıkarım; vampir, doktor, gözcü ve fazlası.",
       "highlights": [
         "Gizli rol dağıtımı sunucuda",
@@ -1882,16 +1499,9 @@
       "category": "party",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Haritada yeri tahmin et; ülke, şehir, simge, Türkiye ili modları.",
-      "highlights": [
-        "Mesafeye göre puan",
-        "açık harita verisi (Natural Earth)",
-        "günlük solo tur"
-      ]
+      "highlights": ["Mesafeye göre puan", "açık harita verisi (Natural Earth)", "günlük solo tur"]
     },
     {
       "no": 76,
@@ -1908,16 +1518,9 @@
       "category": "arcade",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "İz bırakarak alan kapat, rakibin izini kes.",
-      "highlights": [
-        "Poligon alan hesabı sunucuda",
-        "prosedürel arena",
-        "botlar"
-      ]
+      "highlights": ["Poligon alan hesabı sunucuda", "prosedürel arena", "botlar"]
     },
     {
       "no": 77,
@@ -1934,10 +1537,7 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Labirentte bomba bırak, zincirleme patlat, son ayakta kalan kazanır.",
       "highlights": [
         "Zincir patlama kuralları sunucuda",
@@ -1961,17 +1561,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kuşbakışı mini araç yarışı; masa, mutfak, bahçe pistleri.",
-      "highlights": [
-        "Kart modelinin 2D aynası",
-        "drift",
-        "güçlendirmeler",
-        "bot pilotlar"
-      ]
+      "highlights": ["Kart modelinin 2D aynası", "drift", "güçlendirmeler", "bot pilotlar"]
     },
     {
       "no": 79,
@@ -1988,10 +1580,7 @@
       "category": "sports",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "18 delikli mini golf; rampalar, döner engeller.",
       "highlights": [
         "Deterministik top fiziği",
@@ -2014,10 +1603,7 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Dalgalarca düşmana karşı otomatik saldırılarla hayatta kal; co-op.",
       "highlights": [
         "Yükseltme ağacı",
@@ -2041,15 +1627,9 @@
       "category": "shooter",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Çift çubuklu nişancı; dalga dalga düşman, yükseltmeler.",
-      "highlights": [
-        "Gamepad desteği",
-        "neon partiküller",
-        "sonsuz mod"
-      ]
+      "highlights": ["Gamepad desteği", "neon partiküller", "sonsuz mod"]
     },
     {
       "no": 82,
@@ -2066,15 +1646,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Üç şeritli sonsuz koşu; kay, zıpla, şerit değiştir.",
-      "highlights": [
-        "Bölüm parçası sistemi",
-        "görevler",
-        "karakter kozmetikleri"
-      ]
+      "highlights": ["Bölüm parçası sistemi", "görevler", "karakter kozmetikleri"]
     },
     {
       "no": 83,
@@ -2091,15 +1665,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "İpleri kes, şekeri canavara ulaştır; fizik bulmacası.",
-      "highlights": [
-        "Verlet ip fiziği",
-        "60 bölüm",
-        "yıldızlar"
-      ]
+      "highlights": ["Verlet ip fiziği", "60 bölüm", "yıldızlar"]
     },
     {
       "no": 84,
@@ -2116,15 +1684,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Hassas platform; 60 bölüm, saniye ölçümlü tekrar.",
-      "highlights": [
-        "Coyote time",
-        "girdi tamponu",
-        "bölüm editörü + paylaşım kodu"
-      ]
+      "highlights": ["Coyote time", "girdi tamponu", "bölüm editörü + paylaşım kodu"]
     },
     {
       "no": 85,
@@ -2141,15 +1703,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Simit tezgahından fabrikaya idle tycoon.",
-      "highlights": [
-        "Çevrimdışı kazanç",
-        "prestij sistemi",
-        "otomasyon"
-      ]
+      "highlights": ["Çevrimdışı kazanç", "prestij sistemi", "otomasyon"]
     },
     {
       "no": 86,
@@ -2166,16 +1722,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Altıgen tahtada iki kenarı birleştir; berabere yok.",
-      "highlights": [
-        "Swap kuralı",
-        "MCTS bot",
-        "11x11 ve 13x13"
-      ]
+      "highlights": ["Swap kuralı", "MCTS bot", "11x11 ve 13x13"]
     },
     {
       "no": 87,
@@ -2192,16 +1741,9 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "2v2 fizikli plaj voleybolu.",
-      "highlights": [
-        "Top fiziği aynası",
-        "smaç zamanlama",
-        "bot"
-      ]
+      "highlights": ["Top fiziği aynası", "smaç zamanlama", "bot"]
     },
     {
       "no": 88,
@@ -2218,15 +1760,9 @@
       "category": "party",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Prosedürel sahnelerde farkları ilk sen bul.",
-      "highlights": [
-        "Prosedürel sahne üreteci (asset gerektirmez)",
-        "eşzamanlı yarış"
-      ]
+      "highlights": ["Prosedürel sahne üreteci (asset gerektirmez)", "eşzamanlı yarış"]
     },
     {
       "no": 89,
@@ -2243,13 +1779,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yerçekimini tersleyerek ilerle.",
-      "highlights": [
-        "Ritim bölümleri"
-      ]
+      "highlights": ["Ritim bölümleri"]
     },
     {
       "no": 90,
@@ -2266,14 +1798,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kancayla sallan, momentumu koru.",
-      "highlights": [
-        "Sarkaç fiziği",
-        "hız koşusu"
-      ]
+      "highlights": ["Sarkaç fiziği", "hız koşusu"]
     },
     {
       "no": 91,
@@ -2290,14 +1817,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Eşyaları birleştirip çarşıyı yeniden kur.",
-      "highlights": [
-        "Sipariş tahtası",
-        "8 ürün zinciri"
-      ]
+      "highlights": ["Sipariş tahtası", "8 ürün zinciri"]
     },
     {
       "no": 92,
@@ -2314,14 +1836,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Balık tut, olta yükselt, nadir balıkları topla.",
-      "highlights": [
-        "Balık davranışı",
-        "koleksiyon defteri"
-      ]
+      "highlights": ["Balık davranışı", "koleksiyon defteri"]
     },
     {
       "no": 93,
@@ -2338,16 +1855,9 @@
       "category": "word",
       "netcode": "turn",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Herkes aynı kelimeyi bilir, biri bilmez; çaktırmadan bul.",
-      "highlights": [
-        "Tur zamanlayıcı",
-        "oylama",
-        "kelime havuzu"
-      ]
+      "highlights": ["Tur zamanlayıcı", "oylama", "kelime havuzu"]
     },
     {
       "no": 94,
@@ -2364,13 +1874,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Şekli kalemi kaldırmadan çiz.",
-      "highlights": [
-        "Euler yolu üreteci"
-      ]
+      "highlights": ["Euler yolu üreteci"]
     },
     {
       "no": 95,
@@ -2387,14 +1893,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yükselen lavdan dikey kaç.",
-      "highlights": [
-        "Prosedürel kule",
-        "yetenekler"
-      ]
+      "highlights": ["Prosedürel kule", "yetenekler"]
     },
     {
       "no": 96,
@@ -2411,14 +1912,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Çizdiğin çizgi üstünde kızağı hedefe ulaştır.",
-      "highlights": [
-        "Çizgi fiziği",
-        "mürekkep sınırı"
-      ]
+      "highlights": ["Çizgi fiziği", "mürekkep sınırı"]
     },
     {
       "no": 97,
@@ -2435,14 +1931,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Idle RPG; kahraman topla, zindan geç.",
-      "highlights": [
-        "Prestij",
-        "çevrimdışı ilerleme"
-      ]
+      "highlights": ["Prestij", "çevrimdışı ilerleme"]
     },
     {
       "no": 98,
@@ -2459,17 +1950,9 @@
       "category": "board",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Go; 9x9, 13x13, 19x19, Japon sayımı.",
-      "highlights": [
-        "Ko kuralı sunucuda",
-        "ölü taş işaretleme",
-        "handikap",
-        "MCTS bot"
-      ]
+      "highlights": ["Ko kuralı sunucuda", "ölü taş işaretleme", "handikap", "MCTS bot"]
     },
     {
       "no": 99,
@@ -2486,17 +1969,9 @@
       "category": "word",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "İki takım, tek kelimelik ipuçlarıyla ajanlarını bul; suikastçıdan kaç.",
-      "highlights": [
-        "Özgün kelime havuzu",
-        "ipucu doğrulama",
-        "zamanlayıcı",
-        "izleyici modu"
-      ]
+      "highlights": ["Özgün kelime havuzu", "ipucu doğrulama", "zamanlayıcı", "izleyici modu"]
     },
     {
       "no": 100,
@@ -2513,10 +1988,7 @@
       "category": "strategy",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Bölgelere asker yerleştir, saldır, kıtaları tut; Anadolu ve dünya haritası.",
       "highlights": [
         "Zar savaşı animasyonu",
@@ -2540,10 +2012,7 @@
       "category": "action",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Sıra tabanlı topçu düellosu; rüzgâr, parçalanan arazi, silah çantası.",
       "highlights": [
         "Piksel tabanlı yıkılabilir arazi",
@@ -2566,17 +2035,9 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Ataletli uzay gemileriyle arena ölüm maçı; asteroit kuşakları.",
-      "highlights": [
-        "Newton fiziği",
-        "ışın ve füze silahları",
-        "takım modu",
-        "botlar"
-      ]
+      "highlights": ["Newton fiziği", "ışın ve füze silahları", "takım modu", "botlar"]
     },
     {
       "no": 103,
@@ -2593,17 +2054,9 @@
       "category": "fighting",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Fizik tabanlı yağlı güreş; dengesini boz, sırtını yere getir.",
-      "highlights": [
-        "Aktif ragdoll",
-        "kavrama sistemi",
-        "davul-zurna sentez müziği",
-        "bot"
-      ]
+      "highlights": ["Aktif ragdoll", "kavrama sistemi", "davul-zurna sentez müziği", "bot"]
     },
     {
       "no": 104,
@@ -2620,16 +2073,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Robotunu yükselt, rakipleri platformdan düşür.",
-      "highlights": [
-        "Fizik itişme sunucuda",
-        "daralan platform",
-        "kozmetik parçalar"
-      ]
+      "highlights": ["Fizik itişme sunucuda", "daralan platform", "kozmetik parçalar"]
     },
     {
       "no": 105,
@@ -2646,17 +2092,9 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "1v1 ve 2v2 sokak basketbolu.",
-      "highlights": [
-        "Şut zamanlama",
-        "blok/çalma",
-        "sunucu sim",
-        "bot"
-      ]
+      "highlights": ["Şut zamanlama", "blok/çalma", "sunucu sim", "bot"]
     },
     {
       "no": 106,
@@ -2673,16 +2111,9 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Çubuklu masa futbolu; çubuk seç, döndür, vur.",
-      "highlights": [
-        "60 Hz masa fiziği (Air Hockey düzeni)",
-        "dokunmatik çubuk kontrolü",
-        "bot"
-      ]
+      "highlights": ["60 Hz masa fiziği (Air Hockey düzeni)", "dokunmatik çubuk kontrolü", "bot"]
     },
     {
       "no": 107,
@@ -2699,10 +2130,7 @@
       "category": "party",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "5 saniyelik 40+ mini oyun art arda; en hızlı refleks kazanır.",
       "highlights": [
         "Mini oyun çerçevesi (yeni mikro oyun eklemek kolay)",
@@ -2725,15 +2153,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Beyoğlu temalı fizikli tilt makinesi; görevler ve çoklu top.",
-      "highlights": [
-        "Sürekli çarpışma fiziği",
-        "3 masa",
-        "masa görev sistemi"
-      ]
+      "highlights": ["Sürekli çarpışma fiziği", "3 masa", "masa görev sistemi"]
     },
     {
       "no": 109,
@@ -2750,15 +2172,9 @@
       "category": "word",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Türkçe çapraz bulmaca üreteci; günlük bulmaca.",
-      "highlights": [
-        "Bulmaca üretici",
-        "ipucu veritabanı",
-        "kalem/kurşun kalem modu"
-      ]
+      "highlights": ["Bulmaca üretici", "ipucu veritabanı", "kalem/kurşun kalem modu"]
     },
     {
       "no": 110,
@@ -2775,15 +2191,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Hava trafik kontrolü; uçakları pistlere çarpışmadan indir.",
-      "highlights": [
-        "Rota çizme",
-        "hava durumu",
-        "gerçek havalimanı düzenleri (şematik)"
-      ]
+      "highlights": ["Rota çizme", "hava durumu", "gerçek havalimanı düzenleri (şematik)"]
     },
     {
       "no": 111,
@@ -2800,15 +2210,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Derinlere kaz, cevher sat, kazıcını yükselt.",
-      "highlights": [
-        "Prosedürel yeraltı",
-        "yakıt/basınç",
-        "yükseltme döngüsü"
-      ]
+      "highlights": ["Prosedürel yeraltı", "yakıt/basınç", "yükseltme döngüsü"]
     },
     {
       "no": 112,
@@ -2825,14 +2229,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Gezegen çekimiyle sondayı hedefe fırlat.",
-      "highlights": [
-        "N-cisim yerçekimi",
-        "60 bölüm"
-      ]
+      "highlights": ["N-cisim yerçekimi", "60 bölüm"]
     },
     {
       "no": 113,
@@ -2849,14 +2248,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Mantık ızgarası bulmacaları.",
-      "highlights": [
-        "Üreteç",
-        "çelişki vurgusu"
-      ]
+      "highlights": ["Üreteç", "çelişki vurgusu"]
     },
     {
       "no": 114,
@@ -2873,14 +2267,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Fizik kontrollü zorlu tırmanış.",
-      "highlights": [
-        "Kaydetme noktası yok modu",
-        "anlatıcı"
-      ]
+      "highlights": ["Kaydetme noktası yok modu", "anlatıcı"]
     },
     {
       "no": 115,
@@ -2897,13 +2286,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kayakla atlama; rüzgâr ve iniş tekniği.",
-      "highlights": [
-        "Uçuş fiziği"
-      ]
+      "highlights": ["Uçuş fiziği"]
     },
     {
       "no": 116,
@@ -2920,13 +2305,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Simetri ve döndürme bulmacaları.",
-      "highlights": [
-        "Üreteç"
-      ]
+      "highlights": ["Üreteç"]
     },
     {
       "no": 117,
@@ -2943,13 +2324,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Işık kaynağını oynatıp gölgeyle köprü kur.",
-      "highlights": [
-        "Gölge poligon hesaplama"
-      ]
+      "highlights": ["Gölge poligon hesaplama"]
     },
     {
       "no": 118,
@@ -2966,17 +2343,9 @@
       "category": "fighting",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Dayanıklılık, savuşturma ve kombo üzerine kurulu kılıç düellosu.",
-      "highlights": [
-        "Kare doğru hitbox",
-        "rollback benzeri tahmin",
-        "6 karakter",
-        "bot"
-      ]
+      "highlights": ["Kare doğru hitbox", "rollback benzeri tahmin", "6 karakter", "bot"]
     },
     {
       "no": 119,
@@ -2993,16 +2362,9 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kardan siper kur, kartopu at, bayrağı kap.",
-      "highlights": [
-        "Kar yığma/inşa",
-        "eğimli atış",
-        "sezonluk etkinlik"
-      ]
+      "highlights": ["Kar yığma/inşa", "eğimli atış", "sezonluk etkinlik"]
     },
     {
       "no": 120,
@@ -3019,17 +2381,9 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Yandan görünüm çift kanatlı uçak it dalaşı.",
-      "highlights": [
-        "Stall ve hız fiziği",
-        "bulut örtüsü",
-        "takım modu",
-        "botlar"
-      ]
+      "highlights": ["Stall ve hız fiziği", "bulut örtüsü", "takım modu", "botlar"]
     },
     {
       "no": 121,
@@ -3046,16 +2400,9 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Masa tenisi; kesme, falso, servis çeşitleri.",
-      "highlights": [
-        "Raket açısı fiziği",
-        "gecikme telafisi",
-        "antrenman robotu"
-      ]
+      "highlights": ["Raket açısı fiziği", "gecikme telafisi", "antrenman robotu"]
     },
     {
       "no": 122,
@@ -3072,10 +2419,7 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Yandan fizikli motor; ters takla, rampa, hayalet yarış.",
       "highlights": [
         "Box2D benzeri fizik",
@@ -3099,17 +2443,9 @@
       "category": "strategy",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kule savunması; arkadaşlarla aynı haritada kule paylaşımı.",
-      "highlights": [
-        "20 kule x 3 dal",
-        "kahraman birimi",
-        "sonsuz mod",
-        "co-op ekonomi"
-      ]
+      "highlights": ["20 kule x 3 dal", "kahraman birimi", "sonsuz mod", "co-op ekonomi"]
     },
     {
       "no": 124,
@@ -3126,15 +2462,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Prosedürel müzikle ritim oyunu; notaları yakala.",
-      "highlights": [
-        "Sentezlenen parçalar",
-        "zorluk seçimi",
-        "gecikme kalibrasyonu"
-      ]
+      "highlights": ["Sentezlenen parçalar", "zorluk seçimi", "gecikme kalibrasyonu"]
     },
     {
       "no": 125,
@@ -3151,15 +2481,9 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Eğimli parkurda bilye yuvarla; zamana karşı.",
-      "highlights": [
-        "Eğim kontrolü (jiroskop desteği)",
-        "40 parkur",
-        "hayalet"
-      ]
+      "highlights": ["Eğim kontrolü (jiroskop desteği)", "40 parkur", "hayalet"]
     },
     {
       "no": 126,
@@ -3176,15 +2500,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Bütçeyle köprü kur, yükü geçir.",
-      "highlights": [
-        "Gerilim simülasyonu",
-        "malzeme türleri",
-        "test sürüşü"
-      ]
+      "highlights": ["Gerilim simülasyonu", "malzeme türleri", "test sürüşü"]
     },
     {
       "no": 127,
@@ -3201,15 +2519,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "2x2-5x5 küp bulmacası; zamanlı çözüm.",
-      "highlights": [
-        "Çözücü ile ipucu",
-        "karıştırma tohumu",
-        "ortalama süre"
-      ]
+      "highlights": ["Çözücü ile ipucu", "karıştırma tohumu", "ortalama süre"]
     },
     {
       "no": 128,
@@ -3226,15 +2538,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Zaman yönetimli kafe işletmesi.",
-      "highlights": [
-        "Müşteri sabrı",
-        "menü genişletme",
-        "dekorasyon"
-      ]
+      "highlights": ["Müşteri sabrı", "menü genişletme", "dekorasyon"]
     },
     {
       "no": 129,
@@ -3251,15 +2557,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kuşbakışı zombi kaçışı; topla, üret, kaç.",
-      "highlights": [
-        "Prosedürel şehir",
-        "gürültü sistemi",
-        "kalıcı yükseltmeler"
-      ]
+      "highlights": ["Prosedürel şehir", "gürültü sistemi", "kalıcı yükseltmeler"]
     },
     {
       "no": 130,
@@ -3276,10 +2576,7 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "2v2/3v3 hızlı futbol; şut, pas, kayarak müdahale.",
       "highlights": [
         "Sunucu top fiziği",
@@ -3304,17 +2601,9 @@
       "category": "strategy",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Roguelike deste kurma; harita, olaylar, boss'lar.",
-      "highlights": [
-        "150 kart",
-        "3 karakter",
-        "kalıntılar",
-        "günlük tohum",
-        "koşu geçmişi"
-      ]
+      "highlights": ["150 kart", "3 karakter", "kalıntılar", "günlük tohum", "koşu geçmişi"]
     },
     {
       "no": 132,
@@ -3331,16 +2620,9 @@
       "category": "party",
       "netcode": "sim",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Müzik durunca sandalye kap; itiş kakış.",
-      "highlights": [
-        "Prosedürel müzik",
-        "itme fiziği",
-        "eleme turları"
-      ]
+      "highlights": ["Prosedürel müzik", "itme fiziği", "eleme turları"]
     },
     {
       "no": 133,
@@ -3357,14 +2639,9 @@
       "category": "racing",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kanyonlarda halkalardan geçerek uç.",
-      "highlights": [
-        "Uçuş modeli",
-        "halka zinciri"
-      ]
+      "highlights": ["Uçuş modeli", "halka zinciri"]
     },
     {
       "no": 134,
@@ -3381,15 +2658,9 @@
       "category": "party",
       "netcode": "sim",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Ritim Yolu notalarıyla eşzamanlı düello.",
-      "highlights": [
-        "Aynı tohumlu parça",
-        "gecikme kalibrasyonu"
-      ]
+      "highlights": ["Aynı tohumlu parça", "gecikme kalibrasyonu"]
     },
     {
       "no": 135,
@@ -3406,13 +2677,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Kumu yönlendir, kapları doldur.",
-      "highlights": [
-        "Hücresel kum simülasyonu"
-      ]
+      "highlights": ["Hücresel kum simülasyonu"]
     },
     {
       "no": 136,
@@ -3429,17 +2696,9 @@
       "category": "strategy",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kervan yolları, kaynak üretimi ve takasla İpek Yolu ticaret oyunu.",
-      "highlights": [
-        "Takas teklif ekranı",
-        "rastgele harita",
-        "bot ekonomisi",
-        "uzun maç kaydı"
-      ]
+      "highlights": ["Takas teklif ekranı", "rastgele harita", "bot ekonomisi", "uzun maç kaydı"]
     },
     {
       "no": 137,
@@ -3456,16 +2715,9 @@
       "category": "card",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kontrat briç; ihale, yer değiştirme, puanlama.",
-      "highlights": [
-        "İhale sistemi rehberi",
-        "el analizi",
-        "bot (basit konvansiyonlar)"
-      ]
+      "highlights": ["İhale sistemi rehberi", "el analizi", "bot (basit konvansiyonlar)"]
     },
     {
       "no": 138,
@@ -3482,16 +2734,9 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kuşbakışı takım lazer etiketi; bayrak kap, bölge tut.",
-      "highlights": [
-        "Görüş konisi (Siper görünürlük kuralları)",
-        "yansıyan lazer",
-        "botlar"
-      ]
+      "highlights": ["Görüş konisi (Siper görünürlük kuralları)", "yansıyan lazer", "botlar"]
     },
     {
       "no": 139,
@@ -3508,16 +2753,9 @@
       "category": "party",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Nesneye dönüşüp saklan, avcılardan kaç.",
-      "highlights": [
-        "Nesne kütüphanesi",
-        "avcı tarama yeteneği",
-        "ses ipuçları"
-      ]
+      "highlights": ["Nesne kütüphanesi", "avcı tarama yeteneği", "ses ipuçları"]
     },
     {
       "no": 140,
@@ -3534,17 +2772,9 @@
       "category": "party",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kaotik mutfakta siparişleri birlikte yetiştir.",
-      "highlights": [
-        "Değişen mutfak düzenleri",
-        "iş bölümü",
-        "30 bölüm",
-        "yıldız sistemi"
-      ]
+      "highlights": ["Değişen mutfak düzenleri", "iş bölümü", "30 bölüm", "yıldız sistemi"]
     },
     {
       "no": 141,
@@ -3561,17 +2791,9 @@
       "category": "strategy",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Altıgen haritada birlik taktikleri; arazi ve menzil.",
-      "highlights": [
-        "Birlik sınıfları",
-        "sis",
-        "sunucu kural motoru",
-        "bot"
-      ]
+      "highlights": ["Birlik sınıfları", "sis", "sunucu kural motoru", "bot"]
     },
     {
       "no": 142,
@@ -3588,16 +2810,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Eski bir İstanbul konağından ipuçlarıyla kaç.",
-      "highlights": [
-        "Envanter",
-        "birleştirme",
-        "5 oda",
-        "ipucu kademeleri"
-      ]
+      "highlights": ["Envanter", "birleştirme", "5 oda", "ipucu kademeleri"]
     },
     {
       "no": 143,
@@ -3614,15 +2829,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Komut bloklarıyla robotu programla; döngü ve koşullar.",
-      "highlights": [
-        "Görsel programlama",
-        "çözüm uzunluğu yıldızı",
-        "eğitici"
-      ]
+      "highlights": ["Görsel programlama", "çözüm uzunluğu yıldızı", "eğitici"]
     },
     {
       "no": 144,
@@ -3639,15 +2848,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Büyüyen şehre metro hatları çiz.",
-      "highlights": [
-        "Yolcu simülasyonu",
-        "haftalık ödüller",
-        "şehir haritaları"
-      ]
+      "highlights": ["Yolcu simülasyonu", "haftalık ödüller", "şehir haritaları"]
     },
     {
       "no": 145,
@@ -3664,14 +2867,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Geçmiş kopyalarınla birlikte bulmaca çöz.",
-      "highlights": [
-        "Girdi kayıt/oynatma (deterministik)",
-        "40 bölüm"
-      ]
+      "highlights": ["Girdi kayıt/oynatma (deterministik)", "40 bölüm"]
     },
     {
       "no": 146,
@@ -3688,15 +2886,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yandan görünüm hack-and-slash roguelite.",
-      "highlights": [
-        "Kombo sistemi",
-        "silah ağacı",
-        "prosedürel bölümler"
-      ]
+      "highlights": ["Kombo sistemi", "silah ağacı", "prosedürel bölümler"]
     },
     {
       "no": 147,
@@ -3713,15 +2905,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Ek, sula, hasat et, hayvan besle, pazarda sat.",
-      "highlights": [
-        "Mevsimler",
-        "üretim zinciri",
-        "kayıt"
-      ]
+      "highlights": ["Mevsimler", "üretim zinciri", "kayıt"]
     },
     {
       "no": 148,
@@ -3738,16 +2924,9 @@
       "category": "fighting",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Boks; gard, kafa-gövde kombinasyonları, dayanıklılık.",
-      "highlights": [
-        "Vuruş zamanlaması",
-        "kondisyon sistemi",
-        "kariyer modu botlara karşı"
-      ]
+      "highlights": ["Vuruş zamanlaması", "kondisyon sistemi", "kariyer modu botlara karşı"]
     },
     {
       "no": 149,
@@ -3764,15 +2943,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Ejderhanı yumurtadan yetiştir, eğit, yarıştır.",
-      "highlights": [
-        "Genetik özellikler",
-        "bakım döngüsü",
-        "mini oyunlar"
-      ]
+      "highlights": ["Genetik özellikler", "bakım döngüsü", "mini oyunlar"]
     },
     {
       "no": 150,
@@ -3789,10 +2962,7 @@
       "category": "party",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Elemeli engel parkuru turnuvası; döner çekiç, düşen zemin.",
       "highlights": [
         "Fizik itişme",
@@ -3816,10 +2986,7 @@
       "category": "action",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Prosedürel zindan keşif roguelite; sınıflar ve ganimet.",
       "highlights": [
         "Prosedürel kat üretimi",
@@ -3843,14 +3010,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sayı, renk ve konum dizilerini hatırla; beyin antrenmanı.",
-      "highlights": [
-        "Adaptif zorluk",
-        "günlük test"
-      ]
+      "highlights": ["Adaptif zorluk", "günlük test"]
     },
     {
       "no": 153,
@@ -3867,17 +3029,9 @@
       "category": "strategy",
       "netcode": "turn",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Otomatik savaş; birlik al, diz, sinerjileri kur.",
-      "highlights": [
-        "Eşzamanlı alım evresi",
-        "sunucu savaş simülasyonu",
-        "40 birlik",
-        "replay"
-      ]
+      "highlights": ["Eşzamanlı alım evresi", "sunucu savaş simülasyonu", "40 birlik", "replay"]
     },
     {
       "no": 154,
@@ -3894,10 +3048,7 @@
       "category": "party",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Uzay gemisi düşerken herkes farklı paneli görür; komutları bağır.",
       "highlights": [
         "Prosedürel panel üretimi",
@@ -3920,16 +3071,9 @@
       "category": "puzzle",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Yalnızca iki oyuncunun birlikte çözebildiği asimetrik bulmaca labirenti.",
-      "highlights": [
-        "Her oyuncu farklı bilgi görür",
-        "40 bölüm",
-        "ping işaretleri"
-      ]
+      "highlights": ["Her oyuncu farklı bilgi görür", "40 bölüm", "ping işaretleri"]
     },
     {
       "no": 156,
@@ -3946,16 +3090,9 @@
       "category": "platform",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Ateş ve buz ikiliyle co-op platform bulmacası.",
-      "highlights": [
-        "Sunucu platform fiziği",
-        "yerel ve çevrim içi co-op",
-        "50 bölüm"
-      ]
+      "highlights": ["Sunucu platform fiziği", "yerel ve çevrim içi co-op", "50 bölüm"]
     },
     {
       "no": 157,
@@ -3972,16 +3109,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Puanlı drift; zincir çarpanı, tandem drift.",
-      "highlights": [
-        "Arka itiş araç modeli",
-        "drift puanlama",
-        "hayalet ve çevrim içi oturum"
-      ]
+      "highlights": ["Arka itiş araç modeli", "drift puanlama", "hayalet ve çevrim içi oturum"]
     },
     {
       "no": 158,
@@ -3998,15 +3128,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yalnızca boss savaşlarından oluşan aksiyon.",
-      "highlights": [
-        "10 boss",
-        "desen öğrenme",
-        "sıfır hasar ödülü"
-      ]
+      "highlights": ["10 boss", "desen öğrenme", "sıfır hasar ödülü"]
     },
     {
       "no": 159,
@@ -4023,14 +3147,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Gizlilik; ışık, ses ve devriye rotaları.",
-      "highlights": [
-        "Görüş/işitme modeli",
-        "alternatif yollar"
-      ]
+      "highlights": ["Görüş/işitme modeli", "alternatif yollar"]
     },
     {
       "no": 160,
@@ -4047,14 +3166,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Koloniyi büyüt; işçi, asker, kraliçe.",
-      "highlights": [
-        "Feromon yol bulma",
-        "sürü simülasyonu"
-      ]
+      "highlights": ["Feromon yol bulma", "sürü simülasyonu"]
     },
     {
       "no": 161,
@@ -4071,15 +3185,9 @@
       "category": "racing",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Zamana karşı ralli; çakar notları.",
-      "highlights": [
-        "Zemin türleri",
-        "hasar",
-        "hayalet"
-      ]
+      "highlights": ["Zemin türleri", "hasar", "hayalet"]
     },
     {
       "no": 162,
@@ -4096,14 +3204,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Rampa ve raylarda figür kombosu.",
-      "highlights": [
-        "Figür sistemi",
-        "kombo çarpanı"
-      ]
+      "highlights": ["Figür sistemi", "kombo çarpanı"]
     },
     {
       "no": 163,
@@ -4120,15 +3223,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Asteroitlerde birlikte maden kaz, gemiyi koru.",
-      "highlights": [
-        "Ekip rolleri",
-        "kaynak paylaşımı"
-      ]
+      "highlights": ["Ekip rolleri", "kaynak paylaşımı"]
     },
     {
       "no": 164,
@@ -4145,14 +3242,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yüz katlı kuleyi roguelite tırman.",
-      "highlights": [
-        "Kat üreteci",
-        "büyü sistemi"
-      ]
+      "highlights": ["Kat üreteci", "büyü sistemi"]
     },
     {
       "no": 165,
@@ -4169,17 +3261,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kahraman tabanlı takım arenası; yetenekler, hedef ele geçirme.",
-      "highlights": [
-        "10 kahraman",
-        "yetenek ağaçları",
-        "Siper altyapısı üstüne",
-        "rütbe ve sezon"
-      ]
+      "highlights": ["10 kahraman", "yetenek ağaçları", "Siper altyapısı üstüne", "rütbe ve sezon"]
     },
     {
       "no": 166,
@@ -4196,16 +3280,9 @@
       "category": "sports",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Roketli arabalarla dev topa vur; 1v1, 2v2, 3v3.",
-      "highlights": [
-        "Araç zıplama/boost fiziği",
-        "top tahmini",
-        "replay kamerası"
-      ]
+      "highlights": ["Araç zıplama/boost fiziği", "top tahmini", "replay kamerası"]
     },
     {
       "no": 167,
@@ -4222,10 +3299,7 @@
       "category": "fighting",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Platform dövüşü; rakibi arenadan fırlat.",
       "highlights": [
         "Hasar yüzdesi ve fırlatma fiziği",
@@ -4249,14 +3323,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Resifini kur, balıkları besle ve çoğalt.",
-      "highlights": [
-        "Ekosistem dengesi",
-        "idle"
-      ]
+      "highlights": ["Ekosistem dengesi", "idle"]
     },
     {
       "no": 169,
@@ -4273,15 +3342,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "B",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Oyuncunun çizdiği pistte yarış.",
-      "highlights": [
-        "Pist çizim aracı",
-        "paylaşım kodu"
-      ]
+      "highlights": ["Pist çizim aracı", "paylaşım kodu"]
     },
     {
       "no": 170,
@@ -4298,17 +3361,9 @@
       "category": "strategy",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Hafif gerçek zamanlı strateji; kaynak, birlik, kuşatma.",
-      "highlights": [
-        "Deterministik lockstep",
-        "sis",
-        "3 hizip",
-        "bot davranışı"
-      ]
+      "highlights": ["Deterministik lockstep", "sis", "3 hizip", "bot davranışı"]
     },
     {
       "no": 171,
@@ -4325,16 +3380,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Yelkenli gemilerle rüzgâra karşı top düellosu.",
-      "highlights": [
-        "Rüzgâr ve yelken modeli",
-        "borda ateşi",
-        "filo modu"
-      ]
+      "highlights": ["Rüzgâr ve yelken modeli", "borda ateşi", "filo modu"]
     },
     {
       "no": 172,
@@ -4351,16 +3399,9 @@
       "category": "party",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Asimetrik: bir bekçi kameralarla izler, hırsızlar kasayı açar.",
-      "highlights": [
-        "Asimetrik görünürlük sunucuda",
-        "kamera/alarm sistemi",
-        "botlar"
-      ]
+      "highlights": ["Asimetrik görünürlük sunucuda", "kamera/alarm sistemi", "botlar"]
     },
     {
       "no": 173,
@@ -4377,16 +3418,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kayak ve snowboard ile dağdan iniş; kapılar ve atlayışlar.",
-      "highlights": [
-        "Eğim fiziği",
-        "figür puanı",
-        "hayalet"
-      ]
+      "highlights": ["Eğim fiziği", "figür puanı", "hayalet"]
     },
     {
       "no": 174,
@@ -4403,15 +3437,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Delil, ifade ve zaman çizelgesiyle katili bul.",
-      "highlights": [
-        "Dallanan sorgular",
-        "delil panosu",
-        "6 dava"
-      ]
+      "highlights": ["Dallanan sorgular", "delil panosu", "6 dava"]
     },
     {
       "no": 175,
@@ -4428,14 +3456,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Uzay istasyonunu modül modül kur, mürettebatı yaşat.",
-      "highlights": [
-        "Oksijen/enerji ağı",
-        "olaylar"
-      ]
+      "highlights": ["Oksijen/enerji ağı", "olaylar"]
     },
     {
       "no": 176,
@@ -4452,10 +3475,7 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Kuşbakışı battle royale; daralan çember, ganimet, araç.",
       "highlights": [
         "Büyük oda için alan bazlı snapshot",
@@ -4479,10 +3499,7 @@
       "category": "card",
       "netcode": "turn",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Özgün evrenli koleksiyon kart düellosu; deste kur, mana yönet.",
       "highlights": [
         "200 kart",
@@ -4506,17 +3523,9 @@
       "category": "puzzle",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Küçük adalarda co-op fizik bulmacaları.",
-      "highlights": [
-        "Basınç plakası",
-        "taşınabilir nesneler",
-        "4 dünya",
-        "solo/co-op ölçekleme"
-      ]
+      "highlights": ["Basınç plakası", "taşınabilir nesneler", "4 dünya", "solo/co-op ölçekleme"]
     },
     {
       "no": 179,
@@ -4533,16 +3542,9 @@
       "category": "platform",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Keşif odaklı aksiyon platform; yetenekle açılan yollar.",
-      "highlights": [
-        "Birbirine bağlı harita",
-        "8 yetenek",
-        "5 boss",
-        "kayıt sistemi"
-      ]
+      "highlights": ["Birbirine bağlı harita", "8 yetenek", "5 boss", "kayıt sistemi"]
     },
     {
       "no": 180,
@@ -4559,15 +3561,9 @@
       "category": "strategy",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Sıra tabanlı ekip taktikleri; siper, isabet yüzdesi.",
-      "highlights": [
-        "Kampanya",
-        "kalıcı ölüm",
-        "yükseltme üssü"
-      ]
+      "highlights": ["Kampanya", "kalıcı ölüm", "yükseltme üssü"]
     },
     {
       "no": 181,
@@ -4584,15 +3580,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "İstanbul'da otobüs şoförlüğü; duraklar, trafik.",
-      "highlights": [
-        "Trafik davranışı",
-        "yolcu memnuniyeti",
-        "gece seferi"
-      ]
+      "highlights": ["Trafik davranışı", "yolcu memnuniyeti", "gece seferi"]
     },
     {
       "no": 182,
@@ -4609,15 +3599,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Hafif şehir kurma; imar, ulaşım, mutluluk.",
-      "highlights": [
-        "Hücre tabanlı simülasyon",
-        "bütçe",
-        "afet olayları"
-      ]
+      "highlights": ["Hücre tabanlı simülasyon", "bütçe", "afet olayları"]
     },
     {
       "no": 183,
@@ -4634,13 +3618,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Ritimli artistik patinaj.",
-      "highlights": [
-        "Figür ritmi"
-      ]
+      "highlights": ["Figür ritmi"]
     },
     {
       "no": 184,
@@ -4657,17 +3637,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Neon tünellerde yerçekimsiz araç yarışı.",
-      "highlights": [
-        "Tünel eğrisi pist",
-        "hız pedleri",
-        "silahlar",
-        "kart altyapısı paylaşımı"
-      ]
+      "highlights": ["Tünel eğrisi pist", "hız pedleri", "silahlar", "kart altyapısı paylaşımı"]
     },
     {
       "no": 185,
@@ -4684,14 +3656,9 @@
       "category": "puzzle",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Perspektifle bağlanan imkânsız yapılarda yol bul.",
-      "highlights": [
-        "Ortografik görünüm hilesi",
-        "döndürülebilir yapılar"
-      ]
+      "highlights": ["Ortografik görünüm hilesi", "döndürülebilir yapılar"]
     },
     {
       "no": 186,
@@ -4708,14 +3675,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yük taşı, rota planla, filonu büyüt.",
-      "highlights": [
-        "Yakıt/mola",
-        "sözleşmeler"
-      ]
+      "highlights": ["Yakıt/mola", "sözleşmeler"]
     },
     {
       "no": 187,
@@ -4732,14 +3694,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Yıldızlar arası ticaret ve korsanlar.",
-      "highlights": [
-        "Dinamik fiyatlar",
-        "olaylar"
-      ]
+      "highlights": ["Dinamik fiyatlar", "olaylar"]
     },
     {
       "no": 188,
@@ -4756,15 +3713,9 @@
       "category": "sports",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Futbol menajeri; kadro, taktik, transfer.",
-      "highlights": [
-        "Maç motoru metin+2D",
-        "sezon ve lig",
-        "özgün oyuncu isimleri"
-      ]
+      "highlights": ["Maç motoru metin+2D", "sezon ve lig", "özgün oyuncu isimleri"]
     },
     {
       "no": 189,
@@ -4781,14 +3732,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Perili konakta fenerlerle hayalet yakala.",
-      "highlights": [
-        "Asimetrik bir oyuncu hayalet modu"
-      ]
+      "highlights": ["Asimetrik bir oyuncu hayalet modu"]
     },
     {
       "no": 190,
@@ -4805,15 +3751,9 @@
       "category": "strategy",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Mobil tarzı şerit savaşı; kart ile birlik gönder.",
-      "highlights": [
-        "İksir ekonomisi",
-        "sunucu sim"
-      ]
+      "highlights": ["İksir ekonomisi", "sunucu sim"]
     },
     {
       "no": 191,
@@ -4830,15 +3770,9 @@
       "category": "shooter",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Arcade jet uçağı görevleri.",
-      "highlights": [
-        "Uçuş modeli",
-        "kilitlenen füzeler",
-        "10 görev"
-      ]
+      "highlights": ["Uçuş modeli", "kilitlenen füzeler", "10 görev"]
     },
     {
       "no": 192,
@@ -4855,17 +3789,9 @@
       "category": "racing",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "İstanbul Boğazı'nda sürat teknesi yarışı; dalga ve akıntı.",
-      "highlights": [
-        "Dalga yüzeyi shader'ı",
-        "akıntı alanları",
-        "köprü altları",
-        "gece modu"
-      ]
+      "highlights": ["Dalga yüzeyi shader'ı", "akıntı alanları", "köprü altları", "gece modu"]
     },
     {
       "no": 193,
@@ -4882,17 +3808,9 @@
       "category": "shooter",
       "netcode": "sim",
       "tier": "S",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Zombi dalgalarına karşı üssü savun, barikat kur.",
-      "highlights": [
-        "Sürü davranışı (sunucu)",
-        "barikat inşası",
-        "silah yükseltme",
-        "3 harita"
-      ]
+      "highlights": ["Sürü davranışı (sunucu)", "barikat inşası", "silah yükseltme", "3 harita"]
     },
     {
       "no": 194,
@@ -4909,9 +3827,7 @@
       "category": "platform",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "3D toplama platformu; açık adalar.",
       "highlights": [
         "Kamera sistemi",
@@ -4936,15 +3852,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Prosedürel galakside keşif ve tarama.",
-      "highlights": [
-        "Gezegen üretimi",
-        "yakıt/ticaret",
-        "gemi yükseltme"
-      ]
+      "highlights": ["Gezegen üretimi", "yakıt/ticaret", "gemi yükseltme"]
     },
     {
       "no": 196,
@@ -4961,15 +3871,9 @@
       "category": "action",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Fenerle karanlık ormanda birlikte hayatta kal.",
-      "highlights": [
-        "Işık mekaniği",
-        "ses ipuçları"
-      ]
+      "highlights": ["Işık mekaniği", "ses ipuçları"]
     },
     {
       "no": 197,
@@ -4986,15 +3890,9 @@
       "category": "strategy",
       "netcode": "sim",
       "tier": "A",
-      "playModes": [
-        "solo",
-        "online"
-      ],
+      "playModes": ["solo", "online"],
       "concept": "Gerçek zamanlı ada bölge savaşı; asker akışı.",
-      "highlights": [
-        "Akış birimleri",
-        "bot"
-      ]
+      "highlights": ["Akış birimleri", "bot"]
     },
     {
       "no": 198,
@@ -5011,15 +3909,9 @@
       "category": "simulation",
       "netcode": "none",
       "tier": "A",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Denizaltıyla okyanus tabanını keşfet.",
-      "highlights": [
-        "Basınç",
-        "ışık",
-        "ses tabanlı navigasyon"
-      ]
+      "highlights": ["Basınç", "ışık", "ses tabanlı navigasyon"]
     },
     {
       "no": 199,
@@ -5036,16 +3928,9 @@
       "category": "strategy",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Hafif 4X: keşfet, genişlet, sömür, yok et.",
-      "highlights": [
-        "Altıgen harita üreteci",
-        "4 rakip lider",
-        "teknoloji ağacı",
-        "kayıt"
-      ]
+      "highlights": ["Altıgen harita üreteci", "4 rakip lider", "teknoloji ağacı", "kayıt"]
     },
     {
       "no": 200,
@@ -5062,16 +3947,9 @@
       "category": "action",
       "netcode": "none",
       "tier": "S",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Issız adada topla, üret, hayatta kal.",
-      "highlights": [
-        "Üretim ağacı",
-        "gece-gündüz",
-        "açlık/su",
-        "inşa"
-      ]
+      "highlights": ["Üretim ağacı", "gece-gündüz", "açlık/su", "inşa"]
     },
     {
       "no": 201,
@@ -5088,9 +3966,7 @@
       "category": "arcade",
       "netcode": "none",
       "tier": "B",
-      "playModes": [
-        "solo"
-      ],
+      "playModes": ["solo"],
       "concept": "Deliklerden fırlayan farelere kaçmadan tokmağı indir.",
       "highlights": [
         "3x3 ve 4x4 tarla",

@@ -15,21 +15,13 @@
   },
   "version": "0.1.0",
   "releasedAt": "2026-10-21T09:00:00+03:00",
-  "controls": [
-    "mouse",
-    "touch",
-    "keyboard"
-  ],
+  "controls": ["mouse", "touch", "keyboard"],
   "ageRating": "7+",
   "orientation": "any",
   "scoring": "high-score",
   "estimatedMinutes": 5,
   "setup": {
-    "modes": [
-      "solo",
-      "local",
-      "online"
-    ],
+    "modes": ["solo", "local", "online"],
     "localPlayers": {
       "min": 2,
       "max": 4
@@ -37,21 +29,9 @@
     "options": [
       {
         "key": "category",
-        "values": [
-          "mixed",
-          "geography",
-          "science",
-          "history",
-          "sports",
-          "culture",
-          "technology"
-        ],
+        "values": ["mixed", "geography", "science", "history", "sports", "culture", "technology"],
         "defaultValue": "mixed",
-        "modes": [
-          "solo",
-          "local",
-          "online"
-        ]
+        "modes": ["solo", "local", "online"]
       }
     ]
   }

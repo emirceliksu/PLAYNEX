@@ -15,21 +15,13 @@
   },
   "version": "0.1.0",
   "releasedAt": "2026-10-21T09:00:00+03:00",
-  "controls": [
-    "mouse",
-    "touch",
-    "keyboard"
-  ],
+  "controls": ["mouse", "touch", "keyboard"],
   "ageRating": "3+",
   "orientation": "portrait",
   "scoring": "wins",
   "estimatedMinutes": 5,
   "setup": {
-    "modes": [
-      "solo",
-      "local",
-      "online"
-    ],
+    "modes": ["solo", "local", "online"],
     "localPlayers": {
       "min": 2,
       "max": 2
@@ -37,15 +29,9 @@
     "options": [
       {
         "key": "difficulty",
-        "values": [
-          "easy",
-          "normal",
-          "hard"
-        ],
+        "values": ["easy", "normal", "hard"],
         "defaultValue": "normal",
-        "modes": [
-          "solo"
-        ]
+        "modes": ["solo"]
       }
     ]
   }

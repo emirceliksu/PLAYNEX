@@ -18,7 +18,12 @@ export async function QuickPlayShelf({ games }: { games: Game[] }) {
       <div className="relative">
         <div className="-mx-4 shelf gap-3.5 px-4 py-1 md:mx-0 md:px-0">
           {games.map((game) => (
-            <CatalogGameCard key={game.slug} game={game} variant="compact" className="w-44 md:w-48" />
+            <CatalogGameCard
+              key={game.slug}
+              game={game}
+              variant="compact"
+              className="w-44 md:w-48"
+            />
           ))}
         </div>
         <div
