@@ -100,31 +100,42 @@ export async function SiperProfile({
 
         <div className="flex flex-col gap-4">
           {mine?.ok ? (
-            <div className="rounded-xl border-2 border-border-subtle bg-surface-raised p-4">
-              <p className="mb-3 font-display text-title-md">{t('quests')}</p>
-              <ul className="flex flex-col gap-3">
-                {mine.data.quests.map((quest) => (
-                  <li key={quest.key} className="flex items-center gap-3">
-                    {quest.done ? (
-                      <CheckCircle2
-                        aria-label={t('questDone')}
-                        className="size-5 shrink-0 text-mint-text"
-                      />
-                    ) : (
-                      <Circle aria-hidden className="size-5 shrink-0 text-fg-muted" />
-                    )}
-                    <XpBar
-                      className="flex-1"
-                      size="sm"
-                      value={quest.progress}
-                      max={quest.target}
-                      label={t(`quest.${quest.key}` as 'quest.play3')}
-                      valueLabel={`${quest.progress}/${quest.target} · +${quest.xp} XP`}
-                    />
-                  </li>
-                ))}
-              </ul>
-            </div>
+            <>
+              {(['daily', 'weekly'] as const).map((period) => (
+                <div
+                  key={period}
+                  className="rounded-xl border-2 border-border-subtle bg-surface-raised p-4"
+                >
+                  <p className="mb-3 font-display text-title-md">
+                    {t(period === 'daily' ? 'quests' : 'weeklyQuests')}
+                  </p>
+                  <ul className="flex flex-col gap-3">
+                    {mine.data.quests
+                      .filter((quest) => quest.period === period)
+                      .map((quest) => (
+                        <li key={quest.key} className="flex items-center gap-3">
+                          {quest.done ? (
+                            <CheckCircle2
+                              aria-label={t('questDone')}
+                              className="size-5 shrink-0 text-mint-text"
+                            />
+                          ) : (
+                            <Circle aria-hidden className="size-5 shrink-0 text-fg-muted" />
+                          )}
+                          <XpBar
+                            className="flex-1"
+                            size="sm"
+                            value={quest.progress}
+                            max={quest.target}
+                            label={t(`quest.${quest.key}` as 'quest.play3')}
+                            valueLabel={`${quest.progress}/${quest.target} · +${quest.xp} XP`}
+                          />
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              ))}
+            </>
           ) : null}
 
           <div className="rounded-xl border-2 border-border-subtle bg-surface-raised p-4">

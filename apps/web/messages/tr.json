@@ -865,7 +865,13 @@
         "knife1": "Bıçakla 1 rakip indir",
         "plant2": "2 bomba kur",
         "multi1": "Bir çift vuruş yap",
-        "damage1500": "1500 hasar ver"
+        "damage1500": "1500 hasar ver",
+        "week_play15": "Bu hafta 15 maç oyna",
+        "week_win8": "Bu hafta 8 maç kazan",
+        "week_kills100": "Bu hafta 100 rakip indir",
+        "week_headshots30": "Bu hafta 30 kafadan vuruş yap",
+        "week_plant10": "Bu hafta 10 bomba kur",
+        "week_damage10000": "Bu hafta 10.000 hasar ver"
       },
       "achievements": "Başarımlar ({n}/{total})",
       "achievement": {
@@ -943,7 +949,8 @@
       "saving": "Kaydediliyor",
       "equipped": "Kaydedildi. Bir sonraki maçta görünür.",
       "equipFailed": "Kaydedilemedi.",
-      "cosmeticsNote": "Görünümler yalnızca görünüştür, güç vermez. Seviye atladıkça ve başarım topladıkça açılır."
+      "cosmeticsNote": "Görünümler yalnızca görünüştür, güç vermez. Seviye atladıkça ve başarım topladıkça açılır.",
+      "weeklyQuests": "Haftalık görevler"
     },
     "board": {
       "title": "Siper sıralaması",

@@ -40,6 +40,8 @@ test('two signed-in players meet in a quick match under their usernames', async 
 
   // A fresh profile shows the empty Siper card, with quests and cosmetics for the owner.
   await expect(host.page.getByText('Günlük görevler')).toBeVisible();
+  await expect(host.page.getByText('Haftalık görevler')).toBeVisible();
+  await expect(host.page.getByText(/Bu hafta/).first()).toBeVisible();
   await expect(host.page.getByText('Henüz maç yok')).toBeVisible();
 
   for (const player of [host, guest]) {

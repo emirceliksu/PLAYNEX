@@ -44,6 +44,7 @@ export interface SiperStats {
 
 export interface SiperQuest {
   key: string;
+  period: 'daily' | 'weekly';
   target: number;
   progress: number;
   xp: number;

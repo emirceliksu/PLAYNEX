@@ -865,7 +865,13 @@
         "knife1": "Take down 1 opponent with the knife",
         "plant2": "Plant 2 bombs",
         "multi1": "Get a double kill",
-        "damage1500": "Deal 1500 damage"
+        "damage1500": "Deal 1500 damage",
+        "week_play15": "Play 15 matches this week",
+        "week_win8": "Win 8 matches this week",
+        "week_kills100": "Take down 100 opponents this week",
+        "week_headshots30": "Land 30 headshots this week",
+        "week_plant10": "Plant 10 bombs this week",
+        "week_damage10000": "Deal 10,000 damage this week"
       },
       "achievements": "Achievements ({n}/{total})",
       "achievement": {
@@ -943,7 +949,8 @@
       "saving": "Saving",
       "equipped": "Saved. You will wear it next match.",
       "equipFailed": "Could not save.",
-      "cosmeticsNote": "Looks are only looks and give no advantage. They unlock with levels and achievements."
+      "cosmeticsNote": "Looks are only looks and give no advantage. They unlock with levels and achievements.",
+      "weeklyQuests": "Weekly quests"
     },
     "board": {
       "title": "Siper rankings",

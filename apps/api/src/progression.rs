@@ -1,7 +1,7 @@
 use std::sync::LazyLock;
 
 use serde::{Deserialize, Serialize};
-use time::{Date, Month};
+use time::{Date, Duration, Month};
 
 // Shared with the game client, which draws the same skins and outfits.
 const COSMETICS_JSON: &str = include_str!("../../../games/3d/siper/data/cosmetics.json");
@@ -189,6 +189,59 @@ pub const QUESTS: [Quest; 8] = [
         xp: 150,
     },
 ];
+
+// Bigger goals that run from Monday to Sunday, counted over the whole week.
+pub const WEEKLY_QUESTS: [Quest; 6] = [
+    Quest {
+        key: "week_play15",
+        metric: Metric::Matches,
+        target: 15,
+        xp: 600,
+    },
+    Quest {
+        key: "week_win8",
+        metric: Metric::Wins,
+        target: 8,
+        xp: 700,
+    },
+    Quest {
+        key: "week_kills100",
+        metric: Metric::Kills,
+        target: 100,
+        xp: 600,
+    },
+    Quest {
+        key: "week_headshots30",
+        metric: Metric::Headshots,
+        target: 30,
+        xp: 600,
+    },
+    Quest {
+        key: "week_plant10",
+        metric: Metric::Plants,
+        target: 10,
+        xp: 700,
+    },
+    Quest {
+        key: "week_damage10000",
+        metric: Metric::Damage,
+        target: 10_000,
+        xp: 600,
+    },
+];
+
+/// The Monday of the week a date falls in; weekly quest progress is stored under it.
+pub fn week_start(day: Date) -> Date {
+    day - Duration::days(i64::from(day.weekday().number_days_from_monday()))
+}
+
+// Two quests a week, the same for everyone, rotating through the pool.
+pub fn weekly_quests(week: Date) -> [&'static Quest; 2] {
+    let n = (week.to_julian_day() / 7).unsigned_abs() as usize;
+    let first = n % WEEKLY_QUESTS.len();
+    let second = (first + 3) % WEEKLY_QUESTS.len();
+    [&WEEKLY_QUESTS[first], &WEEKLY_QUESTS[second]]
+}
 
 // Three quests a day, the same for everyone, rotating through the pool.
 pub fn daily_quests(day: Date) -> [&'static Quest; 3] {
@@ -392,6 +445,25 @@ mod tests {
         assert_ne!(today[0].key, today[2].key);
         let tomorrow = daily_quests(day.next_day().unwrap());
         assert_ne!(today[0].key, tomorrow[0].key);
+    }
+
+    #[test]
+    fn weeks_start_on_monday_and_rotate_their_quests() {
+        // 29 October 2026 is a Thursday.
+        let thursday = Date::from_calendar_date(2026, Month::October, 29).unwrap();
+        let monday = week_start(thursday);
+        assert_eq!(
+            monday,
+            Date::from_calendar_date(2026, Month::October, 26).unwrap()
+        );
+        assert_eq!(week_start(monday), monday);
+        let sunday = Date::from_calendar_date(2026, Month::November, 1).unwrap();
+        assert_eq!(week_start(sunday), monday);
+
+        let this_week = weekly_quests(monday);
+        assert_ne!(this_week[0].key, this_week[1].key);
+        let next_week = weekly_quests(week_start(sunday.next_day().unwrap()));
+        assert_ne!(this_week[0].key, next_week[0].key);
     }
 
     #[test]

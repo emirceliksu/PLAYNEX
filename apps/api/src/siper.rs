@@ -268,7 +268,17 @@ async fn record_player(
     let mut xp = progression::match_xp(c);
     let rating_change = progression::rating_change(c);
     let day = today();
-    for quest in progression::daily_quests(day) {
+    let week = progression::week_start(day);
+    // Daily quests are stored under the day, weekly ones under the Monday of the week.
+    let quests = progression::daily_quests(day)
+        .into_iter()
+        .map(|quest| (day, quest))
+        .chain(
+            progression::weekly_quests(week)
+                .into_iter()
+                .map(|quest| (week, quest)),
+        );
+    for (period, quest) in quests {
         let amount = progression::quest_amount(quest.metric, c);
         if amount == 0 {
             continue;
@@ -281,7 +291,7 @@ async fn record_player(
              returning completed_at is null and progress >= $5",
         )
         .bind(user_id)
-        .bind(day)
+        .bind(period)
         .bind(quest.key)
         .bind(amount)
         .bind(quest.target)
@@ -293,7 +303,7 @@ async fn record_player(
                  where user_id = $1 and day = $2 and quest = $3",
             )
             .bind(user_id)
-            .bind(day)
+            .bind(period)
             .bind(quest.key)
             .execute(&mut **tx)
             .await?;
@@ -770,6 +780,7 @@ async fn leaderboard(
 #[serde(rename_all = "camelCase")]
 struct QuestView {
     key: &'static str,
+    period: &'static str,
     target: i32,
     progress: i32,
     xp: i64,
@@ -848,20 +859,30 @@ async fn my_progress(
     let owner = owned.owner();
     let row = &owned.row;
     let day = today();
+    let week = progression::week_start(day);
     let progress: Vec<(String, i32, Option<OffsetDateTime>)> = sqlx::query_as(
         "select quest, progress, completed_at from siper_quest_progress
-         where user_id = $1 and day = $2",
+         where user_id = $1 and day in ($2, $3)",
     )
     .bind(account.id)
     .bind(day)
+    .bind(week)
     .fetch_all(&state.pool)
     .await?;
-    let quests = progression::daily_quests(day)
-        .iter()
-        .map(|quest| {
+    let periods = progression::daily_quests(day)
+        .into_iter()
+        .map(|quest| ("daily", quest))
+        .chain(
+            progression::weekly_quests(week)
+                .into_iter()
+                .map(|quest| ("weekly", quest)),
+        );
+    let quests = periods
+        .map(|(period, quest)| {
             let found = progress.iter().find(|(key, _, _)| key == quest.key);
             QuestView {
                 key: quest.key,
+                period,
                 target: quest.target,
                 progress: found.map_or(0, |(_, p, _)| *p),
                 xp: quest.xp,

@@ -419,7 +419,7 @@ playnex/
 - [ ] Arkadaşlık, engelleme, davet, çevrim içi durum (arkadaşlık istekleri, Siper partisi, engelleme ve arkadaşlara çevrim içi durum hazır; durum kapatılabilir)
 - [ ] Özel odalar ve eşleştirme (özel odalar kodla hazır, ADR 0009; eşleştirme kuyruğu ve kalıcılık açık)
 - [x] Air Hockey: sunucu otoriteli fizik, istemci tahmini/interpolasyon
-- [ ] XP, seviye, başarımlar, günlük/haftalık görevler (Siper için XP, seviye, başarımlar ve günlük görevler hazır; haftalık görevler ve diğer oyunlar açık)
+- [ ] XP, seviye, başarımlar, günlük/haftalık görevler (Siper için XP, seviye, başarımlar, günlük ve haftalık görevler hazır; diğer oyunlar açık)
 - [ ] Oyun bazlı MMR/rating ve sezon sıralamaları (Siper rütbe puanı, sıralaması ve aylık sezonları hazır; diğer oyunlar açık)
 - [ ] Bildirim, moderasyon, analitik ve ölçek testleri
 - [x] Chess Arena, Drawing Party, Trivia Battle için önceliklendirme (üçü de yayında: solo/yerel/çevrim içi)
