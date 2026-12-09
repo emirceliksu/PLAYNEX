@@ -139,8 +139,6 @@ Platform fikrinin ortaya atılması, sitede yer alması istenen oyun ve bölüm 
 
 ### Kod katkısı
 
-Bu bölüm GitHub'dan canlı okunur, elle güncellenmez.
-
 <p>
 <a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://img.shields.io/github/commit-activity/t/emirceliksu/PLAYNEX?style=flat-square&label=toplam%20commit" alt="toplam commit"></a>
 <a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://img.shields.io/github/contributors/emirceliksu/PLAYNEX?style=flat-square&label=katk%C4%B1c%C4%B1" alt="katkıcı sayısı"></a>
@@ -148,8 +146,6 @@ Bu bölüm GitHub'dan canlı okunur, elle güncellenmez.
 </p>
 
 <a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://contrib.rocks/image?repo=emirceliksu/PLAYNEX" alt="Katkıcılar" height="48"></a>
-
-Kişi bazında dağılım [Insights › Contributors](https://github.com/emirceliksu/PLAYNEX/graphs/contributors) ve [commit geçmişi](https://github.com/emirceliksu/PLAYNEX/commits/main) üzerinden görülür. Bir hesabın depoya ortak olarak eklenmesi onu katkıcı yapmaz; katkıcı listesi yalnızca `main` dalına commit atmış hesapları gösterir.
 
 ### İş paketleri
 
