@@ -657,6 +657,7 @@
         "abuse": "Hakaret ya da taciz",
         "name": "Uygunsuz kullanıcı adı",
         "griefing": "Takımını sabote etme",
+        "content": "Uygunsuz içerik",
         "other": "Diğer"
       },
       "repeat": "Toplam {n} şikâyet",
@@ -664,6 +665,12 @@
       "deleted": "silinmiş hesap",
       "resolve": "Çözüldü",
       "dismiss": "Yersiz",
+      "game": {
+        "label": "Oyun:",
+        "hidden": "Gizli",
+        "hide": "Oyunu gizle",
+        "restore": "Gizlemeyi kaldır"
+      },
       "failed": "Kaydedilemedi."
     }
   },

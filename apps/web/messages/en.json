@@ -657,6 +657,7 @@
         "abuse": "Abuse or harassment",
         "name": "Offensive username",
         "griefing": "Sabotaging the team",
+        "content": "Inappropriate content",
         "other": "Other"
       },
       "repeat": "{n} reports in total",
@@ -664,6 +665,12 @@
       "deleted": "deleted account",
       "resolve": "Resolve",
       "dismiss": "Dismiss",
+      "game": {
+        "label": "Game:",
+        "hidden": "Hidden",
+        "hide": "Hide game",
+        "restore": "Unhide game"
+      },
       "failed": "Could not save."
     }
   },

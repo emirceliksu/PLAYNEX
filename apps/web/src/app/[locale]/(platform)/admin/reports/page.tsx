@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { AdminHeader } from '@/features/admin/admin-header';
 import { adminMetadata, requireAdmin } from '@/features/admin/admin-session';
+import { ReleaseModeration } from '@/features/admin/release-moderation';
 import { ReportActions } from '@/features/siper/report-actions';
 import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
@@ -25,6 +26,9 @@ interface PlayerReport {
   status: string;
   createdAt: string;
   targetReports: number;
+  releaseId: string | null;
+  releaseTitle: string | null;
+  releaseHidden: boolean;
 }
 
 export async function generateMetadata({ params }: AdminReportsPageProps): Promise<Metadata> {
@@ -73,6 +77,22 @@ export default async function AdminReportsPage({ params }: AdminReportsPageProps
                     <Badge tone="yellow">{t('repeat', { n: report.targetReports })}</Badge>
                   ) : null}
                 </p>
+                {report.releaseId ? (
+                  <p className="flex flex-wrap items-center gap-2 text-body-sm">
+                    <span className="text-fg-muted">{t('game.label')}</span>
+                    {report.releaseHidden ? (
+                      <span className="font-medium">{report.releaseTitle}</span>
+                    ) : (
+                      <Link
+                        href={`/community/${report.releaseId}`}
+                        className="font-medium hover:underline focus-visible:outline-2 focus-visible:outline-border-focus"
+                      >
+                        {report.releaseTitle}
+                      </Link>
+                    )}
+                    {report.releaseHidden ? <Badge tone="yellow">{t('game.hidden')}</Badge> : null}
+                  </p>
+                ) : null}
                 {report.note ? (
                   <p className="text-body-sm break-words text-fg-secondary">{report.note}</p>
                 ) : null}
@@ -83,7 +103,12 @@ export default async function AdminReportsPage({ params }: AdminReportsPageProps
                   })}
                 </p>
               </div>
-              <ReportActions id={report.id} />
+              <div className="flex shrink-0 flex-col gap-2 md:items-end">
+                <ReportActions id={report.id} />
+                {report.releaseId ? (
+                  <ReleaseModeration id={report.releaseId} hidden={report.releaseHidden} />
+                ) : null}
+              </div>
             </li>
           ))}
         </ul>

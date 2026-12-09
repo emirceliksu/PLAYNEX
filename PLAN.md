@@ -455,7 +455,7 @@ Oyuncular hazır primitiflerle 2D veya 3D sahne kurar, mantığı görsel blokla
 - [x] Editör: blok düzenleyici ve test oynatma
 - [x] Topluluk sayfaları, kapak, oynatma sayfası, profil bölümü
 - [x] Uçtan uca testler ve ekran görüntüleri
-- [ ] Yönetim ekranında oyun şikâyetlerine bağlantı ve gizle/geri al düğmesi (API hazır: `/v1/admin/creator/releases/{id}/hide|restore`)
+- [x] Yönetim ekranında oyun şikâyetlerine bağlantı ve gizle/geri al düğmesi (`/v1/admin/creator/releases/{id}/hide|restore`; şikâyet listesi artık oyun kimliği, adı ve gizli durumunu da döndürür)
 - Sonraki dilimler: remix, çok oyunculu kullanıcı oyunları, delik (CSG) şekiller, çoklu seviye, ortak düzenleme, eğimli dönen cisim fiziği.
 
 ## 15. MVP kabul testleri

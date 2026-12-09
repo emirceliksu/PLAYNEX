@@ -52,3 +52,26 @@ export async function runAdminAction(
   revalidatePath('/[locale]/admin', 'layout');
   return { done: action, at: Date.now() };
 }
+
+export async function moderateRelease(
+  _: AdminActionState,
+  form: FormData,
+): Promise<AdminActionState> {
+  const token = await sessionToken();
+  const id = form.get('id');
+  const mode = form.get('mode');
+  if (!token || typeof id !== 'string' || (mode !== 'hide' && mode !== 'restore')) {
+    return { error: 'failed', at: Date.now() };
+  }
+  // The API checks the admin role again and records the action in the log.
+  const result = await callApi(`/v1/admin/creator/releases/${encodeURIComponent(id)}/${mode}`, {
+    method: 'POST',
+    token,
+    body: mode === 'hide' ? { reason: 'report' } : undefined,
+  });
+  if (!result.ok) {
+    return { error: result.body.error, at: Date.now() };
+  }
+  revalidatePath('/[locale]/admin', 'layout');
+  return { at: Date.now() };
+}

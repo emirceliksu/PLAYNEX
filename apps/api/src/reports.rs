@@ -84,6 +84,10 @@ struct ReportRow {
     #[serde(with = "time::serde::rfc3339")]
     created_at: OffsetDateTime,
     target_reports: i64,
+    // Set when the report is about a player-made game rather than a player.
+    release_id: Option<Uuid>,
+    release_title: Option<String>,
+    release_hidden: bool,
 }
 
 async fn list(
@@ -99,10 +103,12 @@ async fn list(
     let rows = sqlx::query_as::<_, ReportRow>(
         "select r.id, ru.username as reporter, tu.username as target, r.reason, r.note, r.status, r.automatic,
                 r.created_at,
-                (select count(*) from player_reports o where o.target_id = r.target_id) as target_reports
+                (select count(*) from player_reports o where o.target_id = r.target_id) as target_reports,
+                r.release_id, cr.title as release_title, (cr.hidden_at is not null) as release_hidden
          from player_reports r
          join users tu on tu.id = r.target_id
          left join users ru on ru.id = r.reporter_id
+         left join creator_releases cr on cr.id = r.release_id
          where r.status = $1
          order by r.created_at desc limit $2",
     )
