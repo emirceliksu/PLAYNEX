@@ -1,6 +1,6 @@
 import path from 'node:path';
 
-import { test } from '@playwright/test';
+import { type Page, test } from '@playwright/test';
 
 import { hideDevOverlay } from './hide-dev-overlay';
 
@@ -27,6 +27,11 @@ const playerStates = ['loading', 'ready', 'playing', 'paused', 'finished', 'erro
 
 const outputDir = path.resolve(__dirname, '../../../docs/design/screenshots');
 
+// The dev server keeps connections open under load; a capture does not need a fully idle page.
+async function settle(page: Page) {
+  await page.waitForLoadState('networkidle', { timeout: 10_000 }).catch(() => undefined);
+}
+
 test.beforeEach(async ({ page }) => {
   await hideDevOverlay(page);
 });
@@ -36,7 +41,7 @@ for (const route of routes) {
     test(`${route.name} at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: width < 768 ? 812 : 900 });
       await page.goto(route.path);
-      await page.waitForLoadState('networkidle');
+      await settle(page);
       await page.screenshot({
         path: path.join(outputDir, route.name, `${width}.png`),
         fullPage: true,
@@ -69,7 +74,7 @@ for (const state of playerStates) {
     test(`player ${state} at ${width}px`, async ({ page }) => {
       await page.setViewportSize({ width, height: width < 768 ? 812 : 800 });
       await page.goto(`/play/snake-rush?state=${state}`);
-      await page.waitForLoadState('networkidle');
+      await settle(page);
       // Give the game engine a moment to draw its idle board behind the overlay.
       await page.waitForTimeout(1500);
       await page.screenshot({ path: path.join(outputDir, 'player', `${state}-${width}.png`) });
@@ -84,7 +89,7 @@ for (const width of widths) {
     ]);
     await page.setViewportSize({ width, height: width < 768 ? 812 : 900 });
     await page.goto('/verify');
-    await page.waitForLoadState('networkidle');
+    await settle(page);
     await page.screenshot({ path: path.join(outputDir, 'verify', `${width}.png`), fullPage: true });
   });
 }
@@ -96,7 +101,7 @@ for (const width of widths) {
     ]);
     await page.setViewportSize({ width, height: width < 768 ? 812 : 900 });
     await page.goto('/reset-password');
-    await page.waitForLoadState('networkidle');
+    await settle(page);
     await page.screenshot({
       path: path.join(outputDir, 'reset-password', `${width}.png`),
       fullPage: true,

@@ -97,3 +97,17 @@ export async function resolveReport(_: ActionState, form: FormData): Promise<Act
   revalidatePath('/[locale]/admin/reports', 'page');
   return { ok: true, at: Date.now() };
 }
+
+export async function setPresence(_: ActionState, form: FormData): Promise<ActionState> {
+  const token = await sessionToken();
+  if (!token) return { error: 'unauthorized', at: Date.now() };
+  // An unchecked box sends nothing, so presence is "visible" only when the field is present.
+  const result = await callApi('/v1/me/presence', {
+    method: 'POST',
+    token,
+    body: { visible: form.get('visible') === 'on' },
+  });
+  if (!result.ok) return { error: result.body.error, at: Date.now() };
+  revalidatePath('/[locale]/friends', 'page');
+  return { ok: true, at: Date.now() };
+}

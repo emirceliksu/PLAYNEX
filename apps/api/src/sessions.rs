@@ -92,6 +92,18 @@ impl FromRequestParts<AppState> for CurrentUser {
         .fetch_optional(&state.pool)
         .await?
         .ok_or(ApiError::Unauthorized)?;
+        // Online status for friends: at most one write a minute per player, and a failure
+        // here must not fail the request itself.
+        if let Err(error) = sqlx::query(
+            "update users set last_seen_at = now()
+             where id = $1 and (last_seen_at is null or last_seen_at < now() - interval '1 minute')",
+        )
+        .bind(account.id)
+        .execute(&state.pool)
+        .await
+        {
+            tracing::warn!(%error, "could not refresh last_seen_at");
+        }
         Ok(Self(account))
     }
 }

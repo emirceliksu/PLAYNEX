@@ -20,6 +20,9 @@ struct Friend {
     username: String,
     #[serde(with = "time::serde::rfc3339")]
     since: OffsetDateTime,
+    // Only friends who share their online status have one; everyone else is null.
+    #[serde(with = "time::serde::rfc3339::option")]
+    last_seen: Option<OffsetDateTime>,
 }
 
 #[derive(Serialize)]
@@ -29,6 +32,8 @@ struct FriendList {
     incoming: Vec<Friend>,
     outgoing: Vec<Friend>,
     blocked: Vec<Friend>,
+    /// Whether the signed-in player lets friends see when they were last online.
+    show_online: bool,
 }
 
 async fn list(
@@ -36,7 +41,9 @@ async fn list(
     State(state): State<AppState>,
 ) -> Result<Json<FriendList>, ApiError> {
     let friends = sqlx::query_as::<_, Friend>(
-        "select u.username, f.accepted_at as since from friendships f
+        "select u.username, f.accepted_at as since,
+                case when u.show_online then u.last_seen_at end as last_seen
+         from friendships f
          join users u on u.id = case when f.requester_id = $1 then f.addressee_id else f.requester_id end
          where (f.requester_id = $1 or f.addressee_id = $1) and f.status = 'accepted'
          order by u.username",
@@ -45,7 +52,8 @@ async fn list(
     .fetch_all(&state.pool)
     .await?;
     let incoming = sqlx::query_as::<_, Friend>(
-        "select u.username, f.created_at as since from friendships f
+        "select u.username, f.created_at as since, null::timestamptz as last_seen
+         from friendships f
          join users u on u.id = f.requester_id
          where f.addressee_id = $1 and f.status = 'pending' order by f.created_at desc",
     )
@@ -53,7 +61,8 @@ async fn list(
     .fetch_all(&state.pool)
     .await?;
     let outgoing = sqlx::query_as::<_, Friend>(
-        "select u.username, f.created_at as since from friendships f
+        "select u.username, f.created_at as since, null::timestamptz as last_seen
+         from friendships f
          join users u on u.id = f.addressee_id
          where f.requester_id = $1 and f.status = 'pending' order by f.created_at desc",
     )
@@ -61,18 +70,24 @@ async fn list(
     .fetch_all(&state.pool)
     .await?;
     let blocked = sqlx::query_as::<_, Friend>(
-        "select u.username, b.created_at as since from player_blocks b
+        "select u.username, b.created_at as since, null::timestamptz as last_seen
+         from player_blocks b
          join users u on u.id = b.blocked_id
          where b.blocker_id = $1 order by u.username",
     )
     .bind(account.id)
     .fetch_all(&state.pool)
     .await?;
+    let (show_online,): (bool,) = sqlx::query_as("select show_online from users where id = $1")
+        .bind(account.id)
+        .fetch_one(&state.pool)
+        .await?;
     Ok(Json(FriendList {
         friends,
         incoming,
         outgoing,
         blocked,
+        show_online,
     }))
 }
 
@@ -241,6 +256,24 @@ async fn block(
     Ok(StatusCode::NO_CONTENT)
 }
 
+#[derive(Deserialize)]
+struct Presence {
+    visible: bool,
+}
+
+async fn set_presence(
+    CurrentUser(account): CurrentUser,
+    State(state): State<AppState>,
+    Json(body): Json<Presence>,
+) -> Result<StatusCode, ApiError> {
+    sqlx::query("update users set show_online = $2 where id = $1")
+        .bind(account.id)
+        .bind(body.visible)
+        .execute(&state.pool)
+        .await?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
 async fn unblock(
     CurrentUser(account): CurrentUser,
     State(state): State<AppState>,
@@ -260,6 +293,7 @@ pub fn router() -> Router<AppState> {
         .route("/v1/friends", get(list).post(request))
         .route("/v1/friends/{username}/accept", post(accept))
         .route("/v1/friends/{username}", axum::routing::delete(remove))
+        .route("/v1/me/presence", post(set_presence))
         .route("/v1/blocks", post(block))
         .route("/v1/blocks/{username}", axum::routing::delete(unblock))
 }

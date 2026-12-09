@@ -1004,7 +1004,10 @@
       "block": "Block",
       "unblock": "Unblock",
       "blocked": "Blocked ({n})",
-      "blockedHint": "Players you block cannot send you friend requests."
+      "blockedHint": "Players you block cannot send you friend requests.",
+      "showOnline": "Let my friends see when I am online",
+      "online": "Online",
+      "lastSeen": "Last seen {when}"
     }
   },
   "creator": {

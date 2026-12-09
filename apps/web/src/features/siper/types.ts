@@ -72,10 +72,11 @@ export interface SiperBoardEntry {
 }
 
 export interface FriendList {
-  friends: { username: string; since: string }[];
+  friends: { username: string; since: string; lastSeen: string | null }[];
   incoming: { username: string; since: string }[];
   outgoing: { username: string; since: string }[];
   blocked: { username: string; since: string }[];
+  showOnline: boolean;
 }
 
 export const ACHIEVEMENTS = [

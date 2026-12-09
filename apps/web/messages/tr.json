@@ -1004,7 +1004,10 @@
       "block": "Engelle",
       "unblock": "Engeli kaldır",
       "blocked": "Engellediklerin ({n})",
-      "blockedHint": "Engellediğin oyuncular sana arkadaşlık isteği gönderemez."
+      "blockedHint": "Engellediğin oyuncular sana arkadaşlık isteği gönderemez.",
+      "showOnline": "Çevrim içi durumumu arkadaşlarım görsün",
+      "online": "Çevrim içi",
+      "lastSeen": "Son görülme {when}"
     }
   },
   "creator": {

@@ -8,12 +8,13 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { SectionHeader } from '@/components/section-header';
 import { AddFriendForm } from '@/features/siper/add-friend-form';
 import { FriendButton } from '@/features/siper/friend-button';
+import { PresenceToggle } from '@/features/siper/presence-toggle';
 import type { FriendList } from '@/features/siper/types';
 import { Link, redirect } from '@/i18n/navigation';
 import { resolveLocale, routing } from '@/i18n/routing';
 import { callApi } from '@/lib/auth/api';
 import { getCurrentAccount, sessionToken } from '@/lib/auth/session';
-import { formatDate } from '@/lib/format';
+import { formatDate, formatRelative } from '@/lib/format';
 
 interface FriendsPageProps {
   params: Promise<{ locale: string }>;
@@ -40,6 +41,33 @@ function Person({ username, children }: { username: string; children?: ReactNode
   );
 }
 
+const ONLINE_WINDOW_MS = 5 * 60 * 1000;
+
+async function PresenceLabel({
+  lastSeen,
+  now,
+  locale,
+}: {
+  lastSeen: string | null;
+  now: string;
+  locale: string;
+}) {
+  const t = await getTranslations('siper.friends');
+  if (!lastSeen) return null;
+  const online = new Date(now).getTime() - new Date(lastSeen).getTime() < ONLINE_WINDOW_MS;
+  return (
+    <span className="flex items-center gap-1.5 text-label-sm text-fg-muted">
+      <span
+        aria-hidden
+        className={
+          online ? 'size-2 rounded-full bg-mint-solid' : 'size-2 rounded-full bg-fg-muted/40'
+        }
+      />
+      {online ? t('online') : t('lastSeen', { when: formatRelative(lastSeen, locale, now) })}
+    </span>
+  );
+}
+
 export default async function FriendsPage({ params }: FriendsPageProps) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) {
@@ -57,7 +85,8 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
   if (!result.ok) {
     throw new Error(`friends failed: ${result.body.error}`);
   }
-  const { friends, incoming, outgoing, blocked } = result.data;
+  const { friends, incoming, outgoing, blocked, showOnline } = result.data;
+  const now = new Date().toISOString();
 
   return (
     <div className="flex flex-col gap-10">
@@ -67,6 +96,7 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
       </header>
 
       <AddFriendForm />
+      <PresenceToggle visible={showOnline} />
 
       {incoming.length > 0 ? (
         <section className="flex flex-col gap-4">
@@ -107,6 +137,7 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
           <ul className="grid gap-2 md:grid-cols-2">
             {friends.map((friend) => (
               <Person key={friend.username} username={friend.username}>
+                <PresenceLabel lastSeen={friend.lastSeen} now={now} locale={locale} />
                 <span className="hidden text-label-sm text-fg-muted sm:inline">
                   {t('since', { date: formatDate(friend.since, locale) })}
                 </span>
