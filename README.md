@@ -121,7 +121,7 @@ docs/                  Tasarım yönü, karar kayıtları, ekran görüntüleri
 <br><b>Emir Çeliksu</b>
 <br><sub>Geliştirici</sub>
 <br><br>
-<img src="https://img.shields.io/badge/commit-150-2f6feb?style=for-the-badge" alt="150 commit">
+<a href="https://github.com/emirceliksu/PLAYNEX/commits/main?author=emirceliksu"><img src="https://img.shields.io/github/commit-activity/t/emirceliksu/PLAYNEX?style=for-the-badge&color=2f6feb&label=commit" alt="commit sayısı"></a>
 <br><br>
 Mimari ve teknoloji seçimi, veritabanı, HTTP API, hesap ve kimlik doğrulama, gerçek zamanlı oyun sunucusu, web arayüzü, tasarım sistemi, 12 oyunun tamamı, atölye ve oyun motoru, test, dağıtım, dokümantasyon
 </td>
@@ -139,12 +139,17 @@ Platform fikrinin ortaya atılması, sitede yer alması istenen oyun ve bölüm 
 
 ### Kod katkısı
 
-```text
-Emir Çeliksu     ████████████████████  150 commit  (%100)
-Mikail Turkoglu  ░░░░░░░░░░░░░░░░░░░░    0 commit  (%0)
-```
+Bu bölüm GitHub'dan canlı okunur, elle güncellenmez.
 
-Depodaki 150 commit'in tamamı Emir Çeliksu tarafından atıldı; 93.227 satır eklendi, 6.396 satır silindi. Dağılım [Insights › Contributors](https://github.com/emirceliksu/PLAYNEX/graphs/contributors) ve [commit geçmişi](https://github.com/emirceliksu/PLAYNEX/commits/main) üzerinden doğrulanabilir. Bir hesabın depoya ortak olarak eklenmesi onu katkıcı yapmaz; katkıcı listesi yalnızca `main` dalına commit atmış hesapları gösterir.
+<p>
+<a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://img.shields.io/github/commit-activity/t/emirceliksu/PLAYNEX?style=flat-square&label=toplam%20commit" alt="toplam commit"></a>
+<a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://img.shields.io/github/contributors/emirceliksu/PLAYNEX?style=flat-square&label=katk%C4%B1c%C4%B1" alt="katkıcı sayısı"></a>
+<a href="https://github.com/emirceliksu/PLAYNEX/commits/main"><img src="https://img.shields.io/github/last-commit/emirceliksu/PLAYNEX/main?style=flat-square&label=son%20commit" alt="son commit"></a>
+</p>
+
+<a href="https://github.com/emirceliksu/PLAYNEX/graphs/contributors"><img src="https://contrib.rocks/image?repo=emirceliksu/PLAYNEX" alt="Katkıcılar" height="48"></a>
+
+Kişi bazında dağılım [Insights › Contributors](https://github.com/emirceliksu/PLAYNEX/graphs/contributors) ve [commit geçmişi](https://github.com/emirceliksu/PLAYNEX/commits/main) üzerinden görülür. Bir hesabın depoya ortak olarak eklenmesi onu katkıcı yapmaz; katkıcı listesi yalnızca `main` dalına commit atmış hesapları gösterir.
 
 ### İş paketleri
 
