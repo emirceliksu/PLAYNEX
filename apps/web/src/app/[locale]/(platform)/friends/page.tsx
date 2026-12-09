@@ -57,7 +57,7 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
   if (!result.ok) {
     throw new Error(`friends failed: ${result.body.error}`);
   }
-  const { friends, incoming, outgoing } = result.data;
+  const { friends, incoming, outgoing, blocked } = result.data;
 
   return (
     <div className="flex flex-col gap-10">
@@ -87,6 +87,12 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
                   variant="ghost"
                   decline
                 />
+                <FriendButton
+                  username={request.username}
+                  intent="block"
+                  label={t('block')}
+                  variant="ghost"
+                />
               </Person>
             ))}
           </ul>
@@ -110,6 +116,12 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
                   label={t('remove')}
                   variant="ghost"
                 />
+                <FriendButton
+                  username={friend.username}
+                  intent="block"
+                  label={t('block')}
+                  variant="ghost"
+                />
               </Person>
             ))}
           </ul>
@@ -128,6 +140,24 @@ export default async function FriendsPage({ params }: FriendsPageProps) {
                   label={t('cancel')}
                   variant="ghost"
                   decline
+                />
+              </Person>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      {blocked.length > 0 ? (
+        <section className="flex flex-col gap-4">
+          <SectionHeader title={t('blocked', { n: blocked.length })} hint={t('blockedHint')} />
+          <ul className="grid gap-2 md:grid-cols-2">
+            {blocked.map((player) => (
+              <Person key={player.username} username={player.username}>
+                <FriendButton
+                  username={player.username}
+                  intent="unblock"
+                  label={t('unblock')}
+                  variant="ghost"
                 />
               </Person>
             ))}

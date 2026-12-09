@@ -33,6 +33,7 @@ pub struct AppState {
     pub admin_emails: Arc<[String]>,
     pub ticket_key: Option<Arc<[u8]>>,
     pub internal_token: Option<Arc<str>>,
+    pub register_limit: u32,
     pub replays: Arc<tokio::sync::Semaphore>,
 }
 
@@ -86,6 +87,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             .realtime_account_secret
             .map(|secret| Arc::from(secret.into_bytes())),
         internal_token: config.internal_token.map(Arc::from),
+        register_limit: config.register_limit,
         replays: creator::replay_slots(),
     };
 

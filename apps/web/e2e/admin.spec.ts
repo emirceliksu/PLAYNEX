@@ -96,9 +96,12 @@ test('an admin suspends a player and lifts the suspension', async ({ browser, re
   await expect(admin.getByText('1 hesap')).toBeVisible();
   const row = admin.getByRole('listitem').filter({ hasText: `@${username}` });
 
-  await row.getByRole('button', { name: 'Askıya al' }).click();
   const dialog = admin.getByRole('dialog');
-  await expect(dialog).toContainText(`${username} askıya alınsın mı?`);
+  // A click that lands before the page hydrates does nothing; try again until it opens.
+  await expect(async () => {
+    await row.getByRole('button', { name: 'Askıya al' }).click();
+    await expect(dialog).toContainText(`${username} askıya alınsın mı?`, { timeout: 2_000 });
+  }).toPass({ timeout: 20_000 });
   await dialog.getByRole('button', { name: 'Askıya al' }).click();
   await expect(row.getByRole('status')).toHaveText(`${username} askıya alındı.`);
   await expect(row.getByText('Askıda')).toBeVisible();

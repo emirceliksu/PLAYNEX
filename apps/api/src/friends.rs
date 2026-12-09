@@ -28,6 +28,7 @@ struct FriendList {
     friends: Vec<Friend>,
     incoming: Vec<Friend>,
     outgoing: Vec<Friend>,
+    blocked: Vec<Friend>,
 }
 
 async fn list(
@@ -59,10 +60,19 @@ async fn list(
     .bind(account.id)
     .fetch_all(&state.pool)
     .await?;
+    let blocked = sqlx::query_as::<_, Friend>(
+        "select u.username, b.created_at as since from player_blocks b
+         join users u on u.id = b.blocked_id
+         where b.blocker_id = $1 order by u.username",
+    )
+    .bind(account.id)
+    .fetch_all(&state.pool)
+    .await?;
     Ok(Json(FriendList {
         friends,
         incoming,
         outgoing,
+        blocked,
     }))
 }
 
@@ -75,6 +85,17 @@ async fn target(state: &AppState, username: &str) -> Result<Uuid, ApiError> {
     .fetch_optional(&state.pool)
     .await?;
     found.map(|(id,)| id).ok_or(ApiError::NotFound)
+}
+
+async fn is_blocked(state: &AppState, blocker: Uuid, blocked: Uuid) -> Result<bool, ApiError> {
+    let (found,): (bool,) = sqlx::query_as(
+        "select exists (select 1 from player_blocks where blocker_id = $1 and blocked_id = $2)",
+    )
+    .bind(blocker)
+    .bind(blocked)
+    .fetch_one(&state.pool)
+    .await?;
+    Ok(found)
 }
 
 #[derive(Deserialize)]
@@ -97,6 +118,13 @@ async fn request(
     let other = target(&state, &body.username).await?;
     if other == account.id {
         return Err(ApiError::Conflict("cannot_target_self"));
+    }
+    // Someone who blocked you looks the same as someone who does not exist.
+    if is_blocked(&state, other, account.id).await? {
+        return Err(ApiError::NotFound);
+    }
+    if is_blocked(&state, account.id, other).await? {
+        return Err(ApiError::Conflict("blocked"));
     }
     let accepted = sqlx::query(
         "update friendships set status = 'accepted', accepted_at = now()
@@ -176,9 +204,62 @@ async fn remove(
     Ok(StatusCode::NO_CONTENT)
 }
 
+// Blocking also ends any friendship or open request between the two players.
+async fn block(
+    CurrentUser(account): CurrentUser,
+    State(state): State<AppState>,
+    Json(body): Json<Request>,
+) -> Result<StatusCode, ApiError> {
+    state.limiter.check(
+        "block",
+        &account.id.to_string(),
+        30,
+        Duration::from_secs(3600),
+    )?;
+    let other = target(&state, &body.username).await?;
+    if other == account.id {
+        return Err(ApiError::Conflict("cannot_target_self"));
+    }
+    let mut tx = state.pool.begin().await?;
+    sqlx::query(
+        "insert into player_blocks (blocker_id, blocked_id) values ($1, $2)
+         on conflict do nothing",
+    )
+    .bind(account.id)
+    .bind(other)
+    .execute(&mut *tx)
+    .await?;
+    sqlx::query(
+        "delete from friendships
+         where (requester_id = $1 and addressee_id = $2) or (requester_id = $2 and addressee_id = $1)",
+    )
+    .bind(account.id)
+    .bind(other)
+    .execute(&mut *tx)
+    .await?;
+    tx.commit().await?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
+async fn unblock(
+    CurrentUser(account): CurrentUser,
+    State(state): State<AppState>,
+    Path(username): Path<String>,
+) -> Result<StatusCode, ApiError> {
+    let other = target(&state, &username).await?;
+    sqlx::query("delete from player_blocks where blocker_id = $1 and blocked_id = $2")
+        .bind(account.id)
+        .bind(other)
+        .execute(&state.pool)
+        .await?;
+    Ok(StatusCode::NO_CONTENT)
+}
+
 pub fn router() -> Router<AppState> {
     Router::new()
         .route("/v1/friends", get(list).post(request))
         .route("/v1/friends/{username}/accept", post(accept))
         .route("/v1/friends/{username}", axum::routing::delete(remove))
+        .route("/v1/blocks", post(block))
+        .route("/v1/blocks/{username}", axum::routing::delete(unblock))
 }

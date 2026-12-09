@@ -416,7 +416,7 @@ playnex/
 **Çıkış kriteri:** 5 oyun başlatılır; güvenli oturum, doğrulanmış skor, mobil uyum ve yedek geri yükleme testi çalışır.
 
 ### Faz 2 — Sosyal ve rekabet (5–8 hafta)
-- [ ] Arkadaşlık, engelleme, davet, çevrim içi durum (arkadaşlık istekleri ve Siper partisi hazır; engelleme ve çevrim içi durum açık)
+- [ ] Arkadaşlık, engelleme, davet, çevrim içi durum (arkadaşlık istekleri, Siper partisi ve engelleme hazır; çevrim içi durum açık)
 - [ ] Özel odalar ve eşleştirme (özel odalar kodla hazır, ADR 0009; eşleştirme kuyruğu ve kalıcılık açık)
 - [x] Air Hockey: sunucu otoriteli fizik, istemci tahmini/interpolasyon
 - [ ] XP, seviye, başarımlar, günlük/haftalık görevler (Siper için XP, seviye, başarımlar ve günlük görevler hazır; haftalık görevler ve diğer oyunlar açık)

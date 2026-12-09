@@ -75,6 +75,7 @@ export interface FriendList {
   friends: { username: string; since: string }[];
   incoming: { username: string; since: string }[];
   outgoing: { username: string; since: string }[];
+  blocked: { username: string; since: string }[];
 }
 
 export const ACHIEVEMENTS = [

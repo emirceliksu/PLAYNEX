@@ -1,15 +1,21 @@
 'use client';
 
 import { Button } from '@playnex/ui';
-import { Check, UserMinus, UserPlus, X } from 'lucide-react';
+import { Ban, Check, UserCheck, UserMinus, UserPlus, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { useActionState } from 'react';
 
 import { type ActionState, friendAction } from './actions';
 
-export type FriendIntent = 'request' | 'accept' | 'remove';
+export type FriendIntent = 'request' | 'accept' | 'remove' | 'block' | 'unblock';
 
-const icons = { request: UserPlus, accept: Check, remove: UserMinus } as const;
+const icons = {
+  request: UserPlus,
+  accept: Check,
+  remove: UserMinus,
+  block: Ban,
+  unblock: UserCheck,
+} as const;
 
 export function FriendButton({
   username,

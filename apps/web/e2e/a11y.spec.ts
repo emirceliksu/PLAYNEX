@@ -20,6 +20,9 @@ for (const route of routes) {
       await page.setViewportSize({ width, height: width < 768 ? 812 : 900 });
       await page.goto(route);
       await page.waitForLoadState('networkidle');
+      // The dev server can answer with a bare document while it compiles a route.
+      await expect(page.locator('html')).toHaveAttribute('lang', /.+/);
+      await expect(page).toHaveTitle(/.+/);
 
       const { violations } = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])

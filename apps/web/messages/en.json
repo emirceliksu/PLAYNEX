@@ -998,8 +998,13 @@
         "cannot_target_self": "You cannot add yourself.",
         "friend_limit": "You reached the friend limit.",
         "rate_limited": "Too fast, wait a moment.",
-        "unauthorized": "Sign in first."
-      }
+        "unauthorized": "Sign in first.",
+        "blocked": "Unblock this player first."
+      },
+      "block": "Block",
+      "unblock": "Unblock",
+      "blocked": "Blocked ({n})",
+      "blockedHint": "Players you block cannot send you friend requests."
     }
   },
   "creator": {

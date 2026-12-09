@@ -3,6 +3,7 @@ use std::env;
 use thiserror::Error;
 
 const DEFAULT_PORT: u16 = 8080;
+const DEFAULT_REGISTER_LIMIT: u32 = 5;
 
 #[derive(Debug, Error)]
 pub enum ConfigError {
@@ -24,6 +25,9 @@ pub struct Config {
     pub realtime_account_secret: Option<String>,
     /// Lets the realtime service post match results to the internal endpoints.
     pub internal_token: Option<String>,
+    /// Sign-ups allowed per client every ten minutes. Local development and the end-to-end
+    /// suite raise it; deployments keep the default.
+    pub register_limit: u32,
 }
 
 fn required(name: &'static str) -> Result<String, ConfigError> {
@@ -46,6 +50,17 @@ fn parse_port(name: &'static str, fallback: u16) -> Result<u16, ConfigError> {
     }
 }
 
+fn parse_limit(name: &'static str, fallback: u32) -> Result<u32, ConfigError> {
+    match optional(name) {
+        None => Ok(fallback),
+        Some(value) => value
+            .parse()
+            .ok()
+            .filter(|limit| *limit > 0)
+            .ok_or(ConfigError::Invalid { name, value }),
+    }
+}
+
 impl Config {
     pub fn from_env() -> Result<Self, ConfigError> {
         Ok(Self {
@@ -62,6 +77,7 @@ impl Config {
                 .unwrap_or_default(),
             realtime_account_secret: optional("REALTIME_ACCOUNT_SECRET").filter(|s| s.len() >= 32),
             internal_token: optional("INTERNAL_API_TOKEN").filter(|s| s.len() >= 32),
+            register_limit: parse_limit("REGISTER_LIMIT", DEFAULT_REGISTER_LIMIT)?,
         })
     }
 }

@@ -44,11 +44,19 @@ export async function friendAction(_: ActionState, form: FormData): Promise<Acti
       ? await callApi(`/v1/friends/${name}/accept`, { method: 'POST', token })
       : intent === 'remove'
         ? await callApi(`/v1/friends/${name}`, { method: 'DELETE', token })
-        : await callApi('/v1/friends', {
-            method: 'POST',
-            token,
-            body: { username: username.trim() },
-          });
+        : intent === 'block'
+          ? await callApi('/v1/blocks', {
+              method: 'POST',
+              token,
+              body: { username: username.trim() },
+            })
+          : intent === 'unblock'
+            ? await callApi(`/v1/blocks/${name}`, { method: 'DELETE', token })
+            : await callApi('/v1/friends', {
+                method: 'POST',
+                token,
+                body: { username: username.trim() },
+              });
   if (!result.ok) return { error: result.body.error, at: Date.now() };
   revalidatePath('/[locale]/friends', 'page');
   revalidatePath('/[locale]/profile/[username]', 'page');

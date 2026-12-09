@@ -998,8 +998,13 @@
         "cannot_target_self": "Kendini ekleyemezsin.",
         "friend_limit": "Arkadaş sınırına ulaştın.",
         "rate_limited": "Çok hızlı, biraz bekle.",
-        "unauthorized": "Önce giriş yap."
-      }
+        "unauthorized": "Önce giriş yap.",
+        "blocked": "Önce engeli kaldırman gerekiyor."
+      },
+      "block": "Engelle",
+      "unblock": "Engeli kaldır",
+      "blocked": "Engellediklerin ({n})",
+      "blockedHint": "Engellediğin oyuncular sana arkadaşlık isteği gönderemez."
     }
   },
   "creator": {
