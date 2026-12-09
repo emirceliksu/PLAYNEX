@@ -111,3 +111,54 @@ infrastructure/edge    Üretimdeki tek giriş noktasının Caddy ayarı
 infrastructure/migrations  PostgreSQL migration'ları (sqlx)
 docs/                  Tasarım yönü, karar kayıtları, ekran görüntüleri
 ```
+
+## Ekip ve görev dağılımı
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/emirceliksu"><img src="https://github.com/emirceliksu.png?size=200" width="100" alt="Emir Çeliksu"></a>
+<br><b>Emir Çeliksu</b>
+<br><sub>Geliştirici</sub>
+<br><br>
+<img src="https://img.shields.io/badge/commit-150-2f6feb?style=for-the-badge" alt="150 commit">
+<br><br>
+Mimari ve teknoloji seçimi, veritabanı, HTTP API, hesap ve kimlik doğrulama, gerçek zamanlı oyun sunucusu, web arayüzü, tasarım sistemi, 12 oyunun tamamı, atölye ve oyun motoru, test, dağıtım, dokümantasyon
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/Mikail0633"><img src="https://github.com/Mikail0633.png?size=200" width="100" alt="Mikail Turkoglu"></a>
+<br><b>Mikail Turkoglu</b>
+<br><sub>Fikir ve geri bildirim</sub>
+<br><br>
+<img src="https://img.shields.io/badge/fikir%20a%C5%9Famas%C4%B1-%C3%B6neri-8b949e?style=for-the-badge" alt="fikir aşaması">
+<br><br>
+Platform fikrinin ortaya atılması, sitede yer alması istenen oyun ve bölüm önerileri
+</td>
+</tr>
+</table>
+
+### Kod katkısı
+
+```text
+Emir Çeliksu     ████████████████████  150 commit  (%100)
+Mikail Turkoglu  ░░░░░░░░░░░░░░░░░░░░    0 commit  (%0)
+```
+
+Depodaki 150 commit'in tamamı Emir Çeliksu tarafından atıldı; 93.227 satır eklendi, 6.396 satır silindi. Dağılım [Insights › Contributors](https://github.com/emirceliksu/PLAYNEX/graphs/contributors) ve [commit geçmişi](https://github.com/emirceliksu/PLAYNEX/commits/main) üzerinden doğrulanabilir. Bir hesabın depoya ortak olarak eklenmesi onu katkıcı yapmaz; katkıcı listesi yalnızca `main` dalına commit atmış hesapları gösterir.
+
+### İş paketleri
+
+| İş paketi                                  | Sorumlu         |
+| ------------------------------------------ | --------------- |
+| Ürün fikri                                 | Mikail Turkoglu |
+| Özellik ve oyun önerileri                  | Mikail Turkoglu |
+| Mimari, monorepo yapısı ve karar kayıtları | Emir Çeliksu    |
+| Veritabanı tasarımı ve migration'lar       | Emir Çeliksu    |
+| HTTP API, hesap ve kimlik doğrulama         | Emir Çeliksu    |
+| Gerçek zamanlı oyun sunucusu               | Emir Çeliksu    |
+| Web arayüzü, tasarım sistemi ve çeviri     | Emir Çeliksu    |
+| Katalogtaki 12 oyun ve oyun SDK'sı          | Emir Çeliksu    |
+| Atölye, blok editörü ve WebAssembly motoru | Emir Çeliksu    |
+| Test ve uçtan uca senaryolar                | Emir Çeliksu    |
+| Dağıtım ve üretim ortamı                   | Emir Çeliksu    |
+| Dokümantasyon                               | Emir Çeliksu    |
