@@ -155,11 +155,11 @@ Platform fikrinin ortaya atılması, sitede yer alması istenen oyun ve bölüm 
 | Özellik ve oyun önerileri                  | Mikail Turkoglu |
 | Mimari, monorepo yapısı ve karar kayıtları | Emir Çeliksu    |
 | Veritabanı tasarımı ve migration'lar       | Emir Çeliksu    |
-| HTTP API, hesap ve kimlik doğrulama         | Emir Çeliksu    |
+| HTTP API, hesap ve kimlik doğrulama        | Emir Çeliksu    |
 | Gerçek zamanlı oyun sunucusu               | Emir Çeliksu    |
 | Web arayüzü, tasarım sistemi ve çeviri     | Emir Çeliksu    |
-| Katalogtaki 12 oyun ve oyun SDK'sı          | Emir Çeliksu    |
+| Katalogtaki 12 oyun ve oyun SDK'sı         | Emir Çeliksu    |
 | Atölye, blok editörü ve WebAssembly motoru | Emir Çeliksu    |
-| Test ve uçtan uca senaryolar                | Emir Çeliksu    |
+| Test ve uçtan uca senaryolar               | Emir Çeliksu    |
 | Dağıtım ve üretim ortamı                   | Emir Çeliksu    |
-| Dokümantasyon                               | Emir Çeliksu    |
+| Dokümantasyon                              | Emir Çeliksu    |

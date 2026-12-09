@@ -99,97 +99,97 @@ export function LeaderboardTable({
         const entries = activeGame ? (boards[activeGame.slug]?.[window] ?? []) : [];
         return (
           <TabsContent key={window} value={window} className="mt-0">
-              {entries.length === 0 ? (
-                <EmptyState
-                  scene="podium"
-                  title={labels.emptyTitle}
-                  description={labels.emptyDescription}
-                />
-              ) : (
-                <div className="overflow-hidden rounded-2xl border border-border-subtle bg-surface-raised shadow-raised">
-                  <table className="w-full border-collapse">
-                    <thead>
-                      <tr className="border-b border-border-subtle bg-surface-sunken/50 text-left text-label-sm text-fg-muted uppercase">
-                        <th scope="col" className="w-14 px-3 py-3 md:px-4">
-                          {labels.rank}
-                        </th>
-                        <th scope="col" className="px-3 py-3 md:px-4">
-                          {labels.player}
-                        </th>
-                        <th scope="col" className="hidden px-4 py-3 md:table-cell">
-                          {labels.when}
-                        </th>
-                        <th scope="col" className="px-3 py-3 text-right md:px-4">
-                          {labels.score}
-                        </th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y-2 divide-border-subtle">
-                      {entries.map((entry) => {
-                        const isYou = entry.player.username === currentUsername;
-                        const medal = podium[entry.rank - 1];
-                        return (
-                          <tr
-                            key={entry.player.username}
-                            className={isYou ? 'bg-brand-soft/40' : undefined}
-                          >
-                            <td className="px-3 py-2.5 md:px-4">
-                              <span
-                                className={`inline-flex size-7 items-center justify-center rounded-full font-display text-label-md tabular-nums ${medal ?? 'text-fg-muted'}`}
-                              >
-                                {entry.rank}
-                              </span>
-                            </td>
-                            <td className="px-3 py-2.5 md:px-4">
-                              <div className="flex items-center gap-3">
-                                <Avatar
-                                  name={entry.player.displayName}
-                                  seed={entry.player.avatarSeed}
-                                  size="sm"
-                                />
-                                <div className="min-w-0">
-                                  <div className="flex items-center gap-2">
-                                    <Link
-                                      href={`/profile/${entry.player.username}`}
-                                      className="truncate font-display text-label-md text-fg-primary hover:underline"
-                                    >
-                                      {entry.player.displayName}
-                                    </Link>
-                                    {isYou ? (
-                                      <Badge tone="brand" size="sm">
-                                        ●
-                                      </Badge>
-                                    ) : null}
-                                  </div>
-                                  <p className="text-label-sm text-fg-muted">
-                                    @{entry.player.username}
-                                  </p>
+            {entries.length === 0 ? (
+              <EmptyState
+                scene="podium"
+                title={labels.emptyTitle}
+                description={labels.emptyDescription}
+              />
+            ) : (
+              <div className="overflow-hidden rounded-2xl border border-border-subtle bg-surface-raised shadow-raised">
+                <table className="w-full border-collapse">
+                  <thead>
+                    <tr className="border-b border-border-subtle bg-surface-sunken/50 text-left text-label-sm text-fg-muted uppercase">
+                      <th scope="col" className="w-14 px-3 py-3 md:px-4">
+                        {labels.rank}
+                      </th>
+                      <th scope="col" className="px-3 py-3 md:px-4">
+                        {labels.player}
+                      </th>
+                      <th scope="col" className="hidden px-4 py-3 md:table-cell">
+                        {labels.when}
+                      </th>
+                      <th scope="col" className="px-3 py-3 text-right md:px-4">
+                        {labels.score}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y-2 divide-border-subtle">
+                    {entries.map((entry) => {
+                      const isYou = entry.player.username === currentUsername;
+                      const medal = podium[entry.rank - 1];
+                      return (
+                        <tr
+                          key={entry.player.username}
+                          className={isYou ? 'bg-brand-soft/40' : undefined}
+                        >
+                          <td className="px-3 py-2.5 md:px-4">
+                            <span
+                              className={`inline-flex size-7 items-center justify-center rounded-full font-display text-label-md tabular-nums ${medal ?? 'text-fg-muted'}`}
+                            >
+                              {entry.rank}
+                            </span>
+                          </td>
+                          <td className="px-3 py-2.5 md:px-4">
+                            <div className="flex items-center gap-3">
+                              <Avatar
+                                name={entry.player.displayName}
+                                seed={entry.player.avatarSeed}
+                                size="sm"
+                              />
+                              <div className="min-w-0">
+                                <div className="flex items-center gap-2">
+                                  <Link
+                                    href={`/profile/${entry.player.username}`}
+                                    className="truncate font-display text-label-md text-fg-primary hover:underline"
+                                  >
+                                    {entry.player.displayName}
+                                  </Link>
+                                  {isYou ? (
+                                    <Badge tone="brand" size="sm">
+                                      ●
+                                    </Badge>
+                                  ) : null}
                                 </div>
+                                <p className="text-label-sm text-fg-muted">
+                                  @{entry.player.username}
+                                </p>
                               </div>
-                            </td>
-                            <td className="hidden px-4 py-2.5 text-body-sm text-fg-muted md:table-cell">
-                              {formatRelative(entry.achievedAt, locale, generatedAt)}
-                            </td>
-                            <td className="px-3 py-2.5 text-right md:px-4">
-                              <span className="inline-flex items-center justify-end gap-2">
-                                <span title={labels.trend[entry.trend]}>
-                                  {trendIcons[entry.trend]}
-                                </span>
-                                <ScoreValue
-                                  value={entry.score}
-                                  locale={localeTag(locale)}
-                                  animate={false}
-                                  className="text-title-sm"
-                                />
+                            </div>
+                          </td>
+                          <td className="hidden px-4 py-2.5 text-body-sm text-fg-muted md:table-cell">
+                            {formatRelative(entry.achievedAt, locale, generatedAt)}
+                          </td>
+                          <td className="px-3 py-2.5 text-right md:px-4">
+                            <span className="inline-flex items-center justify-end gap-2">
+                              <span title={labels.trend[entry.trend]}>
+                                {trendIcons[entry.trend]}
                               </span>
-                            </td>
-                          </tr>
-                        );
-                      })}
-                    </tbody>
-                  </table>
-                </div>
-              )}
+                              <ScoreValue
+                                value={entry.score}
+                                locale={localeTag(locale)}
+                                animate={false}
+                                className="text-title-sm"
+                              />
+                            </span>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </TabsContent>
         );
       })}

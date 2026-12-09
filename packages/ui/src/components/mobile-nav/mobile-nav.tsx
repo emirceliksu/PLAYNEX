@@ -22,7 +22,7 @@ export function MobileNav({ label, items, linkComponent, className }: MobileNavP
     <nav
       aria-label={label}
       className={cn(
-        'fixed inset-x-0 bottom-0 z-40 border-t border-border-subtle bg-surface-raised/90 backdrop-blur-md pb-safe md:hidden',
+        'fixed inset-x-0 bottom-0 z-40 border-t border-border-subtle bg-surface-raised/90 pb-safe backdrop-blur-md md:hidden',
         className,
       )}
     >

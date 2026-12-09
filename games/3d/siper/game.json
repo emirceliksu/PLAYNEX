@@ -15,18 +15,13 @@
   },
   "version": "0.1.0",
   "releasedAt": "2026-10-29T09:00:00+03:00",
-  "controls": [
-    "keyboard",
-    "mouse"
-  ],
+  "controls": ["keyboard", "mouse"],
   "ageRating": "12+",
   "orientation": "landscape",
   "scoring": "high-score",
   "estimatedMinutes": 12,
   "setup": {
-    "modes": [
-      "online"
-    ],
+    "modes": ["online"],
     "options": []
   }
 }

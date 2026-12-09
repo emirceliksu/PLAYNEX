@@ -198,7 +198,9 @@ export default async function AdminPage({ params }: AdminPageProps) {
                 </span>
               </div>
               <div className="flex flex-col gap-1">
-                <p className={`font-display text-display-md leading-none tabular-nums ${kpi.accent}`}>
+                <p
+                  className={`font-display text-display-md leading-none tabular-nums ${kpi.accent}`}
+                >
                   {kpi.value}
                 </p>
                 <p className="truncate text-label-sm text-fg-muted">{kpi.sub}</p>
@@ -259,7 +261,9 @@ export default async function AdminPage({ params }: AdminPageProps) {
                 className="group flex flex-col justify-between gap-3 rounded-2xl border border-border-subtle bg-surface-raised p-4 shadow-raised transition-[border-color,transform] duration-(--pn-duration-fast) hover:-translate-y-0.5 hover:border-border-strong"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className={`flex size-8 items-center justify-center rounded-lg ${item.tone}`}>
+                  <span
+                    className={`flex size-8 items-center justify-center rounded-lg ${item.tone}`}
+                  >
                     <Icon aria-hidden className="size-4" />
                   </span>
                   <ArrowUpRight

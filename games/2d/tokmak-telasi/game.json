@@ -15,42 +15,25 @@
   },
   "version": "0.1.0",
   "releasedAt": "2026-11-03T09:00:00+03:00",
-  "controls": [
-    "mouse",
-    "touch",
-    "keyboard"
-  ],
+  "controls": ["mouse", "touch", "keyboard"],
   "ageRating": "3+",
   "orientation": "any",
   "scoring": "high-score",
   "estimatedMinutes": 2,
   "setup": {
-    "modes": [
-      "solo"
-    ],
+    "modes": ["solo"],
     "options": [
       {
         "key": "difficulty",
-        "values": [
-          "easy",
-          "normal",
-          "hard"
-        ],
+        "values": ["easy", "normal", "hard"],
         "defaultValue": "normal",
-        "modes": [
-          "solo"
-        ]
+        "modes": ["solo"]
       },
       {
         "key": "seed",
-        "values": [
-          "random",
-          "daily"
-        ],
+        "values": ["random", "daily"],
         "defaultValue": "random",
-        "modes": [
-          "solo"
-        ]
+        "modes": ["solo"]
       }
     ]
   }

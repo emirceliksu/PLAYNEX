@@ -6,7 +6,7 @@ import { cn } from '../../lib/cn';
 
 export const iconButtonVariants = cva(
   [
-    'inline-flex shrink-0 items-center justify-center rounded-lg border border-transparent cursor-pointer',
+    'inline-flex shrink-0 cursor-pointer items-center justify-center rounded-lg border border-transparent',
     'transition-[transform,background-color,border-color,box-shadow,color] duration-(--pn-duration-fast) ease-out',
     'disabled:pointer-events-none disabled:opacity-50',
     '[&>svg]:size-[1.2em]',
