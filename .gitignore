@@ -33,3 +33,9 @@ playnex-mail-*.json
 
 # produced by pnpm gen:games
 apps/web/src/lib/games/generated/
+
+AGENTS.md
+CLAUDE.md
+.claude/
+.cursor/
+.mcp.json
