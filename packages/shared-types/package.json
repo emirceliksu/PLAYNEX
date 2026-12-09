@@ -12,7 +12,7 @@
   },
   "devDependencies": {
     "@playnex/config": "workspace:*",
-    "eslint": "9.39.5",
+    "eslint": "10.16.0",
     "typescript": "5.9.3"
   }
 }

@@ -23,7 +23,7 @@
   "devDependencies": {
     "@babylonjs/core": "9.31.0",
     "@playnex/config": "workspace:*",
-    "eslint": "9.39.5",
+    "eslint": "10.16.0",
     "phaser": "4.2.1",
     "typescript": "5.9.3",
     "vitest": "5.0.5"
