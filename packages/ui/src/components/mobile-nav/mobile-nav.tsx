@@ -1,3 +1,7 @@
+'use client';
+
+import { motion } from 'motion/react';
+
 import { cn } from '../../lib/cn';
 import { DefaultLink } from '../../lib/default-link';
 import type { LinkComponent } from '../../lib/link';
@@ -18,7 +22,7 @@ export function MobileNav({ label, items, linkComponent, className }: MobileNavP
     <nav
       aria-label={label}
       className={cn(
-        'fixed inset-x-0 bottom-0 z-40 border-t-2 border-border-subtle bg-surface-raised pb-safe md:hidden',
+        'fixed inset-x-0 bottom-0 z-40 border-t border-border-subtle bg-surface-raised/90 backdrop-blur-md pb-safe md:hidden',
         className,
       )}
     >
@@ -35,7 +39,9 @@ export function MobileNav({ label, items, linkComponent, className }: MobileNavP
               )}
             >
               {item.active ? (
-                <span
+                <motion.span
+                  layoutId="pn-mobile-nav-indicator"
+                  transition={{ type: 'spring', stiffness: 460, damping: 34 }}
                   aria-hidden
                   className="absolute top-0 h-1 w-8 rounded-b-full bg-brand-solid"
                 />

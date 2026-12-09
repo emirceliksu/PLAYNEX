@@ -67,8 +67,8 @@ export default async function AdminUsersPage({ params, searchParams }: AdminUser
     <div className="flex flex-col gap-8">
       <AdminHeader section="users" title={t('users.title')} lead={t('users.lead')} />
 
-      <div className="flex flex-col gap-4 rounded-xl border-2 border-border-subtle bg-surface-raised p-4 md:p-5">
-        <form role="search" aria-label={t('users.searchLabel')} className="flex gap-3">
+      <div className="flex flex-col gap-4 rounded-2xl border border-border-subtle bg-surface-raised p-4 shadow-raised md:p-5">
+        <form role="search" aria-label={t('users.searchLabel')} className="flex gap-2.5">
           {filter !== 'all' ? <input type="hidden" name="filter" value={filter} /> : null}
           <SearchInput
             name="q"
@@ -78,11 +78,11 @@ export default async function AdminUsersPage({ params, searchParams }: AdminUser
             autoComplete="off"
             className="flex-1"
           />
-          <Button type="submit" variant="secondary" size="sm" className="h-11">
+          <Button type="submit" variant="secondary" size="md">
             {t('users.searchSubmit')}
           </Button>
         </form>
-        <nav aria-label={t('users.filtersLabel')} className="flex flex-wrap gap-2">
+        <nav aria-label={t('users.filtersLabel')} className="flex flex-wrap gap-1.5">
           {filters.map((value) => {
             const current = value === filter;
             return (
@@ -91,12 +91,12 @@ export default async function AdminUsersPage({ params, searchParams }: AdminUser
                 href={listHref(q, value)}
                 aria-current={current ? 'true' : undefined}
                 className={cn(
-                  'inline-flex h-10 items-center rounded-full border-2 px-4 font-display text-label-md',
+                  'inline-flex h-9 items-center rounded-lg border px-3.5 font-display text-label-md',
                   'transition-[background-color,border-color,color] duration-(--pn-duration-fast) ease-out',
                   'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus',
                   current
-                    ? 'border-brand-solid bg-brand-soft text-brand-soft-text'
-                    : 'border-border-strong bg-surface-raised text-fg-secondary hover:border-fg-primary hover:text-fg-primary',
+                    ? 'border-brand-solid/50 bg-brand-soft text-brand-soft-text'
+                    : 'border-border-subtle bg-surface-sunken/70 text-fg-secondary hover:border-border-strong hover:text-fg-primary',
                 )}
               >
                 {t(`users.filters.${value}`)}
@@ -120,9 +120,11 @@ export default async function AdminUsersPage({ params, searchParams }: AdminUser
               <li
                 key={user.username}
                 className={cn(
-                  'grid gap-4 rounded-xl border-2 bg-surface-raised p-4 md:p-5',
+                  'grid gap-4 rounded-2xl border bg-surface-raised p-4 shadow-raised transition-[border-color] md:p-5',
                   'lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)_minmax(0,1.3fr)] lg:items-center',
-                  user.suspendedAt ? 'border-coral-solid/40' : 'border-border-subtle',
+                  user.suspendedAt
+                    ? 'border-coral-solid/40 bg-coral-soft/10'
+                    : 'border-border-subtle hover:border-border-strong',
                 )}
               >
                 <div className="flex min-w-0 items-center gap-3">

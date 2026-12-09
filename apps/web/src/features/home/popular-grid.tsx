@@ -17,13 +17,9 @@ export async function PopularGrid({ games }: { games: Game[] }) {
         href="/games?sort=popular"
         linkLabel={t('common.viewAll')}
       />
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {games.map((game, index) => (
-          <CatalogGameCard
-            key={game.slug}
-            game={game}
-            className={index === 0 ? 'sm:col-span-2' : undefined}
-          />
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {games.map((game) => (
+          <CatalogGameCard key={game.slug} game={game} className="h-full" />
         ))}
       </div>
     </section>

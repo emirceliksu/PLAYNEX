@@ -22,7 +22,10 @@ export async function loadCommunity(
   const query = new URLSearchParams({ sort });
   if (dimension) query.set('dimension', dimension);
   const result = await callApi<CommunityGame[]>(`/v1/creator/community?${query.toString()}`);
-  if (!result.ok) throw new Error(`community failed: ${result.body.error}`);
+  if (!result.ok) {
+    if (result.body.error === 'unavailable') return [];
+    throw new Error(`community failed: ${result.body.error}`);
+  }
   return result.data;
 }
 

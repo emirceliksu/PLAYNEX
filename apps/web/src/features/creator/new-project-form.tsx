@@ -33,9 +33,9 @@ export function NewProjectForm({ templates }: { templates: TemplateChoice[] }) {
               <label
                 key={template.id}
                 className={cn(
-                  'group flex cursor-pointer flex-col overflow-hidden rounded-xl border-2 bg-surface-raised transition-transform duration-(--pn-duration-fast) has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-border-focus motion-reduce:transition-none',
+                  'group flex cursor-pointer flex-col overflow-hidden rounded-2xl border bg-surface-raised shadow-raised transition-[transform,border-color,box-shadow] duration-(--pn-duration-fast) has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-border-focus motion-reduce:transition-none',
                   active
-                    ? 'border-brand-solid shadow-sticker'
+                    ? 'border-brand-solid ring-2 ring-brand-solid/25'
                     : 'border-border-subtle hover:-translate-y-0.5 hover:border-border-strong motion-reduce:hover:translate-y-0',
                 )}
               >
@@ -66,7 +66,7 @@ export function NewProjectForm({ templates }: { templates: TemplateChoice[] }) {
         </div>
       </fieldset>
 
-      <div className="flex flex-col gap-3 rounded-xl border-2 border-border-subtle bg-surface-raised p-4 sm:flex-row sm:items-end">
+      <div className="flex flex-col gap-3 rounded-2xl border border-border-subtle bg-surface-raised p-4 shadow-raised sm:flex-row sm:items-end">
         <label className="flex flex-1 flex-col gap-1.5">
           <span className="text-label-md text-fg-secondary">{t('gameName')}</span>
           <input
@@ -74,7 +74,7 @@ export function NewProjectForm({ templates }: { templates: TemplateChoice[] }) {
             value={title}
             required
             maxLength={60}
-            className="h-11 rounded-md border-2 border-border-strong bg-surface-sunken px-3 text-body-md text-fg-primary focus-visible:outline-2 focus-visible:outline-border-focus"
+            className="h-11 rounded-[10px] border border-border-subtle bg-surface-sunken px-3.5 text-body-md text-fg-primary transition-[border-color,box-shadow] hover:border-border-strong focus-visible:border-border-focus/80 focus-visible:ring-2 focus-visible:ring-border-focus/25 focus-visible:outline-none"
             onChange={(event) => {
               setTitle(event.target.value);
               setEdited(true);

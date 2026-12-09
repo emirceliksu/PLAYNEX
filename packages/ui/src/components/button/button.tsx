@@ -7,9 +7,9 @@ import { cn } from '../../lib/cn';
 
 export const buttonVariants = cva(
   [
-    'inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap select-none',
+    'inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap select-none cursor-pointer',
     'font-display font-semibold tracking-tight',
-    'rounded-md border-2 border-transparent',
+    'rounded-lg border border-transparent',
     'transition-[transform,background-color,border-color,box-shadow,color] duration-(--pn-duration-fast) ease-out',
     'disabled:pointer-events-none disabled:opacity-50',
     'aria-busy:cursor-progress',
@@ -17,16 +17,18 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        // Sticker lift: the button moves up-left while its hard shadow grows, then presses flat.
+        // Tactile game button: crisp top highlight + solid bottom press lip.
         primary: [
-          'bg-brand-solid text-fg-on-brand shadow-sticker',
-          'hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-brand-solid-hover hover:shadow-sticker-lg',
-          'active:translate-x-0.5 active:translate-y-0.5 active:bg-brand-solid-active active:shadow-none',
+          'bg-brand-solid text-fg-on-brand border-brand-solid-active/60',
+          'shadow-[inset_0_1px_0_0_oklch(1_0_0/18%),0_3px_0_0_var(--pn-shadow-ink)]',
+          'hover:-translate-y-px hover:bg-brand-solid-hover hover:shadow-[inset_0_1px_0_0_oklch(1_0_0/22%),0_4px_0_0_var(--pn-shadow-ink)]',
+          'active:translate-y-[2px] active:bg-brand-solid-active active:shadow-none',
         ],
         secondary: [
           'border-border-strong bg-surface-raised text-fg-primary',
-          'hover:border-fg-primary hover:bg-surface-overlay',
-          'active:bg-surface-sunken',
+          'shadow-[inset_0_1px_0_0_oklch(1_0_0/6%),0_2px_0_0_var(--pn-shadow-ink)]',
+          'hover:-translate-y-px hover:border-fg-muted hover:bg-surface-overlay',
+          'active:translate-y-[1px] active:bg-surface-sunken active:shadow-none',
         ],
         ghost: [
           'bg-transparent text-fg-secondary',
@@ -34,15 +36,16 @@ export const buttonVariants = cva(
           'active:bg-surface-sunken',
         ],
         danger: [
-          'bg-coral-solid text-fg-inverse shadow-sticker',
-          'hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-sticker-lg',
-          'active:translate-x-0.5 active:translate-y-0.5 active:shadow-none',
+          'bg-coral-solid text-fg-inverse border-coral-solid/80',
+          'shadow-[inset_0_1px_0_0_oklch(1_0_0/18%),0_3px_0_0_var(--pn-shadow-ink)]',
+          'hover:-translate-y-px hover:brightness-105 hover:shadow-[inset_0_1px_0_0_oklch(1_0_0/22%),0_4px_0_0_var(--pn-shadow-ink)]',
+          'active:translate-y-[2px] active:shadow-none',
         ],
       },
       size: {
-        sm: 'h-10 px-4 text-label-md',
-        md: 'h-12 px-5 text-body-md',
-        lg: 'h-14 px-7 text-title-sm',
+        sm: 'h-9 px-3.5 text-label-md',
+        md: 'h-10 px-4.5 text-body-sm font-semibold',
+        lg: 'h-12 px-6 text-title-sm',
       },
     },
     defaultVariants: {

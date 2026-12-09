@@ -50,7 +50,7 @@ export const dark: SemanticTheme = {
     canvas: ink[950],
     raised: ink[900],
     overlay: ink[800],
-    sunken: 'oklch(0.145 0.028 282)',
+    sunken: 'oklch(0.115 0.010 265)',
     inverse: ink[50],
   },
   fg: {
@@ -62,10 +62,10 @@ export const dark: SemanticTheme = {
     brand: brand[300],
   },
   border: {
-    subtle: 'oklch(0.9 0.01 282 / 12%)',
-    strong: ink[600],
+    subtle: 'oklch(0.95 0.005 265 / 9%)',
+    strong: 'oklch(0.95 0.005 265 / 19%)',
     // Focus ring is cyan on purpose: it stays visible on brand-colored controls.
-    focus: cyan[300],
+    focus: cyan[400],
   },
   brand: {
     solid: brand[500],
@@ -74,13 +74,13 @@ export const dark: SemanticTheme = {
     soft: brand[950],
     softText: brand[200],
   },
-  cyan: { solid: cyan[400], soft: cyan[950], text: cyan[300] },
-  yellow: { solid: yellow[400], soft: yellow[950], text: yellow[300] },
-  pink: { solid: pink[400], soft: pink[950], text: pink[300] },
-  mint: { solid: mint[400], soft: mint[950], text: mint[300] },
-  coral: { solid: coral[400], soft: coral[950], text: coral[300] },
+  cyan: { solid: cyan[400], soft: 'oklch(0.22 0.055 205)', text: cyan[300] },
+  yellow: { solid: yellow[400], soft: 'oklch(0.24 0.055 80)', text: yellow[300] },
+  pink: { solid: pink[400], soft: 'oklch(0.22 0.065 355)', text: pink[300] },
+  mint: { solid: mint[400], soft: 'oklch(0.22 0.055 165)', text: mint[300] },
+  coral: { solid: coral[400], soft: 'oklch(0.22 0.065 25)', text: coral[300] },
   shadow: {
-    ink: 'oklch(0.10 0.025 282)',
+    ink: 'oklch(0.08 0.012 265)',
   },
 };
 

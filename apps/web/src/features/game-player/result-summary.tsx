@@ -78,9 +78,9 @@ export function ResultSummary({
           <li
             key={seat}
             className={cn(
-              'flex items-center gap-3 rounded-lg border-2 px-3 py-2',
+              'flex items-center gap-3 rounded-lg border px-3 py-2',
               seat === selfSeat
-                ? 'border-brand-solid bg-brand-soft'
+                ? 'border-brand-solid/60 bg-brand-soft'
                 : 'border-border-subtle bg-surface-sunken',
             )}
           >

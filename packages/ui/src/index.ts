@@ -25,7 +25,16 @@ export type { EmptyScene } from './components/empty-state/empty-scenes';
 export { Tabs, TabsContent, TabsList, TabsTrigger } from './components/tabs/tabs';
 export { Modal, ModalClose, ModalContent, ModalTrigger } from './components/modal/modal';
 export type { ModalContentProps } from './components/modal/modal';
+export { Popover, PopoverClose, PopoverContent, PopoverTrigger } from './components/popover/popover';
 export { FilterChip, FilterGroup } from './components/filter-chip/filter-chip';
+export {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from './components/select/select';
 export { Logo, LogoMark } from './components/logo/logo';
 export { XpBar } from './components/xp-bar/xp-bar';
 export type { XpBarProps } from './components/xp-bar/xp-bar';

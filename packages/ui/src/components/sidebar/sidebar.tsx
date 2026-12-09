@@ -1,3 +1,6 @@
+'use client';
+
+import { motion } from 'motion/react';
 import type { ReactNode } from 'react';
 
 import { cn } from '../../lib/cn';
@@ -28,13 +31,13 @@ export function Sidebar({ label, items, brand, footer, linkComponent, className 
   return (
     <aside
       className={cn(
-        'flex h-full w-sidebar-compact flex-col border-r-2 border-border-subtle bg-surface-raised lg:w-sidebar',
+        'flex h-full w-sidebar-compact flex-col border-r border-border-subtle/80 bg-surface-sunken/70 lg:w-sidebar',
         className,
       )}
     >
-      <div className="flex h-topbar items-center px-4 lg:px-5">{brand}</div>
-      <nav aria-label={label} className="flex-1 px-3 py-2">
-        <ul className="flex flex-col gap-1">
+      <div className="flex h-topbar shrink-0 items-center px-4 lg:px-5">{brand}</div>
+      <nav aria-label={label} className="flex-1 overflow-y-auto px-2.5 py-2 lg:px-3">
+        <ul className="flex flex-col gap-1.5">
           {items.map((item) => (
             <li key={item.href}>
               <Link
@@ -42,22 +45,46 @@ export function Sidebar({ label, items, brand, footer, linkComponent, className 
                 title={item.label}
                 aria-current={item.active ? 'page' : undefined}
                 className={cn(
-                  'flex h-11 items-center justify-center gap-3 rounded-md px-3 font-display text-label-md lg:justify-start',
-                  'transition-[background-color,color] duration-(--pn-duration-fast) ease-out',
-                  '[&>svg]:size-5 [&>svg]:shrink-0',
-                  item.active
-                    ? 'bg-brand-soft text-brand-soft-text'
-                    : 'text-fg-secondary hover:bg-surface-overlay hover:text-fg-primary',
+                  'group relative flex h-11 items-center justify-center gap-3 rounded-xl px-2 font-display text-label-md max-lg:mx-auto max-lg:size-11 max-lg:px-0 lg:justify-start',
+                  'transition-colors duration-(--pn-duration-fast) ease-out',
+                  item.active ? 'text-fg-primary' : 'text-fg-secondary hover:text-fg-primary',
                 )}
               >
-                {item.icon}
-                <span className="max-lg:sr-only">{item.label}</span>
+                {item.active ? (
+                  <motion.span
+                    layoutId="pn-sidebar-pill"
+                    transition={{ type: 'spring', stiffness: 440, damping: 34 }}
+                    aria-hidden
+                    className="absolute inset-0 rounded-xl bg-surface-raised ring-1 ring-border-strong/60 shadow-[inset_0_1px_0_0_oklch(1_0_0/7%)]"
+                  />
+                ) : (
+                  <span
+                    aria-hidden
+                    className="absolute inset-0 rounded-xl bg-surface-raised/0 transition-colors duration-(--pn-duration-fast) group-hover:bg-surface-raised/60"
+                  />
+                )}
+                <span
+                  aria-hidden
+                  className={cn(
+                    'relative z-10 flex size-7 shrink-0 items-center justify-center rounded-lg transition-all duration-(--pn-duration-fast)',
+                    '[&>svg]:size-4 [&>svg]:stroke-[2.2] [&>svg]:transition-transform [&>svg]:duration-(--pn-duration-fast)',
+                    'group-hover:[&>svg]:scale-110',
+                    item.active
+                      ? 'bg-brand-solid text-fg-on-brand shadow-[0_2px_10px_-2px_var(--color-brand-solid)]'
+                      : 'bg-surface-overlay/70 text-fg-muted group-hover:bg-surface-overlay group-hover:text-fg-primary',
+                  )}
+                >
+                  {item.icon}
+                </span>
+                <span className="relative z-10 truncate max-lg:sr-only">{item.label}</span>
               </Link>
             </li>
           ))}
         </ul>
       </nav>
-      {footer ? <div className="border-t-2 border-border-subtle p-3">{footer}</div> : null}
+      {footer ? (
+        <div className="shrink-0 border-t border-border-subtle/70 p-2.5 lg:p-3">{footer}</div>
+      ) : null}
     </aside>
   );
 }
