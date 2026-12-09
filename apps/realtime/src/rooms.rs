@@ -124,6 +124,9 @@ pub struct RoomInfo {
     pub quick: bool,
     #[serde(skip)]
     pub listed: bool,
+    /// Average rating of the signed-in players in the room, if any have one.
+    #[serde(skip)]
+    pub rating: Option<i32>,
 }
 
 #[derive(Clone)]
@@ -158,6 +161,36 @@ pub struct Registry {
     rooms: Arc<Mutex<HashMap<String, RoomHandle>>>,
     parties: Arc<Mutex<HashMap<String, Party>>>,
     reporter: Option<mpsc::Sender<Value>>,
+}
+
+// Rooms whose players are further apart than this in rating are not offered to a newcomer.
+const QUICK_RATING_BAND: i32 = 400;
+
+fn average_rating(ratings: impl Iterator<Item = i32>) -> Option<i32> {
+    let (sum, count) = ratings.fold((0i64, 0i64), |(sum, count), r| {
+        (sum + i64::from(r), count + 1)
+    });
+    (count > 0).then(|| i32::try_from(sum / count).unwrap_or(i32::MAX))
+}
+
+/// The code of the open room closest in rating to `rating`. A room or a player without a rating
+/// matches anything; among equals the fuller room wins so matches fill up.
+fn closest_room(rooms: &[&RoomInfo], rating: Option<i32>) -> Option<String> {
+    rooms
+        .iter()
+        .filter_map(|info| {
+            let distance = match (rating, info.rating) {
+                (Some(mine), Some(theirs)) => (mine - theirs).abs(),
+                _ => 0,
+            };
+            (distance <= QUICK_RATING_BAND).then_some((distance, info))
+        })
+        .min_by(|(a, left), (b, right)| {
+            a.cmp(b)
+                .then(right.players.cmp(&left.players))
+                .then(left.code.cmp(&right.code))
+        })
+        .map(|(_, info)| info.code.clone())
 }
 
 fn flag(options: &Value, key: &str) -> bool {
@@ -199,6 +232,7 @@ impl Registry {
             phase: "lobby",
             quick,
             listed: !solo,
+            rating: None,
         }));
         let (tx, rx) = mpsc::channel(COMMAND_QUEUE);
         let handle = RoomHandle {
@@ -239,22 +273,33 @@ impl Registry {
         listed
     }
 
-    // An open quick-match room for the mode, or a fresh one with bots in the empty seats.
-    pub fn quick(&self, slug: &str, mode: &str, room_for: usize) -> Result<RoomHandle, RoomError> {
-        let existing = self
-            .rooms
-            .lock()
-            .expect("room registry lock")
-            .values()
-            .find(|handle| {
-                let info = handle.info();
-                info.quick
-                    && info.game == slug
-                    && info.mode.as_deref() == Some(mode)
-                    && info.players + room_for <= info.max_players
-                    && info.players > 0
-            })
-            .cloned();
+    // An open quick-match room for the mode whose players are close in rating to the newcomer,
+    // or a fresh one with bots in the empty seats.
+    pub fn quick(
+        &self,
+        slug: &str,
+        mode: &str,
+        room_for: usize,
+        rating: Option<i32>,
+    ) -> Result<RoomHandle, RoomError> {
+        let existing = {
+            let rooms = self.rooms.lock().expect("room registry lock");
+            let open: Vec<(RoomHandle, RoomInfo)> = rooms
+                .values()
+                .map(|handle| (handle.clone(), handle.info()))
+                .filter(|(_, info)| {
+                    info.quick
+                        && info.game == slug
+                        && info.mode.as_deref() == Some(mode)
+                        && info.players + room_for <= info.max_players
+                        && info.players > 0
+                })
+                .collect();
+            let infos: Vec<&RoomInfo> = open.iter().map(|(_, info)| info).collect();
+            closest_room(&infos, rating)
+                .and_then(|code| open.iter().find(|(handle, _)| handle.code == code))
+                .map(|(handle, _)| handle.clone())
+        };
         if let Some(handle) = existing {
             return Ok(handle);
         }
@@ -938,6 +983,11 @@ impl Room {
         {
             let mut info = self.info.lock().expect("room info lock");
             info.players = self.members.len();
+            info.rating = average_rating(
+                self.members
+                    .iter()
+                    .filter_map(|m| m.account.as_ref()?.rating),
+            );
             info.phase = phase;
             info.map = self
                 .options
@@ -1013,6 +1063,67 @@ async fn sleep_until(at: Option<Instant>) {
 
 #[cfg(test)]
 mod tests {
+    fn room(code: &str, players: usize, rating: Option<i32>) -> RoomInfo {
+        RoomInfo {
+            code: code.to_owned(),
+            game: "siper",
+            mode: Some("tdm".to_owned()),
+            map: Some("liman".to_owned()),
+            players,
+            max_players: 8,
+            phase: "lobby",
+            quick: true,
+            listed: true,
+            rating,
+        }
+    }
+
+    #[test]
+    fn quick_match_prefers_the_room_closest_in_rating() {
+        let (a, b, c) = (
+            room("AAAA", 3, Some(1000)),
+            room("BBBB", 3, Some(1500)),
+            room("CCCC", 3, Some(2000)),
+        );
+        let rooms = [&a, &b, &c];
+        assert_eq!(closest_room(&rooms, Some(1100)).as_deref(), Some("AAAA"));
+        assert_eq!(closest_room(&rooms, Some(1450)).as_deref(), Some("BBBB"));
+    }
+
+    #[test]
+    fn quick_match_skips_rooms_outside_the_rating_band() {
+        let far = room("FARR", 3, Some(2200));
+        assert_eq!(closest_room(&[&far], Some(1000)), None);
+        // Within the band it is still offered.
+        assert_eq!(closest_room(&[&far], Some(1900)).as_deref(), Some("FARR"));
+    }
+
+    #[test]
+    fn unrated_players_and_rooms_match_anything() {
+        let rated = room("RATD", 2, Some(2200));
+        let unrated = room("NONE", 2, None);
+        assert_eq!(closest_room(&[&rated], None).as_deref(), Some("RATD"));
+        assert_eq!(
+            closest_room(&[&unrated], Some(1000)).as_deref(),
+            Some("NONE")
+        );
+    }
+
+    #[test]
+    fn equally_close_rooms_fill_the_fuller_one_first() {
+        let (quiet, busy) = (room("QUIE", 2, Some(1000)), room("BUSY", 5, Some(1000)));
+        assert_eq!(
+            closest_room(&[&quiet, &busy], Some(1000)).as_deref(),
+            Some("BUSY")
+        );
+    }
+
+    #[test]
+    fn rooms_average_the_ratings_they_know() {
+        assert_eq!(average_rating([1000, 1200].into_iter()), Some(1100));
+        assert_eq!(average_rating(std::iter::empty()), None);
+    }
+
     use serde_json::json;
 
     use super::*;
@@ -1175,11 +1286,11 @@ mod tests {
     #[tokio::test]
     async fn quick_rooms_start_on_join_and_take_drop_ins() {
         let registry = Registry::default();
-        let handle = registry.quick("siper", "ffa", 1).unwrap();
+        let handle = registry.quick("siper", "ffa", 1, None).unwrap();
         let (first, mut first_rx) = link("a");
         join(&handle, first).await.unwrap();
         next_of(&mut first_rx, "match.start").await;
-        let again = registry.quick("siper", "ffa", 1).unwrap();
+        let again = registry.quick("siper", "ffa", 1, None).unwrap();
         assert_eq!(again.code, handle.code, "the open room is reused");
         let (second, mut second_rx) = link("b");
         join(&handle, second).await.unwrap();

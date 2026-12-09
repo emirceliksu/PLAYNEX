@@ -74,6 +74,9 @@ pub struct AccountClaim {
     pub skin: Option<String>,
     #[serde(default)]
     pub outfit: Option<String>,
+    /// Siper rating at the time the ticket was minted; used to pair similar players.
+    #[serde(default)]
+    pub rating: Option<i32>,
     exp: u64,
 }
 

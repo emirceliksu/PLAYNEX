@@ -42,6 +42,8 @@ struct TicketBody<'a> {
     exp: i64,
     skin: Option<String>,
     outfit: Option<String>,
+    // Lets quick match put players of a similar level in the same room.
+    rating: i32,
 }
 
 #[derive(Serialize)]
@@ -60,19 +62,20 @@ async fn ticket(
         .ticket_key
         .as_deref()
         .ok_or(ApiError::Conflict("realtime_unavailable"))?;
-    let equipped: Option<(Option<String>, Option<String>)> = sqlx::query_as(
-        "select equipped_skin, equipped_outfit from siper_progress where user_id = $1",
+    let equipped: Option<(Option<String>, Option<String>, i32)> = sqlx::query_as(
+        "select equipped_skin, equipped_outfit, rating from siper_progress where user_id = $1",
     )
     .bind(account.id)
     .fetch_optional(&state.pool)
     .await?;
-    let (skin, outfit) = equipped.unwrap_or_default();
+    let (skin, outfit, rating) = equipped.unwrap_or((None, None, progression::start_rating()));
     let body = serde_json::to_vec(&TicketBody {
         uid: account.id,
         name: &account.username,
         exp: OffsetDateTime::now_utc().unix_timestamp() + TICKET_SECS,
         skin,
         outfit,
+        rating,
     })?;
     let mut mac =
         Hmac::<Sha256>::new_from_slice(key).map_err(|e| ApiError::Internal(e.to_string()))?;

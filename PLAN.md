@@ -417,7 +417,7 @@ playnex/
 
 ### Faz 2 — Sosyal ve rekabet (5–8 hafta)
 - [ ] Arkadaşlık, engelleme, davet, çevrim içi durum (arkadaşlık istekleri, Siper partisi, engelleme ve arkadaşlara çevrim içi durum hazır; durum kapatılabilir)
-- [ ] Özel odalar ve eşleştirme (özel odalar kodla hazır, ADR 0009; eşleştirme kuyruğu ve kalıcılık açık)
+- [ ] Özel odalar ve eşleştirme (özel odalar kodla hazır, ADR 0009; hızlı maç oyuncuyu dereceye göre yakın bir odaya yerleştirir; bekleme süresi ve kuyruk ile kalıcılık açık)
 - [x] Air Hockey: sunucu otoriteli fizik, istemci tahmini/interpolasyon
 - [ ] XP, seviye, başarımlar, günlük/haftalık görevler (Siper için XP, seviye, başarımlar, günlük ve haftalık görevler hazır; diğer oyunlar açık)
 - [ ] Oyun bazlı MMR/rating ve sezon sıralamaları (Siper rütbe puanı, sıralaması ve aylık sezonları hazır; diğer oyunlar açık)

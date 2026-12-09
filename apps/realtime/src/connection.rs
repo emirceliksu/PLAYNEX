@@ -240,7 +240,11 @@ pub async fn run(socket: WebSocket, state: Arc<AppState>) {
                     .as_deref()
                     .map_or(1, |party| state.registry.party_size(party));
                 leave_room(session).await;
-                match state.registry.quick(&quick.game, &quick.mode, seats) {
+                let rating = session.account.as_ref().and_then(|account| account.rating);
+                match state
+                    .registry
+                    .quick(&quick.game, &quick.mode, seats, rating)
+                {
                     Ok(handle) => {
                         let code = handle.code.clone();
                         enter_room(session, handle, &tx).await;
