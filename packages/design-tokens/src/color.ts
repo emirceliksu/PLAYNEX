@@ -7,17 +7,17 @@ export type ColorScale = Record<ScaleStep, string>;
 // palette is not a copy of any framework default. Hue 286 sits between indigo and violet,
 // deliberately off Tailwind's violet (293) and purple (302).
 export const brand: ColorScale = {
-  50: 'oklch(0.97 0.02 286)',
-  100: 'oklch(0.93 0.05 286)',
-  200: 'oklch(0.87 0.09 286)',
-  300: 'oklch(0.79 0.14 286)',
-  400: 'oklch(0.70 0.19 286)',
-  500: 'oklch(0.57 0.23 286)',
-  600: 'oklch(0.53 0.22 286)',
-  700: 'oklch(0.45 0.19 286)',
-  800: 'oklch(0.38 0.15 286)',
-  900: 'oklch(0.31 0.11 286)',
-  950: 'oklch(0.24 0.08 286)',
+  50: 'oklch(0.97 0.02 278)',
+  100: 'oklch(0.93 0.045 278)',
+  200: 'oklch(0.87 0.085 278)',
+  300: 'oklch(0.79 0.135 278)',
+  400: 'oklch(0.70 0.185 278)',
+  500: 'oklch(0.59 0.22 278)',
+  600: 'oklch(0.53 0.21 278)',
+  700: 'oklch(0.45 0.18 278)',
+  800: 'oklch(0.37 0.14 278)',
+  900: 'oklch(0.29 0.10 278)',
+  950: 'oklch(0.22 0.065 278)',
 };
 
 export const cyan: ColorScale = {
@@ -90,19 +90,20 @@ export const coral: ColorScale = {
   950: 'oklch(0.25 0.06 25)',
 };
 
-// Neutral navy. Carries a trace of the brand hue so dark surfaces read as "night", not grey.
+// Crisp obsidian-slate neutrals. Only a subtle cool trace (chroma <= 0.016) so dark surfaces
+// feel deep and neutral rather than washed in purple, letting game covers and accents pop.
 export const ink: ColorScale = {
-  50: 'oklch(0.98 0.005 282)',
-  100: 'oklch(0.95 0.008 282)',
-  200: 'oklch(0.90 0.012 282)',
-  300: 'oklch(0.82 0.016 282)',
-  400: 'oklch(0.70 0.02 282)',
-  500: 'oklch(0.58 0.024 282)',
-  600: 'oklch(0.47 0.028 282)',
-  700: 'oklch(0.38 0.03 282)',
-  800: 'oklch(0.30 0.032 282)',
-  900: 'oklch(0.23 0.032 282)',
-  950: 'oklch(0.18 0.03 282)',
+  50: 'oklch(0.985 0.003 265)',
+  100: 'oklch(0.95 0.005 265)',
+  200: 'oklch(0.90 0.007 265)',
+  300: 'oklch(0.81 0.010 265)',
+  400: 'oklch(0.68 0.012 265)',
+  500: 'oklch(0.55 0.015 265)',
+  600: 'oklch(0.42 0.016 265)',
+  700: 'oklch(0.32 0.016 265)',
+  800: 'oklch(0.24 0.015 265)',
+  900: 'oklch(0.19 0.014 265)',
+  950: 'oklch(0.145 0.012 265)',
 };
 
 export const palette = { brand, cyan, yellow, pink, mint, coral, ink } as const;

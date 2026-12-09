@@ -51,7 +51,10 @@ export default async function CommunityPage({ params, searchParams }: CommunityP
     <div className="flex flex-col gap-10">
       <header className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
         <div className="flex max-w-2xl flex-col gap-2">
-          <p className="text-label-sm text-pink-text uppercase">{t('eyebrow')}</p>
+          <p className="inline-flex items-center gap-2 self-start rounded-full border border-border-subtle bg-surface-sunken px-3 py-1 font-display text-label-sm font-semibold tracking-wider text-pink-text uppercase">
+            <span aria-hidden className="size-1.5 rounded-full bg-pink-solid" />
+            {t('eyebrow')}
+          </p>
           <h1 className="font-display text-display-lg">{t('title')}</h1>
           <p className="text-body-lg text-fg-secondary">{t('subtitle')}</p>
         </div>
@@ -94,7 +97,7 @@ export default async function CommunityPage({ params, searchParams }: CommunityP
           }
         />
       ) : (
-        <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {games.map((game) => (
             <li key={game.releaseId}>
               <CommunityCard game={game} />

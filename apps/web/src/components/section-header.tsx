@@ -35,10 +35,13 @@ export function SectionHeader({
       {href && linkLabel ? (
         <Link
           href={href}
-          className="-my-2.5 inline-flex min-h-11 items-center gap-1 rounded-sm font-display text-label-md text-fg-secondary hover:text-fg-primary"
+          className="group inline-flex h-8 items-center gap-1.5 rounded-md px-2 font-display text-label-md text-fg-muted transition-colors duration-(--pn-duration-fast) hover:bg-surface-raised/70 hover:text-fg-primary"
         >
           {linkLabel}
-          <ArrowRight aria-hidden className="size-4" />
+          <ArrowRight
+            aria-hidden
+            className="size-3.5 transition-transform duration-(--pn-duration-fast) group-hover:translate-x-0.5"
+          />
         </Link>
       ) : null}
     </div>

@@ -58,7 +58,7 @@ export default async function AdminReportsPage({ params }: AdminReportsPageProps
           {result.data.map((report) => (
             <li
               key={report.id}
-              className="flex flex-col gap-3 rounded-xl border-2 border-border-subtle bg-surface-raised p-4 md:flex-row md:items-start"
+              className="flex flex-col gap-3 rounded-2xl border border-border-subtle bg-surface-raised p-4 shadow-raised transition-[border-color] hover:border-border-strong md:flex-row md:items-start md:p-5"
             >
               <div className="flex min-w-0 flex-1 flex-col gap-1.5">
                 <p className="flex flex-wrap items-center gap-2">

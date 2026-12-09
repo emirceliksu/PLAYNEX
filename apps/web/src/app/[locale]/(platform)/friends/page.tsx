@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: FriendsPageProps): Promise<Me
 
 function Person({ username, children }: { username: string; children?: ReactNode }) {
   return (
-    <li className="flex items-center gap-3 rounded-xl border-2 border-border-subtle bg-surface-raised px-3 py-2">
+    <li className="flex items-center gap-3 rounded-xl border border-border-subtle bg-surface-raised px-3.5 py-2.5 transition-[border-color] hover:border-border-strong">
       <Avatar name={username} seed={username} size="sm" />
       <Link
         href={`/profile/${username}`}

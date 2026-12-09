@@ -37,16 +37,26 @@ export async function RankingList({ entries, currentUsername }: RankingListProps
           description={t('home.rankingEmpty.description')}
         />
       ) : (
-        <ol className="divide-y-2 divide-border-subtle rounded-xl border-2 border-border-subtle bg-surface-raised">
+        <ol className="divide-y divide-border-subtle overflow-hidden rounded-2xl border border-border-subtle bg-surface-raised shadow-raised">
           {entries.map((entry) => {
             const game = findGame(entry.gameSlug);
             const isYou = entry.player.username === currentUsername;
+            const rankBadge =
+              entry.rank === 1
+                ? 'bg-yellow-solid text-ink-950'
+                : entry.rank === 2
+                  ? 'bg-ink-300 text-ink-950'
+                  : entry.rank === 3
+                    ? 'bg-coral-solid text-ink-950'
+                    : 'text-fg-muted';
             return (
               <li
                 key={`${entry.player.username}-${entry.gameSlug}`}
-                className={`flex items-center gap-3 px-3 py-2.5 md:gap-4 md:px-4 ${isYou ? 'bg-brand-soft/40' : ''}`}
+                className={`flex items-center gap-3 px-3.5 py-3 md:gap-4 md:px-4 ${isYou ? 'bg-brand-soft/45' : 'hover:bg-surface-overlay/50'}`}
               >
-                <span className="w-6 shrink-0 font-display text-title-sm text-fg-muted tabular-nums">
+                <span
+                  className={`inline-flex size-7 shrink-0 items-center justify-center rounded-md font-display text-label-md tabular-nums ${rankBadge}`}
+                >
                   {entry.rank}
                 </span>
                 <Avatar name={entry.player.displayName} seed={entry.player.avatarSeed} size="sm" />

@@ -40,10 +40,18 @@ export function SkeletonAvatar({ className }: { className?: string }) {
 
 export function SkeletonGameCard({ className }: { className?: string }) {
   return (
-    <div aria-hidden className={cn('flex flex-col gap-3', className)}>
+    <div
+      aria-hidden
+      className={cn(
+        'flex flex-col gap-3 rounded-xl border border-border-subtle bg-surface-raised p-2.5',
+        className,
+      )}
+    >
       <SkeletonCover />
-      <Skeleton className="h-5 w-2/3" />
-      <Skeleton className="h-3.5 w-1/2" />
+      <div className="flex flex-col gap-2 px-1 pb-1">
+        <Skeleton className="h-5 w-2/3" />
+        <Skeleton className="h-3.5 w-1/2" />
+      </div>
     </div>
   );
 }

@@ -25,7 +25,7 @@ export async function AuthFrame({ step, title, lead, children }: AuthFrameProps)
 
   return (
     <div className="grid min-h-dvh lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-      <aside className="grain relative hidden flex-col justify-between gap-12 overflow-hidden border-r-2 border-border-subtle bg-brand-soft p-10 lg:flex xl:p-14">
+      <aside className="grain relative hidden flex-col justify-between gap-12 overflow-hidden border-r border-border-subtle bg-brand-soft/65 p-10 lg:flex xl:p-14">
         <Link href="/" aria-label="PLAYNEX" className="self-start rounded-sm">
           <Logo />
         </Link>
@@ -35,7 +35,7 @@ export async function AuthFrame({ step, title, lead, children }: AuthFrameProps)
             return game ? (
               <div
                 key={slug}
-                className={`absolute w-52 overflow-hidden rounded-lg border-2 border-fg-primary shadow-sticker-lg ${className}`}
+                className={`absolute w-52 overflow-hidden rounded-xl border border-border-strong shadow-overlay ${className}`}
               >
                 <GameCover slug={game.slug} accent={game.accent} />
               </div>
@@ -64,15 +64,19 @@ export async function AuthFrame({ step, title, lead, children }: AuthFrameProps)
             {t('backHome')}
           </Link>
         </div>
-        <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center gap-8 py-10 md:py-16">
-          <header className="flex flex-col gap-3">
-            {step ? (
-              <p className="text-label-sm text-brand-soft-text uppercase tabular-nums">{step}</p>
-            ) : null}
-            <h1 className="font-display text-display-md">{title}</h1>
-            <p className="text-body-md text-fg-secondary">{lead}</p>
-          </header>
-          {children}
+        <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center py-8 md:py-12">
+          <div className="flex flex-col gap-7 rounded-2xl border border-border-subtle bg-surface-raised/70 p-6 shadow-raised sm:p-8">
+            <header className="flex flex-col gap-2.5">
+              {step ? (
+                <p className="inline-flex self-start rounded-full border border-border-subtle bg-surface-sunken px-2.5 py-0.5 font-display text-label-sm text-brand-soft-text uppercase tabular-nums">
+                  {step}
+                </p>
+              ) : null}
+              <h1 className="font-display text-display-md">{title}</h1>
+              <p className="text-body-md text-fg-secondary">{lead}</p>
+            </header>
+            {children}
+          </div>
         </div>
       </main>
     </div>

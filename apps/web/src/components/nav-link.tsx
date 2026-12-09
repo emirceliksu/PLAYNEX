@@ -1,3 +1,5 @@
+'use client';
+
 import type { LinkComponent } from '@playnex/ui';
 
 import { Link } from '@/i18n/navigation';

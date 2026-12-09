@@ -19,10 +19,11 @@ export function SearchInput({ label, shortcutHint, className, ...props }: Search
       <input
         type="search"
         className={cn(
-          'h-11 w-full rounded-lg border-2 border-border-subtle bg-surface-sunken pr-4 pl-10 text-body-sm text-fg-primary',
+          'h-10 w-full appearance-none rounded-[10px] border border-border-subtle bg-surface-sunken/80 pr-4 pl-10 text-body-sm text-fg-primary',
           'placeholder:text-fg-muted',
-          'transition-[border-color] duration-(--pn-duration-fast) ease-out',
-          'hover:border-border-strong focus-visible:border-border-focus focus-visible:outline-none',
+          'transition-[border-color,background-color,box-shadow] duration-(--pn-duration-fast) ease-out',
+          'hover:border-border-strong hover:bg-surface-sunken',
+          'focus-visible:border-border-focus/80 focus-visible:bg-surface-sunken focus-visible:ring-2 focus-visible:ring-border-focus/25 focus-visible:outline-none',
           shortcutHint && 'pr-12',
         )}
         {...props}
@@ -30,7 +31,7 @@ export function SearchInput({ label, shortcutHint, className, ...props }: Search
       {shortcutHint ? (
         <kbd
           aria-hidden
-          className="absolute top-1/2 right-3 -translate-y-1/2 rounded-xs border border-border-strong px-1.5 font-display text-label-sm text-fg-muted"
+          className="absolute top-1/2 right-2.5 -translate-y-1/2 rounded-sm border border-border-subtle bg-surface-raised px-1.5 py-0.5 font-display text-[0.6875rem] leading-none text-fg-muted"
         >
           {shortcutHint}
         </kbd>

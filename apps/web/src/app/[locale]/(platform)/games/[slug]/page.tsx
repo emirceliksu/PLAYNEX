@@ -93,8 +93,8 @@ export default async function GamePage({ params }: GamePageProps) {
 
   return (
     <div className="flex flex-col gap-14">
-      <section className="grid gap-6 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-center md:gap-10">
-        <div className="overflow-hidden rounded-2xl border-2 border-border-strong shadow-sticker-lg">
+      <section className="grid gap-6 rounded-2xl border border-border-subtle bg-surface-raised p-4 shadow-raised md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-center md:gap-8 md:p-6">
+        <div className="overflow-hidden rounded-xl border border-border-subtle">
           <GameCover slug={game.slug} accent={game.accent} title={game.title} muted={!live} />
         </div>
         <div className="flex flex-col gap-5">
@@ -129,7 +129,7 @@ export default async function GamePage({ params }: GamePageProps) {
                 return (
                   <li
                     key={mode}
-                    className="inline-flex items-center gap-1.5 rounded-full border-2 border-border-subtle bg-surface-raised px-3 py-1 text-label-md text-fg-secondary"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-surface-sunken px-3 py-1 text-label-md text-fg-secondary"
                   >
                     <Icon aria-hidden className="size-4" />
                     {lobby(`modes.${mode}.title`)}
@@ -142,7 +142,7 @@ export default async function GamePage({ params }: GamePageProps) {
             <div className="flex flex-wrap gap-3">
               <Button asChild size="lg">
                 <Link href={`/play/${game.slug}`}>
-                  <Play aria-hidden className="size-5" />
+                  <Play aria-hidden className="size-5 fill-current" />
                   {common('playNow')}
                 </Link>
               </Button>
@@ -151,7 +151,7 @@ export default async function GamePage({ params }: GamePageProps) {
               </Button>
             </div>
           ) : (
-            <p className="rounded-lg border-2 border-yellow-solid/40 bg-yellow-soft px-4 py-3 text-body-sm text-yellow-text">
+            <p className="rounded-lg border border-yellow-solid/40 bg-yellow-soft px-4 py-3 text-body-sm text-yellow-text">
               {t('comingSoonNotice')}
             </p>
           )}
@@ -175,11 +175,14 @@ export default async function GamePage({ params }: GamePageProps) {
                 </Badge>
               ))}
             </div>
-            <ol className="flex flex-col gap-2">
+            <ol className="flex flex-col gap-2.5">
               {copy.controls.map((line, index) => (
-                <li key={line} className="flex gap-3 text-body-md text-fg-secondary">
-                  <span className="w-5 shrink-0 font-display text-fg-muted tabular-nums">
-                    {index + 1}.
+                <li
+                  key={line}
+                  className="flex items-start gap-3 rounded-xl border border-border-subtle bg-surface-raised/70 px-3.5 py-2.5 text-body-md text-fg-secondary"
+                >
+                  <span className="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-md border border-border-subtle bg-surface-sunken font-display text-label-sm text-fg-primary tabular-nums">
+                    {index + 1}
                   </span>
                   {line}
                 </li>
@@ -189,9 +192,12 @@ export default async function GamePage({ params }: GamePageProps) {
 
           <section className="flex flex-col gap-4">
             <SectionHeader title={t('details')} />
-            <dl className="grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3">
+            <dl className="grid grid-cols-2 gap-3 sm:grid-cols-3">
               {facts.map((fact) => (
-                <div key={fact.label} className="flex flex-col gap-0.5">
+                <div
+                  key={fact.label}
+                  className="flex flex-col gap-1 rounded-xl border border-border-subtle bg-surface-raised/70 p-3.5"
+                >
                   <dt className="text-label-sm text-fg-muted uppercase">{fact.label}</dt>
                   <dd className="font-display text-title-sm text-fg-primary">{fact.value}</dd>
                 </div>

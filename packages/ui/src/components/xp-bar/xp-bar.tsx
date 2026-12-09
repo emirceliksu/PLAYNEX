@@ -44,7 +44,7 @@ export function XpBar({
         aria-valuemax={max}
         aria-valuenow={value}
         className={cn(
-          'overflow-hidden rounded-full border-2 border-border-subtle bg-surface-sunken',
+          'overflow-hidden rounded-full border border-border-subtle bg-surface-sunken',
           size === 'sm' ? 'h-2.5' : 'h-3.5',
         )}
       >

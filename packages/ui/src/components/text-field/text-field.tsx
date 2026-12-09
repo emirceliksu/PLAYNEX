@@ -39,11 +39,12 @@ export function TextField({
           aria-invalid={error ? true : undefined}
           aria-describedby={describedBy}
           className={cn(
-            'h-12 w-full rounded-lg border-2 border-border-subtle bg-surface-sunken px-4 text-body-md text-fg-primary',
+            'h-11 w-full rounded-[10px] border border-border-subtle bg-surface-sunken px-3.5 text-body-md text-fg-primary',
             'placeholder:text-fg-muted',
-            'transition-[border-color] duration-(--pn-duration-fast) ease-out',
-            'hover:border-border-strong focus-visible:border-border-focus focus-visible:outline-none',
-            'aria-invalid:border-coral-solid',
+            'transition-[border-color,background-color,box-shadow] duration-(--pn-duration-fast) ease-out',
+            'hover:border-border-strong',
+            'focus-visible:border-border-focus/80 focus-visible:ring-2 focus-visible:ring-border-focus/25 focus-visible:outline-none',
+            'aria-invalid:border-coral-solid aria-invalid:focus-visible:ring-coral-solid/25',
             'disabled:opacity-50',
             trailing && 'pr-14',
           )}

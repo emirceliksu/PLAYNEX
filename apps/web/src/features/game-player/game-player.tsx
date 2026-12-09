@@ -391,13 +391,14 @@ export function GamePlayer({
   const canPause = !online && (state.status === 'playing' || state.status === 'paused');
   const canRestart =
     session !== null && !online && state.status !== 'loading' && state.status !== 'error';
-  const overlayClass = 'absolute inset-0 grid place-items-center bg-ink-950/80 p-4 animate-fade-in';
+  const overlayClass =
+    'absolute inset-0 grid place-items-center bg-ink-950/75 p-4 backdrop-blur-xs animate-fade-in';
   const panelClass =
-    'flex w-full max-w-sm flex-col items-center gap-5 rounded-2xl border-2 border-border-strong bg-surface-overlay p-6 text-center shadow-sticker-lg animate-pop-in';
+    'flex w-full max-w-sm flex-col items-center gap-5 rounded-2xl border border-border-strong bg-surface-overlay p-6 text-center shadow-overlay animate-pop-in';
 
   return (
     <div ref={wrapperRef} className="flex h-dvh flex-col bg-surface-canvas">
-      <header className="flex h-14 shrink-0 items-center gap-2 border-b-2 border-border-subtle px-2 md:gap-3 md:px-4">
+      <header className="flex h-14 shrink-0 items-center gap-2 border-b border-border-subtle bg-surface-canvas/90 px-2 backdrop-blur-md md:gap-3 md:px-4">
         <IconButton asChild label={labels.backToGame} size="sm">
           <Link href={backHref ?? `/games/${game.slug}`}>
             <ArrowLeft />

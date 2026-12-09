@@ -4,25 +4,25 @@ import type { ComponentPropsWithRef } from 'react';
 import { cn } from '../../lib/cn';
 
 export const badgeVariants = cva(
-  'inline-flex shrink-0 items-center gap-1 rounded-sm font-display text-label-sm whitespace-nowrap uppercase [&>svg]:size-3',
+  'inline-flex shrink-0 items-center gap-1 rounded-md border border-transparent font-display text-label-sm whitespace-nowrap uppercase tracking-wider [&>svg]:size-3',
   {
     variants: {
       tone: {
-        neutral: 'bg-surface-overlay text-fg-secondary',
-        brand: 'bg-brand-soft text-brand-soft-text',
-        cyan: 'bg-cyan-soft text-cyan-text',
-        yellow: 'bg-yellow-soft text-yellow-text',
-        pink: 'bg-pink-soft text-pink-text',
-        mint: 'bg-mint-soft text-mint-text',
-        coral: 'bg-coral-soft text-coral-text',
+        neutral: 'border-border-subtle bg-surface-overlay text-fg-secondary',
+        brand: 'border-brand-solid/20 bg-brand-soft text-brand-soft-text',
+        cyan: 'border-cyan-solid/20 bg-cyan-soft text-cyan-text',
+        yellow: 'border-yellow-solid/20 bg-yellow-soft text-yellow-text',
+        pink: 'border-pink-solid/20 bg-pink-soft text-pink-text',
+        mint: 'border-mint-solid/20 bg-mint-soft text-mint-text',
+        coral: 'border-coral-solid/20 bg-coral-soft text-coral-text',
       },
       size: {
-        sm: 'h-5 px-1.5',
-        md: 'h-6 px-2',
+        sm: 'h-5 px-2',
+        md: 'h-6 px-2.5',
       },
-      // Sticker: solid fill, ink outline, hard shadow and a slight tilt.
+      // Sticker: solid fill, ink outline, crisp offset shadow and slight tilt for game callouts.
       sticker: {
-        true: '-rotate-2 border-2 border-(--pn-shadow-ink) shadow-sticker',
+        true: '-rotate-2 border-2 border-(--pn-shadow-ink) shadow-[0.18rem_0.18rem_0_0_var(--pn-shadow-ink)]',
         false: '',
       },
     },

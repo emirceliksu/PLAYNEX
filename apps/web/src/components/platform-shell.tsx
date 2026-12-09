@@ -1,7 +1,8 @@
 'use client';
 
 import { Avatar, Button, Logo, MobileNav, Sidebar, Topbar, type NavItem } from '@playnex/ui';
-import { Blocks, Compass, Gamepad2, LogIn, ShieldCheck, Trophy, User, Users } from 'lucide-react';
+import { Compass, Gamepad2, LogIn, Puzzle, ShieldCheck, Trophy, User, Users } from 'lucide-react';
+import { MotionConfig } from 'motion/react';
 import type { ReactNode } from 'react';
 
 import { Link, usePathname } from '@/i18n/navigation';
@@ -67,7 +68,7 @@ export function PlatformShell({ labels, user, notifications, children }: Platfor
     {
       href: '/community',
       label: labels.community,
-      icon: <Blocks />,
+      icon: <Puzzle />,
       active: isActive(pathname, '/community') || isActive(pathname, '/create'),
     },
     {
@@ -101,10 +102,14 @@ export function PlatformShell({ labels, user, notifications, children }: Platfor
     });
   }
 
+  // On desktop the topbar and sidebar footer handle sign-in, so guests don't need a duplicate nav item.
+  const sidebarItems = user ? items : items.filter((item) => item.href !== '/login');
+
   return (
-    // On phones the skip link sits in the flow and pushes the topbar down, because floating it
-    // would cover the search field. From md the sidebar owns the top-left corner, so it floats there.
-    <div className="flex min-h-dvh flex-col">
+    <MotionConfig reducedMotion="user">
+      {/* On phones the skip link sits in the flow and pushes the topbar down, because floating it
+          would cover the search field. From md the sidebar owns the top-left corner, so it floats there. */}
+      <div className="flex min-h-dvh flex-col">
       <a
         href="#main"
         className="sr-only self-start rounded-lg border-2 border-border-strong bg-surface-overlay font-display text-label-md text-fg-primary shadow-sticker focus-visible:not-sr-only focus-visible:mx-4 focus-visible:my-3 focus-visible:px-4 focus-visible:py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-border-focus md:focus-visible:fixed md:focus-visible:top-3 md:focus-visible:left-3 md:focus-visible:z-50 md:focus-visible:m-0"
@@ -115,12 +120,38 @@ export function PlatformShell({ labels, user, notifications, children }: Platfor
         <div className="sticky top-0 hidden h-dvh shrink-0 md:block">
           <Sidebar
             label={labels.mainNav}
-            items={items}
+            items={sidebarItems}
             linkComponent={NavLink}
             brand={
               <Link href="/" aria-label="PLAYNEX" className="rounded-sm">
                 <Logo compactBelowLg />
               </Link>
+            }
+            footer={
+              user ? (
+                <Link
+                  href={profileHref}
+                  title={user.displayName}
+                  className="flex items-center justify-center gap-2.5 rounded-xl border border-border-subtle bg-surface-raised/80 p-2 transition-colors hover:border-border-strong hover:bg-surface-overlay lg:justify-start"
+                >
+                  <Avatar name={user.displayName} seed={user.avatarSeed} size="sm" />
+                  <div className="min-w-0 flex-1 max-lg:hidden">
+                    <p className="truncate font-display text-label-md text-fg-primary">
+                      {user.displayName}
+                    </p>
+                    <p className="truncate text-label-sm text-fg-muted">@{user.username}</p>
+                  </div>
+                </Link>
+              ) : (
+                <Link
+                  href="/register"
+                  title={labels.signUp}
+                  className="flex h-10 items-center justify-center gap-2 rounded-xl border border-brand-solid/30 bg-brand-soft/70 px-3 font-display text-label-md text-brand-soft-text transition-colors hover:border-brand-solid/50 hover:bg-brand-soft"
+                >
+                  <User aria-hidden className="size-4 shrink-0" />
+                  <span className="truncate max-lg:sr-only">{labels.signUp}</span>
+                </Link>
+              )
             }
           />
         </div>
@@ -177,6 +208,7 @@ export function PlatformShell({ labels, user, notifications, children }: Platfor
         </div>
       </div>
       <MobileNav label={labels.mobileNav} items={items} linkComponent={NavLink} />
-    </div>
+      </div>
+    </MotionConfig>
   );
 }

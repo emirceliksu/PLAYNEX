@@ -62,7 +62,7 @@ export default async function ProfilePage({ params, searchParams }: ProfilePageP
         <FormAlert tone="success">{t('welcome', { name: profile.own.firstName })}</FormAlert>
       ) : null}
 
-      <header className="relative overflow-hidden rounded-2xl border-2 border-border-subtle bg-surface-raised">
+      <header className="relative overflow-hidden rounded-2xl border border-border-subtle bg-surface-raised shadow-raised">
         <div className="grain h-28 bg-brand-soft md:h-36" aria-hidden />
         <div className="flex flex-col gap-5 px-5 pb-6 md:flex-row md:items-end md:gap-6 md:px-8">
           <Avatar
@@ -132,9 +132,9 @@ export default async function ProfilePage({ params, searchParams }: ProfilePageP
             <Link
               key={game.slug}
               href={`/games/${game.slug}`}
-              className="group flex items-center gap-4 rounded-xl border-2 border-border-subtle bg-surface-raised p-3 transition-[border-color] hover:border-border-strong"
+              className="group flex items-center gap-4 rounded-xl border border-border-subtle bg-surface-raised p-3 transition-[border-color,transform,box-shadow] hover:-translate-y-0.5 hover:border-border-strong hover:shadow-raised"
             >
-              <span className="w-20 shrink-0 overflow-hidden rounded-md border-2 border-border-subtle">
+              <span className="w-20 shrink-0 overflow-hidden rounded-md border border-border-subtle">
                 <GameCover slug={game.slug} accent={game.accent} />
               </span>
               <span className="flex min-w-0 flex-col">

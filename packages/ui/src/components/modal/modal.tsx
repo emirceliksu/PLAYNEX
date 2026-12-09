@@ -41,11 +41,11 @@ export function ModalContent({
 }: ModalContentProps) {
   return (
     <Dialog.Portal>
-      <Dialog.Overlay className="fixed inset-0 z-50 bg-ink-950/70 data-[state=open]:animate-fade-in" />
+      <Dialog.Overlay className="fixed inset-0 z-50 bg-ink-950/75 backdrop-blur-xs data-[state=open]:animate-fade-in" />
       <Dialog.Content
         className={cn(
           'fixed top-1/2 left-1/2 z-50 flex w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 flex-col gap-4',
-          'rounded-xl border-2 border-border-strong bg-surface-overlay p-6 shadow-sticker-lg outline-none',
+          'rounded-2xl border border-border-strong bg-surface-overlay p-6 shadow-overlay outline-none',
           'data-[state=open]:animate-pop-in',
           sizes[size],
           className,

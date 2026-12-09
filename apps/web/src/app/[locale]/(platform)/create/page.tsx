@@ -58,7 +58,10 @@ export default async function WorkshopPage({ params }: WorkshopPageProps) {
   return (
     <div className="flex flex-col gap-14">
       <header className="flex max-w-3xl flex-col gap-3">
-        <p className="text-label-sm text-yellow-text uppercase">{t('eyebrow')}</p>
+        <p className="inline-flex items-center gap-2 self-start rounded-full border border-border-subtle bg-surface-sunken px-3 py-1 font-display text-label-sm font-semibold tracking-wider text-yellow-text uppercase">
+          <span aria-hidden className="size-1.5 rounded-full bg-yellow-solid" />
+          {t('eyebrow')}
+        </p>
         <h1 className="font-display text-display-lg">{t('title')}</h1>
         <p className="text-body-lg text-fg-secondary">{t('subtitle')}</p>
       </header>
@@ -66,11 +69,11 @@ export default async function WorkshopPage({ params }: WorkshopPageProps) {
       {projects.length > 0 ? (
         <section className="flex flex-col gap-5">
           <SectionHeader title={t('mine')} hint={t('mineHint', { n: projects.length })} />
-          <ul className="flex flex-col gap-2">
+          <ul className="flex flex-col gap-2.5">
             {projects.map((project) => (
               <li
                 key={project.id}
-                className="flex flex-wrap items-center gap-3 rounded-xl border-2 border-border-subtle bg-surface-raised px-4 py-3"
+                className="flex flex-wrap items-center gap-3 rounded-2xl border border-border-subtle bg-surface-raised px-4 py-3 shadow-raised transition-[border-color] hover:border-border-strong"
               >
                 <Badge tone={project.dimension === '2d' ? 'cyan' : 'pink'}>
                   {project.dimension.toUpperCase()}
@@ -118,10 +121,10 @@ export default async function WorkshopPage({ params }: WorkshopPageProps) {
         <NewProjectForm templates={choices} />
       </section>
 
-      <aside className="grid gap-6 rounded-2xl border-2 border-border-subtle bg-surface-raised p-6 md:grid-cols-3">
+      <aside className="grid gap-6 rounded-2xl border border-border-subtle bg-surface-raised p-6 shadow-raised md:grid-cols-3">
         {(['shapes', 'blocks', 'publish'] as const).map((step, index) => (
           <div key={step} className="flex flex-col gap-2">
-            <span className="font-display text-score-md text-brand-soft-text tabular-nums">
+            <span className="inline-flex size-7 items-center justify-center rounded-lg bg-brand-soft font-display text-label-md text-brand-soft-text tabular-nums">
               {index + 1}
             </span>
             <h2 className="font-display text-title-md">{t(`steps.${step}.title`)}</h2>

@@ -5,10 +5,13 @@ import {
   Avatar,
   Badge,
   EmptyState,
-  FilterChip,
-  FilterGroup,
   GameCover,
   ScoreValue,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
   Tabs,
   TabsContent,
   TabsList,
@@ -66,26 +69,24 @@ export function LeaderboardTable({
   const activeGame = games.find((game) => game.slug === gameSlug) ?? games[0];
 
   return (
-    <div className="flex flex-col gap-6">
-      <FilterGroup
-        type="single"
-        value={gameSlug}
-        aria-label={labels.chooseGame}
-        onValueChange={(value) => {
-          if (value) setGameSlug(value);
-        }}
-      >
-        {games.map((game) => (
-          <FilterChip key={game.slug} value={game.slug}>
-            <span className="h-5 w-8 overflow-hidden rounded-xs">
-              <GameCover slug={game.slug} accent={game.accent} />
-            </span>
-            {game.title}
-          </FilterChip>
-        ))}
-      </FilterGroup>
+    <Tabs defaultValue="weekly" className="flex flex-col gap-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <Select value={gameSlug} onValueChange={setGameSlug}>
+          <SelectTrigger aria-label={labels.chooseGame} className="w-full sm:w-64">
+            <SelectValue />
+          </SelectTrigger>
+          <SelectContent>
+            {games.map((game) => (
+              <SelectItem key={game.slug} value={game.slug}>
+                <span className="h-5 w-8 shrink-0 overflow-hidden rounded-xs">
+                  <GameCover slug={game.slug} accent={game.accent} />
+                </span>
+                <span className="truncate">{game.title}</span>
+              </SelectItem>
+            ))}
+          </SelectContent>
+        </Select>
 
-      <Tabs defaultValue="weekly">
         <TabsList aria-label={labels.when}>
           {leaderboardWindows.map((window) => (
             <TabsTrigger key={window} value={window}>
@@ -93,10 +94,11 @@ export function LeaderboardTable({
             </TabsTrigger>
           ))}
         </TabsList>
-        {leaderboardWindows.map((window) => {
-          const entries = activeGame ? (boards[activeGame.slug]?.[window] ?? []) : [];
-          return (
-            <TabsContent key={window} value={window}>
+      </div>
+      {leaderboardWindows.map((window) => {
+        const entries = activeGame ? (boards[activeGame.slug]?.[window] ?? []) : [];
+        return (
+          <TabsContent key={window} value={window} className="mt-0">
               {entries.length === 0 ? (
                 <EmptyState
                   scene="podium"
@@ -104,10 +106,10 @@ export function LeaderboardTable({
                   description={labels.emptyDescription}
                 />
               ) : (
-                <div className="overflow-hidden rounded-xl border-2 border-border-subtle bg-surface-raised">
+                <div className="overflow-hidden rounded-2xl border border-border-subtle bg-surface-raised shadow-raised">
                   <table className="w-full border-collapse">
                     <thead>
-                      <tr className="border-b-2 border-border-subtle text-left text-label-sm text-fg-muted uppercase">
+                      <tr className="border-b border-border-subtle bg-surface-sunken/50 text-left text-label-sm text-fg-muted uppercase">
                         <th scope="col" className="w-14 px-3 py-3 md:px-4">
                           {labels.rank}
                         </th>
@@ -188,10 +190,9 @@ export function LeaderboardTable({
                   </table>
                 </div>
               )}
-            </TabsContent>
-          );
-        })}
-      </Tabs>
-    </div>
+          </TabsContent>
+        );
+      })}
+    </Tabs>
   );
 }

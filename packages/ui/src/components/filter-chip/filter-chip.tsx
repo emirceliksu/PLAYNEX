@@ -19,11 +19,11 @@ export function FilterChip({
   return (
     <ToggleGroup.Item
       className={cn(
-        'inline-flex h-10 items-center gap-1.5 rounded-full border-2 border-border-strong bg-surface-raised px-4',
+        'inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-full border border-border-subtle bg-surface-raised px-3.5',
         'font-display text-label-md whitespace-nowrap text-fg-secondary select-none',
         'transition-[background-color,border-color,color,transform] duration-(--pn-duration-fast) ease-out',
-        'hover:border-fg-primary hover:text-fg-primary',
-        'data-[state=on]:border-brand-solid data-[state=on]:bg-brand-soft data-[state=on]:text-brand-soft-text',
+        'hover:border-border-strong hover:bg-surface-overlay hover:text-fg-primary',
+        'data-[state=on]:border-brand-solid/60 data-[state=on]:bg-brand-soft data-[state=on]:text-brand-soft-text data-[state=on]:shadow-[inset_0_1px_0_0_oklch(1_0_0/8%)]',
         'disabled:pointer-events-none disabled:opacity-50',
         '[&>svg]:size-4',
         className,

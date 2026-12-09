@@ -70,14 +70,14 @@ export function Avatar({ name, seed, src, status, statusLabel, size, className }
         <RadixAvatar.Image
           src={src}
           alt={name}
-          className="size-full rounded-full border-2 border-border-strong object-cover"
+          className="size-full rounded-full border border-border-strong object-cover"
         />
       ) : null}
       {/* No delay without an image: the fallback must render on the server too. */}
       <RadixAvatar.Fallback
         delayMs={src ? 400 : undefined}
         className={cn(
-          'flex size-full items-center justify-center rounded-full border-2 border-border-strong font-display font-bold',
+          'flex size-full items-center justify-center rounded-full border border-border-strong font-display font-bold',
           toneFromSeed(seed ?? name),
         )}
       >

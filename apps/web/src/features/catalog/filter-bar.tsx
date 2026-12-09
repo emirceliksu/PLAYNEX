@@ -1,7 +1,15 @@
 'use client';
 
 import type { GameCategory, GameDimension, GameMode } from '@playnex/shared-types';
-import { Button, FilterChip, FilterGroup, SearchInput } from '@playnex/ui';
+import {
+  Button,
+  SearchInput,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@playnex/ui';
 import { X } from 'lucide-react';
 import { useState } from 'react';
 
@@ -42,33 +50,27 @@ function toQuery(filters: CatalogFilters): string {
   return query ? `/games?${query}` : '/games';
 }
 
-interface ChipRowProps {
+interface FilterSelectProps {
   label: string;
   value: string;
   options: Record<string, string>;
   onChange: (value: string) => void;
 }
 
-function ChipRow({ label, value, options, onChange }: ChipRowProps) {
+function FilterSelect({ label, value, options, onChange }: FilterSelectProps) {
   return (
-    <div className="flex flex-col gap-2">
-      <span className="font-display text-label-sm text-fg-muted uppercase">{label}</span>
-      <FilterGroup
-        type="single"
-        value={value}
-        aria-label={label}
-        onValueChange={(next) => {
-          // Radix clears the value when the active chip is pressed again; keep "all" selected instead.
-          if (next) onChange(next);
-        }}
-      >
+    <Select value={value} onValueChange={onChange}>
+      <SelectTrigger aria-label={label} className="min-w-32 flex-1 sm:flex-none">
+        <SelectValue />
+      </SelectTrigger>
+      <SelectContent>
         {Object.entries(options).map(([key, text]) => (
-          <FilterChip key={key} value={key}>
+          <SelectItem key={key} value={key}>
             {text}
-          </FilterChip>
+          </SelectItem>
         ))}
-      </FilterGroup>
-    </div>
+      </SelectContent>
+    </Select>
   );
 }
 
@@ -86,11 +88,11 @@ export function FilterBar({ filters, labels }: FilterBarProps) {
   };
 
   return (
-    <div className="flex flex-col gap-5 rounded-xl border-2 border-border-subtle bg-surface-raised p-4 md:p-5">
+    <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
       <form
         role="search"
         aria-label={labels.search}
-        className="flex gap-3"
+        className="flex min-w-0 flex-1 gap-2 lg:max-w-xs"
         onSubmit={(event) => {
           event.preventDefault();
           apply({ q: query });
@@ -104,12 +106,38 @@ export function FilterBar({ filters, labels }: FilterBarProps) {
           className="flex-1"
           autoComplete="off"
         />
+      </form>
+      <div className="flex flex-wrap items-center gap-2">
+        <FilterSelect
+          label={labels.category}
+          value={filters.category}
+          options={labels.categories}
+          onChange={(value) => apply({ category: value as CatalogFilters['category'] })}
+        />
+        <FilterSelect
+          label={labels.mode}
+          value={filters.mode}
+          options={labels.modes}
+          onChange={(value) => apply({ mode: value as CatalogFilters['mode'] })}
+        />
+        <FilterSelect
+          label={labels.dimension}
+          value={filters.dimension}
+          options={labels.dimensions}
+          onChange={(value) => apply({ dimension: value as CatalogFilters['dimension'] })}
+        />
+        <FilterSelect
+          label={labels.sort}
+          value={filters.sort}
+          options={labels.sorts}
+          onChange={(value) => apply({ sort: value === 'new' ? 'new' : 'popular' })}
+        />
         {isFiltered ? (
           <Button
             type="button"
             variant="ghost"
             size="sm"
-            className="h-11"
+            className="h-10 px-3 text-fg-muted hover:text-fg-primary"
             onClick={() => {
               setQuery('');
               router.replace('/games');
@@ -119,32 +147,6 @@ export function FilterBar({ filters, labels }: FilterBarProps) {
             {labels.clear}
           </Button>
         ) : null}
-      </form>
-      <div className="grid gap-5 lg:grid-cols-2">
-        <ChipRow
-          label={labels.category}
-          value={filters.category}
-          options={labels.categories}
-          onChange={(value) => apply({ category: value as CatalogFilters['category'] })}
-        />
-        <ChipRow
-          label={labels.mode}
-          value={filters.mode}
-          options={labels.modes}
-          onChange={(value) => apply({ mode: value as CatalogFilters['mode'] })}
-        />
-        <ChipRow
-          label={labels.dimension}
-          value={filters.dimension}
-          options={labels.dimensions}
-          onChange={(value) => apply({ dimension: value as CatalogFilters['dimension'] })}
-        />
-        <ChipRow
-          label={labels.sort}
-          value={filters.sort}
-          options={labels.sorts}
-          onChange={(value) => apply({ sort: value === 'new' ? 'new' : 'popular' })}
-        />
       </div>
     </div>
   );

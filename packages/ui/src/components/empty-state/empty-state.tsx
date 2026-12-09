@@ -6,11 +6,11 @@ import { cn } from '../../lib/cn';
 import { type EmptyScene, EmptySceneIllustration } from './empty-scenes';
 
 const emptyStateVariants = cva(
-  'flex flex-col items-center gap-4 rounded-xl border-2 px-6 py-10 text-center',
+  'flex flex-col items-center gap-4 rounded-xl border px-6 py-10 text-center',
   {
     variants: {
       tone: {
-        neutral: 'border-dashed border-border-strong bg-surface-raised/40',
+        neutral: 'border-dashed border-border-strong bg-surface-raised/35',
         error: 'border-coral-solid/40 bg-coral-soft',
         offline: 'border-yellow-solid/40 bg-yellow-soft',
       },

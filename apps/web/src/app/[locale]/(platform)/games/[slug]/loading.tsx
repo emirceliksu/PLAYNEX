@@ -22,7 +22,7 @@ export default function GameLoading() {
           <Skeleton className="h-7 w-32" />
           <SkeletonText lines={3} />
         </div>
-        <div className="rounded-xl border-2 border-border-subtle bg-surface-raised px-4">
+        <div className="rounded-2xl border border-border-subtle bg-surface-raised px-4 shadow-raised">
           {Array.from({ length: 5 }, (_, index) => (
             <SkeletonListRow key={index} />
           ))}
