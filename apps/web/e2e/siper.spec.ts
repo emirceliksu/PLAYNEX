@@ -1,8 +1,11 @@
 import { expect, test } from '@playwright/test';
 
+import { hideDevOverlay } from './hide-dev-overlay';
+
 const SHOTS = '../../docs/design/screenshots';
 
 test('a guest plays siper against bots on the server', async ({ page }) => {
+  await hideDevOverlay(page);
   const pageErrors: string[] = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
   await page.setViewportSize({ width: 1440, height: 900 });

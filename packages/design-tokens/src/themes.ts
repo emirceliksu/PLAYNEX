@@ -68,8 +68,9 @@ export const dark: SemanticTheme = {
     focus: cyan[400],
   },
   brand: {
-    solid: brand[500],
-    solidHover: brand[600],
+    // 600 keeps the light button text above 4.5:1 (WCAG AA); 500 was 4.2:1.
+    solid: brand[600],
+    solidHover: brand[500],
     solidActive: brand[700],
     soft: brand[950],
     softText: brand[200],

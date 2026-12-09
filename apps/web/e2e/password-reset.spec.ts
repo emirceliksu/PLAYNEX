@@ -1,9 +1,10 @@
 import { expect, test } from '@playwright/test';
 
 import { enterLoginCode, latestCode } from './mailpit';
+import { uniqueId } from './ids';
 
 test('a player resets a forgotten password with a mailed code', async ({ page, request }) => {
-  const id = Date.now().toString(36);
+  const id = uniqueId();
   const username = `e2e_${id}`;
   const email = `${username}@example.com`;
 

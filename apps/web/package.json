@@ -39,6 +39,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playnex/config": "workspace:*",
     "@playnex/creator-engine-wasm": "workspace:*",
     "@playwright/test": "1.64.1",

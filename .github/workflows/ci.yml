@@ -67,3 +67,33 @@ jobs:
       - run: cargo clippy --workspace --all-targets -- -D warnings
 
       - run: cargo check --workspace
+
+  e2e:
+    name: End-to-end and accessibility
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      # Builds the images, installs JS deps in the volumes and builds the creator wasm.
+      - run: make bootstrap
+
+      - run: make up
+
+      - name: Wait for the API
+        run: |
+          for i in $(seq 1 60); do
+            docker compose ps api --format '{{.Status}}' | grep -q healthy && exit 0
+            sleep 5
+          done
+          docker compose logs api
+          exit 1
+
+      # Runs every spec in apps/web/e2e, including the axe accessibility checks.
+      - run: docker compose --profile tools run --rm playwright
+
+      - run: make restore-drill
+
+      - name: Compose logs
+        if: failure()
+        run: docker compose logs --no-color --tail=200

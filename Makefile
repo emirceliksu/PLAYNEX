@@ -1,6 +1,6 @@
 COMPOSE ?= docker compose
 
-.PHONY: new-game bootstrap up down nuke logs ps sh-web sh-api lint typecheck test fmt check-rust wasm tokens brand storybook-build screenshots voices migrate
+.PHONY: restore-drill readme-images new-game bootstrap up down nuke logs ps sh-web sh-api lint typecheck test fmt check-rust wasm tokens brand storybook-build screenshots voices migrate
 
 .env:
 	cp infrastructure/development.env .env
@@ -79,3 +79,14 @@ voices:
 
 migrate:
 	$(COMPOSE) exec api sqlx migrate run --source infrastructure/migrations
+
+# Re-takes the pictures in README.md (docs/images) from the running app; the outputs are committed.
+# The two Siper pictures come from the full Siper test, so run `make screenshots` first.
+readme-images:
+	$(COMPOSE) --profile tools run --rm playwright node_modules/.bin/playwright test readme-images
+	cp docs/design/screenshots/siper-lobby-1440.png docs/images/siper-lobby.png
+	cp docs/design/screenshots/siper-match-1440.png docs/images/siper-match.png
+
+# Dumps the running database, restores it into a scratch database and compares row counts.
+restore-drill:
+	sh tools/backup/restore-drill.sh
