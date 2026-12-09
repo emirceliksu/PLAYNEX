@@ -1,6 +1,7 @@
 import { type APIRequestContext, type Browser, expect, type Page, test } from '@playwright/test';
 
 import { latestCode } from './mailpit';
+import { uniqueId } from './ids';
 
 const SHOTS = '../../docs/design/screenshots';
 
@@ -11,7 +12,7 @@ async function signUp(
 ): Promise<{ page: Page; username: string }> {
   const context = await browser.newContext({ viewport: { width: 1280, height: 860 } });
   const page = await context.newPage();
-  const username = `sp_${tag}_${Date.now().toString(36)}`.slice(0, 20);
+  const username = `sp_${tag}_${uniqueId()}`.slice(0, 20);
   const email = `${username}@example.com`;
   await page.goto('/register');
   await page.getByLabel('Ad', { exact: true }).fill('Siper');

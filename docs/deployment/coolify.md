@@ -98,3 +98,5 @@ Coolify, compose kaynaklarına kendi proxy ağını da bağlayabilir. `docker in
 ## Yedekleme
 
 Kalıcı veri yalnızca `postgres-data` volume'undadır. Coolify'ın **Scheduled Backups** özelliği `postgres` servisi için açılır; geri yükleme tatbikatı PLAN 12'deki takvime göre yapılır.
+
+Tatbikatın komutu hazır: `make restore-drill` çalışan veritabanının dökümünü alır, boş bir veritabanına geri yükler ve her tablonun satır sayısını karşılaştırır. Canlı veriye dokunmaz. Aynı betik (`tools/backup/restore-drill.sh`) Coolify'ın aldığı bir yedek dosyasıyla denemek için de uyarlanabilir.

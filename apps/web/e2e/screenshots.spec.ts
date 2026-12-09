@@ -2,6 +2,8 @@ import path from 'node:path';
 
 import { test } from '@playwright/test';
 
+import { hideDevOverlay } from './hide-dev-overlay';
+
 // Design review captures (PLAN.md section 3): every screen at the four reference widths,
 // plus each GamePlayer shell state on phone and desktop.
 const widths = [375, 768, 1280, 1440] as const;
@@ -24,6 +26,10 @@ const routes = [
 const playerStates = ['loading', 'ready', 'playing', 'paused', 'finished', 'error'] as const;
 
 const outputDir = path.resolve(__dirname, '../../../docs/design/screenshots');
+
+test.beforeEach(async ({ page }) => {
+  await hideDevOverlay(page);
+});
 
 for (const route of routes) {
   for (const width of widths) {

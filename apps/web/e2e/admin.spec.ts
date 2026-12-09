@@ -3,6 +3,7 @@ import path from 'node:path';
 import { type APIRequestContext, type Page, expect, test } from '@playwright/test';
 
 import { enterLoginCode, latestCode } from './mailpit';
+import { uniqueId } from './ids';
 
 // compose.yaml promotes this address (ADMIN_EMAILS) once it is verified.
 const adminEmail = 'admin@playnex.localhost';
@@ -46,7 +47,7 @@ async function signInAsAdmin(page: Page, request: APIRequestContext) {
   }
   if (!signedIn) {
     await signUp(page, request, {
-      username: `e2e_admin_${Date.now().toString(36).slice(-4)}`,
+      username: `e2e_admin_${uniqueId().slice(-4)}`,
       email: adminEmail,
       password: adminPassword,
       firstName: 'Yönetici',
@@ -67,7 +68,7 @@ async function captureWidths(page: Page, name: string) {
 test('an admin suspends a player and lifts the suspension', async ({ browser, request }) => {
   const playerContext = await browser.newContext();
   const player = await playerContext.newPage();
-  const username = `e2e_${Date.now().toString(36)}`;
+  const username = `e2e_${uniqueId()}`;
   const email = `${username}@example.com`;
   await signUp(player, request, {
     username,

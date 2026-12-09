@@ -3,6 +3,7 @@ import path from 'node:path';
 import { expect, test } from '@playwright/test';
 
 import { enterLoginCode, latestCode } from './mailpit';
+import { uniqueId } from './ids';
 
 const outputDir = path.resolve(__dirname, '../../../docs/design/screenshots');
 
@@ -10,7 +11,7 @@ test('a visitor signs up, verifies the email, signs out and signs back in', asyn
   page,
   request,
 }) => {
-  const id = Date.now().toString(36);
+  const id = uniqueId();
   const username = `e2e_${id}`;
   const email = `${username}@example.com`;
   const password = 'uzun bir deneme cumlesi';
