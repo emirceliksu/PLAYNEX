@@ -1,5 +1,6 @@
 import { type APIRequestContext, type Browser, expect, type Page, test } from '@playwright/test';
 
+import { hideDevOverlay } from './hide-dev-overlay';
 import { latestCode } from './mailpit';
 import { uniqueId } from './ids';
 
@@ -12,6 +13,7 @@ async function signUp(
 ): Promise<{ page: Page; username: string }> {
   const context = await browser.newContext({ viewport: { width: 1280, height: 860 } });
   const page = await context.newPage();
+  await hideDevOverlay(page);
   const username = `sp_${tag}_${uniqueId()}`.slice(0, 20);
   const email = `${username}@example.com`;
   await page.goto('/register');
